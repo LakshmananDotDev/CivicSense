@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+shap
+joblib
+numpy
+chromadb
+requests
+ollama
+fastapi
+uvicorn

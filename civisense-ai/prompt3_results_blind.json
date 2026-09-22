@@ -1,0 +1,175 @@
+{
+  "timestamp": "2026-08-30 22:57:57.507477",
+  "ml": {
+    "acc": 0.9875,
+    "f1": 0.987174744111481
+  },
+  "single_llama3_1": {
+    "acc": 0.46875
+  },
+  "multi_council": {
+    "acc": 0.5
+  },
+  "raw_20": [
+    {
+      "id": 1,
+      "desc": "Street lights are flickering, causing visibility issues.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 2,
+      "desc": "Multiple potholes near the school zone, children are tripping.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "HIGH",
+      "council": "HIGH"
+    },
+    {
+      "id": 3,
+      "desc": "Road is completely broken after the rains.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 4,
+      "desc": "Complete blackout in this street for two days.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 5,
+      "desc": "Streetlight eriyala, romba dark ah irukku.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 6,
+      "desc": "Garbage not collected for 3 days, very bad smell.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "MEDIUM",
+      "council": "HIGH"
+    },
+    {
+      "id": 7,
+      "desc": "Multiple potholes near the school zone, children are tripping.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "HIGH",
+      "council": "HIGH"
+    },
+    {
+      "id": 8,
+      "desc": "Waste bins are overflowing onto the street.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "MEDIUM",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 9,
+      "desc": "Full road damage ayiduchu, vandi otta mudiyala.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 10,
+      "desc": "Multiple potholes near the school zone, children are tripping.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "LOW",
+      "council": "HIGH"
+    },
+    {
+      "id": 11,
+      "desc": "Periya pothole irukku, accident aagurathu munnadi fix pannunga.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "MEDIUM",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 12,
+      "desc": "Waste bins are overflowing onto the street.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "MEDIUM",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 13,
+      "desc": "Road is completely broken after the rains.",
+      "gt": "HIGH",
+      "ml": "MEDIUM",
+      "single": "MEDIUM",
+      "council": "HIGH"
+    },
+    {
+      "id": 14,
+      "desc": "Multiple potholes near the school zone, children are tripping.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "HIGH",
+      "council": "HIGH"
+    },
+    {
+      "id": 15,
+      "desc": "Water pipe udanju thanni fulla waste aagudhu.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "NEEDS_REVIEW"
+    },
+    {
+      "id": 16,
+      "desc": "Complete blackout in this street for two days.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 17,
+      "desc": "Severe water leakage causing flooding on the main road.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "HIGH",
+      "council": "HIGH"
+    },
+    {
+      "id": 18,
+      "desc": "Waste bins are overflowing onto the street.",
+      "gt": "MEDIUM",
+      "ml": "MEDIUM",
+      "single": "LOW",
+      "council": "NEEDS_REVIEW"
+    },
+    {
+      "id": 19,
+      "desc": "Tree branches touching electrical wires.",
+      "gt": "LOW",
+      "ml": "LOW",
+      "single": "LOW",
+      "council": "MEDIUM"
+    },
+    {
+      "id": 20,
+      "desc": "Hospital munnadi kuppai kedaikku, health hazard.",
+      "gt": "HIGH",
+      "ml": "HIGH",
+      "single": "MEDIUM",
+      "council": "NEEDS_REVIEW"
+    }
+  ]
+}

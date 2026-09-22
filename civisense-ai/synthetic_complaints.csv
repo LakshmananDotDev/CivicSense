@@ -1,0 +1,801 @@
+category,description,ward_name,ward_population_density,ward_vulnerability_score,ward_school_count,ward_hospital_count,repeat_count,days_since_reported,ground_truth_priority
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,2,15,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,1,10,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Anna Nagar,15000.0,0.3,45,12,7,0,MEDIUM
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,1,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,1,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,1,1,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,0,1,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,7,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,0,4,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,0,0,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Adyar,12000.0,0.2,35,15,3,16,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,2,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,0,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,0,12,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,1,1,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,6,1,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,4,14,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,12,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,3,1,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,1,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,8,MEDIUM
+OTHER,Noise pollution from nearby construction.,Anna Nagar,15000.0,0.3,45,12,0,7,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,2,8,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,0,7,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,3,0,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,2,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,2,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,10,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,2,6,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,1,7,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,0,2,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,2,0,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,4,3,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,2,2,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,0,0,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,3,13,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,3,10,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,1,11,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,0,11,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,1,1,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",T Nagar,22000.0,0.4,30,18,0,9,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,2,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,5,2,MEDIUM
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,2,3,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,6,17,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,3,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,1,0,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+STREETLIGHT,Light pole fell down.,T Nagar,22000.0,0.4,30,18,0,1,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,0,21,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,0,7,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,2,2,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,3,HIGH
+STREETLIGHT,Light pole fell down.,T Nagar,22000.0,0.4,30,18,0,1,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,4,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,0,3,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,2,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,0,13,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,5,0,HIGH
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,2,1,LOW
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,1,4,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,4,0,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Anna Nagar,15000.0,0.3,45,12,0,5,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,4,6,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,2,7,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,4,0,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,0,0,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Guindy,10000.0,0.3,20,10,2,5,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,6,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,2,6,LOW
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,1,5,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,0,2,HIGH
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,0,18,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Guindy,10000.0,0.3,20,10,3,4,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,1,4,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,0,6,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,5,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,Velachery,18000.0,0.6,25,8,4,15,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,5,0,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,6,17,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",Anna Nagar,15000.0,0.3,45,12,0,1,HIGH
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,1,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,2,13,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,0,LOW
+OTHER,Tree branches touching electrical wires.,T Nagar,22000.0,0.4,30,18,1,0,LOW
+STREETLIGHT,Light pole fell down.,Guindy,10000.0,0.3,20,10,2,6,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Adyar,12000.0,0.2,35,15,0,2,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,4,8,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,1,3,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Velachery,18000.0,0.6,25,8,2,5,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,0,11,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,1,0,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,1,3,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,0,4,LOW
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,0,8,MEDIUM
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,2,3,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,0,4,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,1,3,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,7,6,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,3,1,HIGH
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,0,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,3,16,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Adyar,12000.0,0.2,35,15,0,2,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,1,1,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Guindy,10000.0,0.3,20,10,0,5,LOW
+OTHER,Illegal parking blocking the footpath.,Adyar,12000.0,0.2,35,15,1,6,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,0,2,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,7,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,1,6,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,1,3,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,1,2,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,5,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,4,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,T Nagar,22000.0,0.4,30,18,0,5,LOW
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,0,5,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,1,14,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,1,5,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,14,MEDIUM
+OTHER,Stray dog menace in this area.,T Nagar,22000.0,0.4,30,18,0,11,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,0,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,0,5,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,9,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Anna Nagar,15000.0,0.3,45,12,0,1,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,4,4,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,0,8,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,3,6,HIGH
+OTHER,Illegal parking blocking the footpath.,Anna Nagar,15000.0,0.3,45,12,0,2,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Adyar,12000.0,0.2,35,15,5,2,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,2,2,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Adyar,12000.0,0.2,35,15,4,0,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,0,8,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Adyar,12000.0,0.2,35,15,0,2,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,0,0,LOW
+OTHER,Stray dog menace in this area.,T Nagar,22000.0,0.4,30,18,1,15,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,2,5,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,0,7,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,1,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,10,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,2,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,0,0,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,T Nagar,22000.0,0.4,30,18,3,0,MEDIUM
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,0,0,LOW
+OTHER,Noise pollution from nearby construction.,T Nagar,22000.0,0.4,30,18,0,2,LOW
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,8,14,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",T Nagar,22000.0,0.4,30,18,0,2,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,1,4,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Guindy,10000.0,0.3,20,10,1,0,LOW
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,3,LOW
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,2,0,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,6,4,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,4,1,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,0,16,HIGH
+OTHER,Illegal parking blocking the footpath.,Adyar,12000.0,0.2,35,15,4,0,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,24,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,17,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,1,5,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,4,4,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,6,1,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,1,3,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,1,1,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,0,4,HIGH
+OTHER,Illegal parking blocking the footpath.,Anna Nagar,15000.0,0.3,45,12,2,21,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,3,1,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,4,0,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Guindy,10000.0,0.3,20,10,2,14,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,5,2,MEDIUM
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,8,8,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,0,4,HIGH
+OTHER,Stray dog menace in this area.,Anna Nagar,15000.0,0.3,45,12,3,9,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Guindy,10000.0,0.3,20,10,0,2,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Velachery,18000.0,0.6,25,8,3,10,HIGH
+OTHER,Illegal parking blocking the footpath.,Guindy,10000.0,0.3,20,10,1,28,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,3,14,HIGH
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,2,LOW
+OTHER,Tree branches touching electrical wires.,Adyar,12000.0,0.2,35,15,0,4,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,0,4,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,1,5,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,3,3,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,4,4,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,2,4,LOW
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,0,4,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,0,11,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,1,7,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,5,9,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,1,13,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,7,3,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,2,1,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,0,0,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,0,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,1,MEDIUM
+STREETLIGHT,Light pole fell down.,Velachery,18000.0,0.6,25,8,2,3,LOW
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,1,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,0,1,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,1,0,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,1,2,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,T Nagar,22000.0,0.4,30,18,3,0,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,4,0,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,Velachery,18000.0,0.6,25,8,0,0,LOW
+STREETLIGHT,"No lights near the junction, prone to injury.",Anna Nagar,15000.0,0.3,45,12,0,6,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,1,2,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,1,2,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Adyar,12000.0,0.2,35,15,0,0,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,1,11,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,1,0,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,0,1,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,1,HIGH
+STREETLIGHT,Light pole fell down.,Velachery,18000.0,0.6,25,8,2,4,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,0,3,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,2,4,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,1,5,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,21,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,4,0,HIGH
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,1,3,LOW
+OTHER,Noise pollution from nearby construction.,Anna Nagar,15000.0,0.3,45,12,1,0,LOW
+OTHER,Illegal parking blocking the footpath.,Guindy,10000.0,0.3,20,10,3,10,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,2,0,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,1,4,LOW
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,0,7,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,1,2,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,1,0,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,4,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,0,3,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,0,LOW
+OTHER,Noise pollution from nearby construction.,Velachery,18000.0,0.6,25,8,3,1,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,2,5,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,1,3,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,3,13,MEDIUM
+OTHER,Noise pollution from nearby construction.,Adyar,12000.0,0.2,35,15,2,0,LOW
+STREETLIGHT,Light pole fell down.,T Nagar,22000.0,0.4,30,18,0,0,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Guindy,10000.0,0.3,20,10,3,4,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,7,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,3,0,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,0,3,HIGH
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,3,2,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,1,2,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,1,6,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,0,11,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,1,11,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,1,14,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,3,0,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,4,3,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,0,6,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,4,7,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,0,8,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",T Nagar,22000.0,0.4,30,18,1,0,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,0,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,2,6,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,0,3,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,4,1,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,1,2,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",T Nagar,22000.0,0.4,30,18,1,0,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,4,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,T Nagar,22000.0,0.4,30,18,1,13,MEDIUM
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,2,12,HIGH
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,1,4,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,5,6,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Adyar,12000.0,0.2,35,15,0,2,LOW
+OTHER,Public toilet is very unhygienic.,Adyar,12000.0,0.2,35,15,0,9,MEDIUM
+STREETLIGHT,Light pole fell down.,Guindy,10000.0,0.3,20,10,1,10,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,2,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,0,8,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,1,2,LOW
+STREETLIGHT,Complete blackout in this street for two days.,Adyar,12000.0,0.2,35,15,0,2,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,0,3,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,4,2,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,2,4,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,0,5,HIGH
+OTHER,Tree branches touching electrical wires.,Anna Nagar,15000.0,0.3,45,12,1,0,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,1,28,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,2,0,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,11,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,1,0,LOW
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,2,0,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,1,3,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,4,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,5,9,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,2,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,0,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,0,5,HIGH
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,2,1,LOW
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,3,0,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,5,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,2,1,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,1,8,HIGH
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,0,1,LOW
+STREETLIGHT,Light pole fell down.,Guindy,10000.0,0.3,20,10,0,0,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,0,0,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,4,2,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Adyar,12000.0,0.2,35,15,0,2,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,4,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,1,2,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,5,1,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",T Nagar,22000.0,0.4,30,18,4,0,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,3,11,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,0,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,0,5,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,8,9,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,0,0,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,0,12,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,1,1,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,0,8,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,4,0,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,1,4,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Velachery,18000.0,0.6,25,8,4,0,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,2,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,0,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,4,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,1,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,1,1,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,5,5,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,T Nagar,22000.0,0.4,30,18,0,1,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,0,4,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,0,4,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Adyar,12000.0,0.2,35,15,0,0,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,2,3,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,3,1,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,0,5,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,2,LOW
+STREETLIGHT,Complete blackout in this street for two days.,Anna Nagar,15000.0,0.3,45,12,6,0,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,1,1,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Guindy,10000.0,0.3,20,10,3,6,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,3,5,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,3,HIGH
+OTHER,Stray dog menace in this area.,T Nagar,22000.0,0.4,30,18,0,14,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,0,12,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,0,12,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,5,1,MEDIUM
+OTHER,Stray dog menace in this area.,Guindy,10000.0,0.3,20,10,1,14,MEDIUM
+STREETLIGHT,Light pole fell down.,Velachery,18000.0,0.6,25,8,0,9,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,1,0,LOW
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,2,2,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,1,1,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Anna Nagar,15000.0,0.3,45,12,1,1,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,0,4,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,0,10,HIGH
+STREETLIGHT,Light pole fell down.,T Nagar,22000.0,0.4,30,18,5,3,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,0,30,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,1,2,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,8,10,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Guindy,10000.0,0.3,20,10,1,2,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,0,1,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,0,1,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,0,0,LOW
+OTHER,Public toilet is very unhygienic.,Adyar,12000.0,0.2,35,15,0,2,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,5,1,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,1,0,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,1,14,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,9,0,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,2,14,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,0,3,HIGH
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,1,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,0,2,LOW
+OTHER,Public toilet is very unhygienic.,Anna Nagar,15000.0,0.3,45,12,5,10,MEDIUM
+OTHER,Stray dog menace in this area.,T Nagar,22000.0,0.4,30,18,1,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,0,5,HIGH
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,0,1,LOW
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,1,4,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,10,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,6,10,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Velachery,18000.0,0.6,25,8,2,8,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,1,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,2,1,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,0,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Guindy,10000.0,0.3,20,10,3,0,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,1,3,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Guindy,10000.0,0.3,20,10,2,2,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,4,1,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,3,5,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Velachery,18000.0,0.6,25,8,3,6,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Anna Nagar,15000.0,0.3,45,12,1,5,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,4,0,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,3,0,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,2,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,3,8,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,0,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,1,19,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,1,5,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,2,0,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,0,16,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,0,13,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Guindy,10000.0,0.3,20,10,0,5,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,0,6,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,1,2,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,7,10,HIGH
+OTHER,Stray dog menace in this area.,Adyar,12000.0,0.2,35,15,0,6,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,2,3,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,0,2,HIGH
+OTHER,Illegal parking blocking the footpath.,Velachery,18000.0,0.6,25,8,1,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,2,7,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Anna Nagar,15000.0,0.3,45,12,6,1,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,5,2,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,1,5,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,1,20,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Guindy,10000.0,0.3,20,10,0,1,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,0,5,LOW
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,6,3,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,2,10,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Guindy,10000.0,0.3,20,10,2,9,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,0,0,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",Adyar,12000.0,0.2,35,15,3,4,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,0,2,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,1,0,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,7,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,0,0,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,1,3,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,3,5,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,T Nagar,22000.0,0.4,30,18,1,0,HIGH
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,8,1,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,1,3,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Anna Nagar,15000.0,0.3,45,12,0,4,HIGH
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,3,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,1,0,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,0,8,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,0,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,T Nagar,22000.0,0.4,30,18,5,0,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,2,3,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,3,6,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,0,8,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,3,3,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,1,5,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,4,0,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,0,18,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,7,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,2,4,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,7,28,HIGH
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Guindy,10000.0,0.3,20,10,2,1,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,2,10,MEDIUM
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Anna Nagar,15000.0,0.3,45,12,0,2,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,0,21,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,1,4,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Anna Nagar,15000.0,0.3,45,12,4,3,HIGH
+STREETLIGHT,Light pole fell down.,Guindy,10000.0,0.3,20,10,0,2,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,0,12,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,2,4,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,4,6,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,7,1,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,1,9,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,1,10,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,1,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,6,2,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,0,5,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,7,0,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,0,1,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,3,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,0,2,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,0,6,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,2,0,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,3,3,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,4,4,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,0,LOW
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,5,3,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,1,0,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,Anna Nagar,15000.0,0.3,45,12,1,1,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,8,0,HIGH
+OTHER,Noise pollution from nearby construction.,Guindy,10000.0,0.3,20,10,6,0,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,1,10,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,2,3,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,0,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Velachery,18000.0,0.6,25,8,2,1,HIGH
+OTHER,Stray dog menace in this area.,Adyar,12000.0,0.2,35,15,2,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,0,10,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,T Nagar,22000.0,0.4,30,18,5,9,HIGH
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,1,3,LOW
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,4,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,2,5,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,1,5,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Adyar,12000.0,0.2,35,15,2,0,LOW
+OTHER,Noise pollution from nearby construction.,T Nagar,22000.0,0.4,30,18,7,0,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,3,10,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,4,6,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,2,1,LOW
+STREETLIGHT,"No lights near the junction, prone to injury.",T Nagar,22000.0,0.4,30,18,3,7,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Guindy,10000.0,0.3,20,10,0,8,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,2,2,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,2,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,0,1,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,1,5,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,3,2,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,0,3,HIGH
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,1,2,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,1,3,HIGH
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,2,8,MEDIUM
+OTHER,Tree branches touching electrical wires.,Adyar,12000.0,0.2,35,15,0,0,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,4,5,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,0,13,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,0,2,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,0,1,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,1,8,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,2,4,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,2,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,5,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Adyar,12000.0,0.2,35,15,0,6,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,6,1,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,1,8,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,6,5,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,4,8,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,1,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,4,9,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,3,1,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,1,8,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Adyar,12000.0,0.2,35,15,1,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,0,4,MEDIUM
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Adyar,12000.0,0.2,35,15,0,9,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,2,0,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,0,3,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,4,LOW
+OTHER,Public toilet is very unhygienic.,Anna Nagar,15000.0,0.3,45,12,2,0,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,2,2,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Velachery,18000.0,0.6,25,8,0,23,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,1,6,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+STREETLIGHT,Complete blackout in this street for two days.,Adyar,12000.0,0.2,35,15,0,1,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,0,2,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,3,0,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,4,3,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,0,3,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,10,5,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",T Nagar,22000.0,0.4,30,18,2,4,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,0,LOW
+OTHER,Illegal parking blocking the footpath.,T Nagar,22000.0,0.4,30,18,2,0,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",T Nagar,22000.0,0.4,30,18,0,3,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,0,7,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,5,7,HIGH
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,2,LOW
+OTHER,Illegal parking blocking the footpath.,T Nagar,22000.0,0.4,30,18,1,13,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,1,3,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,0,7,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Anna Nagar,15000.0,0.3,45,12,2,7,HIGH
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,5,0,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Adyar,12000.0,0.2,35,15,1,1,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,1,4,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,9,3,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,5,1,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,0,8,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,3,10,MEDIUM
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,0,1,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,2,0,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,2,18,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,3,0,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,1,3,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Anna Nagar,15000.0,0.3,45,12,1,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,0,0,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,0,0,HIGH
+OTHER,Public toilet is very unhygienic.,T Nagar,22000.0,0.4,30,18,6,3,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Velachery,18000.0,0.6,25,8,1,1,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,2,0,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,2,4,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,3,0,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Velachery,18000.0,0.6,25,8,10,0,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Anna Nagar,15000.0,0.3,45,12,8,5,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,0,0,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,2,0,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,11,3,HIGH
+STREETLIGHT,Complete blackout in this street for two days.,T Nagar,22000.0,0.4,30,18,0,4,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,1,3,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,1,10,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,1,2,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,2,6,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,1,2,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,2,1,LOW
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,0,3,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,7,1,MEDIUM
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,1,16,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,1,3,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,1,0,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,2,1,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,1,2,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,4,7,HIGH
+OTHER,Noise pollution from nearby construction.,Guindy,10000.0,0.3,20,10,0,7,MEDIUM
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Velachery,18000.0,0.6,25,8,0,2,LOW
+STREETLIGHT,"No lights near the junction, prone to injury.",T Nagar,22000.0,0.4,30,18,4,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,2,5,MEDIUM
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Guindy,10000.0,0.3,20,10,1,5,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,0,3,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Anna Nagar,15000.0,0.3,45,12,2,3,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,2,0,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+OTHER,Stray dog menace in this area.,Anna Nagar,15000.0,0.3,45,12,0,6,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,2,2,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,0,1,LOW
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,2,5,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,0,0,HIGH
+OTHER,Tree branches touching electrical wires.,Adyar,12000.0,0.2,35,15,2,1,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,0,2,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,2,4,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,0,3,LOW
+OTHER,Public toilet is very unhygienic.,Adyar,12000.0,0.2,35,15,0,8,MEDIUM
+OTHER,Tree branches touching electrical wires.,Adyar,12000.0,0.2,35,15,1,4,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Anna Nagar,15000.0,0.3,45,12,2,8,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,5,2,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Adyar,12000.0,0.2,35,15,1,2,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Velachery,18000.0,0.6,25,8,5,4,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,0,0,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,0,5,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,3,9,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",T Nagar,22000.0,0.4,30,18,2,1,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,2,9,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",T Nagar,22000.0,0.4,30,18,0,5,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,5,20,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,0,0,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",T Nagar,22000.0,0.4,30,18,0,8,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,2,9,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Guindy,10000.0,0.3,20,10,1,4,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,2,4,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,2,5,LOW
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,0,3,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,9,6,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,3,2,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,2,4,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,1,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Anna Nagar,15000.0,0.3,45,12,0,4,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Anna Nagar,15000.0,0.3,45,12,2,0,LOW
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,0,15,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,0,0,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,0,28,MEDIUM
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,4,6,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,2,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,1,0,LOW
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,0,7,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,2,3,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,1,4,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,2,4,LOW
+STREETLIGHT,Light pole fell down.,T Nagar,22000.0,0.4,30,18,3,1,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,0,0,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,2,7,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,1,3,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,1,1,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,1,1,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,5,30,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,2,2,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,1,0,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",T Nagar,22000.0,0.4,30,18,1,2,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,0,1,HIGH
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,0,0,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Guindy,10000.0,0.3,20,10,1,1,LOW
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,14,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,3,10,HIGH
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,1,8,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Guindy,10000.0,0.3,20,10,0,0,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,1,3,LOW
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,0,7,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,2,0,LOW
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",T Nagar,22000.0,0.4,30,18,0,15,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,0,1,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,0,11,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,1,7,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Adyar,12000.0,0.2,35,15,1,0,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Velachery,18000.0,0.6,25,8,4,0,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",T Nagar,22000.0,0.4,30,18,1,3,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Anna Nagar,15000.0,0.3,45,12,0,11,MEDIUM
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,1,16,HIGH
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,1,0,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,7,6,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,5,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,7,3,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,0,2,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,0,1,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Velachery,18000.0,0.6,25,8,1,4,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,2,9,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,1,6,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Velachery,18000.0,0.6,25,8,1,3,LOW
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,3,14,MEDIUM
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,T Nagar,22000.0,0.4,30,18,1,3,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Adyar,12000.0,0.2,35,15,0,3,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,1,8,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,0,7,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+WATER_LEAKAGE,Severe water leakage causing flooding on the main road.,Guindy,10000.0,0.3,20,10,0,3,HIGH
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,4,10,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,8,3,MEDIUM
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,0,0,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,1,11,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Anna Nagar,15000.0,0.3,45,12,2,0,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Velachery,18000.0,0.6,25,8,2,2,LOW
+OTHER,Tree branches touching electrical wires.,Velachery,18000.0,0.6,25,8,1,1,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,1,7,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,1,7,MEDIUM
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Adyar,12000.0,0.2,35,15,0,3,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,T Nagar,22000.0,0.4,30,18,0,7,MEDIUM
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,11,MEDIUM
+OTHER,Noise pollution from nearby construction.,T Nagar,22000.0,0.4,30,18,0,0,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Adyar,12000.0,0.2,35,15,2,11,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,1,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Velachery,18000.0,0.6,25,8,3,10,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,1,17,MEDIUM
+OTHER,Stray dog menace in this area.,Guindy,10000.0,0.3,20,10,2,5,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,1,10,MEDIUM
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,1,0,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,4,6,MEDIUM
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Velachery,18000.0,0.6,25,8,0,6,HIGH
+STREETLIGHT,"No lights near the junction, prone to injury.",Adyar,12000.0,0.2,35,15,1,8,HIGH
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,1,1,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,0,3,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,0,8,MEDIUM
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,3,6,HIGH
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Adyar,12000.0,0.2,35,15,0,1,LOW
+POTHOLE,Road is completely broken after the rains.,Velachery,18000.0,0.6,25,8,2,2,LOW
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,0,4,LOW
+STREETLIGHT,"Streetlight eriyala, romba dark ah irukku.",Velachery,18000.0,0.6,25,8,7,3,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,2,0,MEDIUM
+POTHOLE,"Huge pothole in the middle of the road, very dangerous.",Guindy,10000.0,0.3,20,10,0,5,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,0,9,MEDIUM
+STREETLIGHT,Complete blackout in this street for two days.,Velachery,18000.0,0.6,25,8,2,1,LOW
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,T Nagar,22000.0,0.4,30,18,0,3,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Anna Nagar,15000.0,0.3,45,12,4,13,MEDIUM
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Adyar,12000.0,0.2,35,15,2,7,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",T Nagar,22000.0,0.4,30,18,2,11,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",T Nagar,22000.0,0.4,30,18,1,9,MEDIUM
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Guindy,10000.0,0.3,20,10,0,18,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,2,0,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",Anna Nagar,15000.0,0.3,45,12,3,1,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,2,12,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Anna Nagar,15000.0,0.3,45,12,6,0,MEDIUM
+WATER_LEAKAGE,"Mazhai thanni thengi flooding ayiduchu, no drainage.",Guindy,10000.0,0.3,20,10,3,1,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,0,10,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Adyar,12000.0,0.2,35,15,0,3,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,1,0,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,4,HIGH
+POTHOLE,Road is completely broken after the rains.,T Nagar,22000.0,0.4,30,18,0,6,LOW
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",Adyar,12000.0,0.2,35,15,2,9,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,Anna Nagar,15000.0,0.3,45,12,0,11,MEDIUM
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,3,1,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,10,4,MEDIUM
+STREETLIGHT,Light pole fell down.,Adyar,12000.0,0.2,35,15,0,3,LOW
+STREETLIGHT,"No lights near the junction, prone to injury.",Anna Nagar,15000.0,0.3,45,12,0,4,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Velachery,18000.0,0.6,25,8,2,12,HIGH
+STREETLIGHT,"Street lights are flickering, causing visibility issues.",T Nagar,22000.0,0.4,30,18,1,10,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,2,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,1,7,MEDIUM
+STREETLIGHT,Light pole fell down.,Guindy,10000.0,0.3,20,10,1,2,LOW
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",T Nagar,22000.0,0.4,30,18,2,4,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,0,3,LOW
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,2,3,MEDIUM
+OTHER,Tree branches touching electrical wires.,T Nagar,22000.0,0.4,30,18,2,4,LOW
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",T Nagar,22000.0,0.4,30,18,0,5,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Guindy,10000.0,0.3,20,10,1,2,LOW
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Anna Nagar,15000.0,0.3,45,12,0,0,LOW
+OTHER,Noise pollution from nearby construction.,Adyar,12000.0,0.2,35,15,1,2,LOW
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,0,4,LOW
+POTHOLE,Road is completely broken after the rains.,Adyar,12000.0,0.2,35,15,0,3,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Guindy,10000.0,0.3,20,10,0,1,HIGH
+POTHOLE,"Full road damage ayiduchu, vandi otta mudiyala.",Velachery,18000.0,0.6,25,8,3,2,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Adyar,12000.0,0.2,35,15,0,3,LOW
+STREETLIGHT,"No lights near the junction, prone to injury.",Adyar,12000.0,0.2,35,15,0,2,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Velachery,18000.0,0.6,25,8,0,0,HIGH
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Guindy,10000.0,0.3,20,10,1,10,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Velachery,18000.0,0.6,25,8,0,24,HIGH
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,1,2,HIGH
+GARBAGE,Waste bins are overflowing onto the street.,Adyar,12000.0,0.2,35,15,2,11,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,3,1,MEDIUM
+OTHER,Tree branches touching electrical wires.,Velachery,18000.0,0.6,25,8,0,8,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",Anna Nagar,15000.0,0.3,45,12,0,0,MEDIUM
+POTHOLE,Road is completely broken after the rains.,Guindy,10000.0,0.3,20,10,2,4,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,1,2,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,1,0,LOW
+WATER_LEAKAGE,Water pipe udanju thanni fulla waste aagudhu.,Guindy,10000.0,0.3,20,10,0,0,LOW
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Adyar,12000.0,0.2,35,15,2,14,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,T Nagar,22000.0,0.4,30,18,1,2,LOW
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Guindy,10000.0,0.3,20,10,4,5,HIGH
+GARBAGE,"School pakkathula garbage adigama irukku, please clear it.",Guindy,10000.0,0.3,20,10,2,10,HIGH
+POTHOLE,"Multiple potholes near the school zone, children are tripping.",Anna Nagar,15000.0,0.3,45,12,0,11,HIGH
+GARBAGE,"Hospital munnadi kuppai kedaikku, health hazard.",Anna Nagar,15000.0,0.3,45,12,0,0,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Anna Nagar,15000.0,0.3,45,12,1,1,MEDIUM
+GARBAGE,"Garbage not collected for 3 days, very bad smell.",T Nagar,22000.0,0.4,30,18,0,0,MEDIUM
+GARBAGE,Waste bins are overflowing onto the street.,T Nagar,22000.0,0.4,30,18,2,2,MEDIUM
+WATER_LEAKAGE,"Pipe broken, water entering nearby houses.",Adyar,12000.0,0.2,35,15,2,9,MEDIUM
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Guindy,10000.0,0.3,20,10,0,5,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",T Nagar,22000.0,0.4,30,18,1,7,HIGH
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Velachery,18000.0,0.6,25,8,3,8,MEDIUM
+STREETLIGHT,"No lights near the junction, prone to injury.",Adyar,12000.0,0.2,35,15,0,2,HIGH
+GARBAGE,"Kuppai thotti full ayiduchu, mosquitoes jasthi.",Velachery,18000.0,0.6,25,8,1,2,MEDIUM
+WATER_LEAKAGE,Drinking water is leaking from the main valve.,Anna Nagar,15000.0,0.3,45,12,0,5,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Anna Nagar,15000.0,0.3,45,12,0,2,HIGH
+STREETLIGHT,Light pole fell down.,Anna Nagar,15000.0,0.3,45,12,0,2,LOW
+POTHOLE,"Periya pothole irukku, accident aagurathu munnadi fix pannunga.",Adyar,12000.0,0.2,35,15,2,5,HIGH

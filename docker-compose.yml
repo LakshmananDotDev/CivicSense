@@ -1,0 +1,63 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: civisense_postgres
+    environment:
+      POSTGRES_DB: civisense
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d civisense"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: 
+      context: ./civisense-backend
+      dockerfile: Dockerfile
+    container_name: civisense_backend
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/civisense
+      - CIVISENSE_AI_SERVICE_URL=http://ai:8001
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  ai:
+    build:
+      context: ./civisense-ai
+      dockerfile: Dockerfile
+    container_name: civisense_ai
+    ports:
+      - "8001:8001"
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    volumes:
+      - ./civisense-ai/chroma_store:/app/chroma_store
+      - ./civisense-ai/ablation_log.jsonl:/app/ablation_log.jsonl
+      - ./civisense-ai/disagreement_log.jsonl:/app/disagreement_log.jsonl
+      - ./civisense-ai/fallback_log.jsonl:/app/fallback_log.jsonl
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  frontend:
+    build:
+      context: ./civisense-frontend
+      dockerfile: Dockerfile
+    container_name: civisense_frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8080
+
+volumes:
+  postgres_data:

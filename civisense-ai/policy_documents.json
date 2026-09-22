@@ -1,0 +1,37 @@
+[
+  {
+    "title": "City-Wide Water Leakage SLA",
+    "content": "All reported municipal water leakage incidents must be initially inspected within 12 hours of the complaint registration. If the leakage poses a flooding risk or is located in a high-vulnerability ward, the issue must be completely resolved within 48 hours to prevent severe infrastructure damage and health hazards.",
+    "ward_name": null
+  },
+  {
+    "title": "School Zone Prioritization Policy",
+    "content": "Public safety around educational institutions is of paramount importance. Any pothole, open manhole, or garbage accumulation reported on roads within a 200m radius of a registered school must be prioritized as HIGH regardless of the total reporting volume for that area. Repairs must commence within 24 hours.",
+    "ward_name": null
+  },
+  {
+    "title": "Chronic Issue Escalation Protocol",
+    "content": "To ensure citizens are heard, any single municipal issue (identical category and location) that accumulates 3 or more repeat reports within a rolling 30-day period must be automatically escalated to the Zonal Officer. These complaints bypass standard queuing and require an immediate status update to all reporting citizens.",
+    "ward_name": null
+  },
+  {
+    "title": "Velachery Monsoon Preparedness Directive",
+    "content": "Due to Velachery's high vulnerability to seasonal flooding, all stormwater drain blockages and major garbage accumulations in this ward reported between October and December must be cleared within 24 hours. Failure to meet this SLA requires a written explanation from the assigned municipal officer.",
+    "ward_name": "Velachery"
+  },
+  {
+    "title": "T Nagar Commercial Zone Traffic SLA",
+    "content": "Given the high pedestrian and vehicular density in T Nagar, any reported streetlight failures on arterial roads or major pothole disruptions must be resolved within 48 hours. Night-time repair crews must be dispatched to minimize daytime commercial disruption.",
+    "ward_name": "T Nagar"
+  },
+  {
+    "title": "Garbage Clearance Standard Operating Procedure",
+    "content": "Routine garbage collection must occur daily. However, if citizens report uncollected garbage, the local sanitary inspector must ensure clearance within 24 hours. If the ward has a population density exceeding 15,000 people per square kilometer, the clearance must happen within 12 hours to prevent disease outbreaks.",
+    "ward_name": null
+  },
+  {
+    "title": "Anna Nagar Park and Recreation Maintenance",
+    "content": "Complaints regarding broken amenities or cleanliness in public parks within Anna Nagar are subject to a 72-hour SLA. While not immediate life-safety hazards, maintaining the high quality of life in these designated green zones requires prompt attention by the horticultural department.",
+    "ward_name": "Anna Nagar"
+  }
+]

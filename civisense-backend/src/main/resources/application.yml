@@ -1,0 +1,25 @@
+server:
+  port: 8081
+spring:
+  profiles:
+    active: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/civisense
+    username: postgres
+    password: Sachinvj1265$
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+  flyway:
+    enabled: false
+
+logging:
+  level:
+    com.civisense.backend: DEBUG
+    org.hibernate.SQL: DEBUG
