@@ -9,7 +9,9 @@ public record AiScoreResponse(
     String llm_rationale,
     String recommended_action,
     List<String> policy_citations,
-    String confidence_note
+    String confidence_note,
+    Double estimated_crew_hours,
+    String resources_needed
 ) {
     public record ShapFeatureDto(
         String feature,

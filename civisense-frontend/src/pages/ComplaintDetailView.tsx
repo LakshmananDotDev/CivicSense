@@ -6,7 +6,8 @@ import { Badge } from '../components/ui/badge';
 import { Button } from '../components/ui/button';
 import { Textarea } from '../components/ui/textarea';
 import { Modal } from '../components/ui/modal';
-import { ArrowLeft, BrainCircuit, BarChart3, AlertTriangle, ShieldAlert, BookOpen } from 'lucide-react';
+import { ArrowLeft, BrainCircuit, BarChart3, AlertTriangle, ShieldAlert, BookOpen, HardHat } from 'lucide-react';
+import { type WorkInfo, STATUS_LABEL as WORK_STATUS, dayLabel, hours as fmtHours, rupees } from '../lib/resources';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 
 const AFFECTED_LABELS: Record<string, string> = {
@@ -34,6 +35,49 @@ function DetailRow({ label, value }: { label: string; value?: string | null }) {
       <dt className="text-[12px] text-slate-500 mb-0.5">{label}</dt>
       <dd className="font-medium text-slate-900">{value}</dd>
     </div>
+  );
+}
+
+/** Field-work card: AI job size, resources and the crew booking, if any. */
+function WorkCard({ work }: { work: WorkInfo }) {
+  const a = work.assignment;
+  return (
+    <Card>
+      <CardHeader className="pb-3">
+        <CardTitle className="text-[17px] flex items-center gap-2">
+          <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-accent/10 text-accent-text">
+            <HardHat className="h-4 w-4" />
+          </span>
+          Field work
+        </CardTitle>
+      </CardHeader>
+      <CardContent className="space-y-3 text-[14px]">
+        <div className="flex flex-wrap gap-x-6 gap-y-2">
+          <div>
+            <div className="text-[12px] text-slate-500">Estimated job</div>
+            <div className="font-medium text-slate-900">{fmtHours(work.estimatedHours)} · {rupees(work.estimatedCost)}</div>
+            <div className="text-[11px] text-slate-500">{work.hoursSource === 'AI estimate' ? 'Sized by the AI from the description' : 'Standard size for this type of report'}</div>
+          </div>
+          {work.resourcesNeeded && (
+            <div className="min-w-0 flex-1">
+              <div className="text-[12px] text-slate-500">Likely needs</div>
+              <div className="font-medium text-slate-900">{work.resourcesNeeded}</div>
+            </div>
+          )}
+        </div>
+        {a ? (
+          <div className="rounded-xl bg-slate-50 p-3">
+            <div className="font-medium text-slate-900">{a.crewName} · {dayLabel(a.workDate)}</div>
+            <div className="text-[12px] text-slate-500">{WORK_STATUS[a.status]} · {fmtHours(a.estimatedHours)} · {rupees(a.estimatedCost)}</div>
+            {a.reason && <p className="mt-1.5 text-[12px] leading-relaxed text-slate-600">{a.reason}</p>}
+          </div>
+        ) : (
+          <p className="text-[13px] text-slate-500">
+            No crew booked yet. <Link to="/resources" className="font-medium text-accent-text hover:underline">Plan crew work</Link>
+          </p>
+        )}
+      </CardContent>
+    </Card>
   );
 }
 
@@ -144,8 +188,16 @@ export function ComplaintDetailView() {
             <p className="eyebrow mb-1">AI recommendation</p>
             {getPriorityBadge(complaint.priorityLabel)}
           </div>
-          <Button onClick={() => handleActionClick('ACCEPTED')}>Accept & schedule</Button>
-          <Button onClick={() => handleActionClick('OVERRIDDEN')} variant="secondary">Override</Button>
+          {complaint.status === 'SCHEDULED' || complaint.status === 'RESOLVED' ? (
+            <Badge variant={complaint.status === 'RESOLVED' ? 'priorityLow' : 'secondary'} className="h-8 px-3 text-[13px]">
+              {complaint.status === 'RESOLVED' ? 'Resolved' : 'Accepted · scheduled for work'}
+            </Badge>
+          ) : (
+            <>
+              <Button onClick={() => handleActionClick('ACCEPTED')}>Accept & schedule</Button>
+              <Button onClick={() => handleActionClick('OVERRIDDEN')} variant="secondary">Override</Button>
+            </>
+          )}
         </div>
       </div>
 
@@ -221,6 +273,7 @@ export function ComplaintDetailView() {
 
         {/* Right Column: AI Explanation */}
         <div className="lg:col-span-2 space-y-6">
+          {complaint.work && <WorkCard work={complaint.work} />}
           {complaint.explanation ? (
             <>
               {/* LLM Rationale */}

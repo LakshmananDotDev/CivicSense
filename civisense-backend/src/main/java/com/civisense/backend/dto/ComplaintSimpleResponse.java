@@ -21,5 +21,6 @@ public record ComplaintSimpleResponse(
     Boolean immediateDanger,
     List<String> affectedGroups,
     String issueSince,
-    boolean hasPhoto
+    boolean hasPhoto,
+    java.time.LocalDate crewScheduledFor
 ) {}

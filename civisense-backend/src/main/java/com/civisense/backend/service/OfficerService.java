@@ -37,6 +37,9 @@ public class OfficerService {
     private final ComplaintExplanationRepository explanationRepository;
     private final OfficerActionRepository officerActionRepository;
 
+    @org.springframework.beans.factory.annotation.Autowired
+    private ResourceService resourceService;
+
     public OfficerService(ComplaintRepository complaintRepository,
                           ComplaintExplanationRepository explanationRepository,
                           OfficerActionRepository officerActionRepository) {
@@ -103,7 +106,7 @@ public class OfficerService {
             PriorityLabel.LOW, Duration.ofDays(7)
     ));
 
-    private static int statusGroup(Complaint c) {
+    static int statusGroup(Complaint c) {
         if (c.getStatus() == ComplaintStatus.RESOLVED) return 2;
         if (c.getStatus() == ComplaintStatus.SCHEDULED) return 1;
         return 0;
@@ -123,7 +126,7 @@ public class OfficerService {
         return c.getCreatedAt() != null ? c.getCreatedAt() : now;
     }
 
-    private static Instant dueAt(Complaint c, Instant now) {
+    static Instant dueAt(Complaint c, Instant now) {
         PriorityLabel p = c.getPriorityLabel() != null ? c.getPriorityLabel() : PriorityLabel.NEEDS_REVIEW;
         return createdAtOrNow(c, now).plus(RESPONSE_TARGET.get(p));
     }
@@ -132,11 +135,15 @@ public class OfficerService {
         return statusGroup(c) == 0 && now.isAfter(dueAt(c, now));
     }
 
-    private static Comparator<Complaint> rankComparator(Instant now) {
+    static Comparator<Complaint> rankComparator(Instant now) {
+        return Comparator.comparingInt(OfficerService::statusGroup).thenComparing(urgencyComparator(now));
+    }
+
+    /** Ranking without the decision-status grouping: used to order crew work. */
+    static Comparator<Complaint> urgencyComparator(Instant now) {
         return Comparator
-                .comparingInt(OfficerService::statusGroup)
                 // Someone could get hurt right now: ahead of everything else still open.
-                .thenComparing(c -> !Boolean.TRUE.equals(c.getImmediateDanger()))
+                .<Complaint, Boolean>comparing(c -> !Boolean.TRUE.equals(c.getImmediateDanger()))
                 .thenComparingInt(c -> priorityTier(c.getPriorityLabel()))
                 .thenComparing(c -> !isOverdue(c, now))
                 .thenComparing(c -> c.getImpactScore() != null ? c.getImpactScore() : 0.0, Comparator.reverseOrder())
@@ -226,7 +233,8 @@ public class OfficerService {
                 ComplaintService.splitGroups(complaint.getAffectedGroups()),
                 complaint.getIssueSince(),
                 complaint.getContactPhone(),
-                complaint.getPhotoData()
+                complaint.getPhotoData(),
+                resourceService.workInfo(complaint)
         );
     }
 
@@ -238,6 +246,10 @@ public class OfficerService {
         if (officer.getRole() != com.civisense.backend.entity.enums.Role.ADMIN && 
             !complaint.getWard().getId().equals(officer.getWard().getId())) {
             throw new org.springframework.security.access.AccessDeniedException("Complaint is not in your assigned ward");
+        }
+
+        if (request.action() != ActionType.ACCEPTED && request.action() != ActionType.OVERRIDDEN) {
+            throw new IllegalArgumentException("Use the resources endpoints to schedule or complete work.");
         }
 
         // Business Logic: Enforce overrideReason is non-null when action is OVERRIDDEN at the service layer.

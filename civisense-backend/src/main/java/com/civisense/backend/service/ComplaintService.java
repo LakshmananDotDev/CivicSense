@@ -35,6 +35,9 @@ public class ComplaintService {
     private final AiMicroserviceClient aiClient;
     private final com.civisense.backend.repository.WardRepository wardRepository;
 
+    @org.springframework.beans.factory.annotation.Autowired
+    private ResourceService resourceService;
+
     public ComplaintService(ComplaintRepository complaintRepository, 
                             ComplaintExplanationRepository explanationRepository, 
                             AiMicroserviceClient aiClient,
@@ -124,6 +127,9 @@ public class ComplaintService {
                 complaint.setPriorityLabel(PriorityLabel.NEEDS_REVIEW);
             }
             complaint.setStatus(ComplaintStatus.SUBMITTED); // Moves out of PENDING_AI_REVIEW
+            complaint.setAiEstimatedHours(response.estimated_crew_hours());
+            complaint.setAiResourcesNeeded(response.resources_needed() != null && response.resources_needed().length() > 255
+                    ? response.resources_needed().substring(0, 255) : response.resources_needed());
             if (result.fallback()) {
                 // AI service was unreachable: count the attempt so the retry sweep re-scores it later
                 complaint.setAiRetryCount(complaint.getAiRetryCount() + 1);
@@ -201,7 +207,8 @@ public class ComplaintService {
                 complaint.getImmediateDanger(),
                 splitGroups(complaint.getAffectedGroups()),
                 complaint.getIssueSince(),
-                complaint.getPhotoData() != null
+                complaint.getPhotoData() != null,
+                resourceService.scheduledDate(complaint.getId())
         );
     }
 

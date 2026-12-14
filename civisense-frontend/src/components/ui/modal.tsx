@@ -1,6 +1,7 @@
 import * as React from "react"
 import { cn } from "../../lib/utils"
 import { X } from "lucide-react"
+import { createPortal } from "react-dom"
 
 export interface ModalProps {
   isOpen: boolean
@@ -13,7 +14,9 @@ export interface ModalProps {
 export function Modal({ isOpen, onClose, title, children, className }: ModalProps) {
   if (!isOpen) return null
 
-  return (
+  // Portal to <body>: a transformed ancestor (e.g. a fade-in animation) would otherwise
+  // make "fixed" position relative to that ancestor instead of the viewport.
+  return createPortal(
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/25 backdrop-blur-md p-4 animate-fade-in">
       <div className={cn("relative w-full max-w-lg rounded-3xl bg-surface p-7 shadow-2xl animate-pop", className)}>
         <div className="mb-4 flex items-center justify-between">
@@ -28,6 +31,7 @@ export function Modal({ isOpen, onClose, title, children, className }: ModalProp
         </div>
         <div>{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body
   )
 }

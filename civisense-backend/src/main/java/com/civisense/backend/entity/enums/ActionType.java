@@ -2,5 +2,8 @@ package com.civisense.backend.entity.enums;
 
 public enum ActionType {
     ACCEPTED,
-    OVERRIDDEN
+    OVERRIDDEN,
+    ALLOCATED,
+    REASSIGNED,
+    COMPLETED
 }

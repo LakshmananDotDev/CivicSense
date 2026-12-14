@@ -16,7 +16,7 @@ function navItemsFor(role?: string): NavItem[] {
         { to: '/report', label: 'Report an Issue' },
       ];
     case 'OFFICER':
-      return [{ to: '/dashboard', label: 'Dashboard' }];
+      return [{ to: '/dashboard', label: 'Dashboard' }, { to: '/resources', label: 'Resources' }];
     case 'ADMIN':
       return [{ to: '/admin', label: 'Admin' }];
     default:

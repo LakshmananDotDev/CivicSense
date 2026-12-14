@@ -29,6 +29,7 @@ public class DataSeeder implements CommandLineRunner {
     private final UserRepository userRepository;
     private final ComplaintRepository complaintRepository;
     private final PasswordEncoder passwordEncoder;
+    private final com.civisense.backend.repository.CrewRepository crewRepository;
 
     @Override
     @Transactional
@@ -37,6 +38,7 @@ public class DataSeeder implements CommandLineRunner {
         seedWards();
         seedUsers();
         seedComplaints();
+        seedCrewsAndBudgets();
     }
 
     private void seedWards() {
@@ -181,5 +183,34 @@ public class DataSeeder implements CommandLineRunner {
         complaintRepository.saveAll(complaints);
         log.info("Successfully seeded complaints.");
     }
-}
 
+    /** Sample field crews for every ward, and a monthly work budget where none is set. Values are examples. */
+    private void seedCrewsAndBudgets() {
+        for (Ward ward : wardRepository.findAll()) {
+            if (ward.getMonthlyBudget() == null) {
+                // T Nagar gets a tighter budget so the demo shows budget-based deferral.
+                ward.setMonthlyBudget("T Nagar".equals(ward.getName()) ? 30000.0 : 50000.0);
+                wardRepository.save(ward);
+            }
+        }
+        if (crewRepository.count() > 0) {
+            log.info("Crews already seeded. Skipping.");
+            return;
+        }
+        log.info("Seeding sample field crews...");
+        for (Ward ward : wardRepository.findAll()) {
+            crew(ward, "Roads Crew A", com.civisense.backend.entity.enums.CrewSpecialty.ROADS, 8);
+            crew(ward, "Sanitation Crew", com.civisense.backend.entity.enums.CrewSpecialty.SANITATION, 6);
+            crew(ward, "Water & Drainage Crew", com.civisense.backend.entity.enums.CrewSpecialty.WATER, 8);
+            crew(ward, "Electrical Crew", com.civisense.backend.entity.enums.CrewSpecialty.ELECTRICAL, 4);
+            if ("T Nagar".equals(ward.getName())) {
+                crew(ward, "General Maintenance", com.civisense.backend.entity.enums.CrewSpecialty.GENERAL, 6);
+            }
+        }
+    }
+
+    private void crew(Ward ward, String name, com.civisense.backend.entity.enums.CrewSpecialty specialty, double hours) {
+        crewRepository.save(com.civisense.backend.entity.Crew.builder()
+                .ward(ward).name(name).specialty(specialty).hoursPerDay(hours).build());
+    }
+}

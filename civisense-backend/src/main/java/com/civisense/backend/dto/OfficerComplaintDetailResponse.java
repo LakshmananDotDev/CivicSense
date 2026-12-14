@@ -27,7 +27,8 @@ public record OfficerComplaintDetailResponse(
     List<String> affectedGroups,
     String issueSince,
     String contactPhone,
-    String photoData
+    String photoData,
+    ResourceDtos.WorkInfo work
 ) {
     public record ExplanationData(
         String topShapFeatures,

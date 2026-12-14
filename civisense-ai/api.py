@@ -42,6 +42,8 @@ class ScoreResponse(BaseModel):
     recommended_action: str
     policy_citations: List[str]
     confidence_note: Optional[str] = None
+    estimated_crew_hours: Optional[float] = None
+    resources_needed: Optional[str] = None
 
 
 # --- Endpoints ---

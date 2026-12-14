@@ -1,3 +1,4 @@
+import { dayLabel } from '../lib/resources';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../lib/api';
@@ -33,6 +34,11 @@ function progressFor(status: string): { step: number; message: string } {
     default:
       return { step: 0, message: status };
   }
+}
+
+function visitDay(iso: string) {
+  const d = dayLabel(iso);
+  return d === 'Today' || d === 'Tomorrow' ? d.toLowerCase() : `on ${d}`;
 }
 
 function timeAgo(iso: string) {
@@ -169,7 +175,11 @@ export function MyComplaintsPage() {
                     </div>
                   </div>
                   <Tracker step={step} />
-                  <p className={cn('mt-4 text-[13px]', step === 3 ? 'text-low-text font-medium' : 'text-slate-500')}>{message}</p>
+                  <p className={cn('mt-4 text-[13px]', step === 3 ? 'text-low-text font-medium' : 'text-slate-500')}>
+                    {c.crewScheduledFor && step < 3
+                      ? `A field crew is booked to visit ${visitDay(c.crewScheduledFor)}.`
+                      : message}
+                  </p>
                 </li>
               );
             })}

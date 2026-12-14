@@ -74,7 +74,9 @@ public class AiMicroserviceClient {
                 "Automated scoring failed due to network or service unavailability.",
                 "Manual review required by officer.",
                 java.util.List.of(),
-                reason
+                reason,
+                null,
+                null
         );
     }
 }

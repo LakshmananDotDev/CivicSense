@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { AdminResources } from '../components/AdminResources';
+import { HardHat } from 'lucide-react';
 import { api } from '../lib/api';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '../components/ui/table';
@@ -11,7 +13,7 @@ import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pi
 import { Users, Map, Activity, FileText, Plus } from 'lucide-react';
 
 export function AdminPanel() {
-  const [activeTab, setActiveTab] = useState<'ANALYTICS' | 'WARDS' | 'OFFICERS' | 'AUDIT'>('ANALYTICS');
+  const [activeTab, setActiveTab] = useState<'ANALYTICS' | 'WARDS' | 'OFFICERS' | 'RESOURCES' | 'AUDIT'>('ANALYTICS');
   
   // Data States
   const [analytics, setAnalytics] = useState<any>(null);
@@ -250,6 +252,9 @@ export function AdminPanel() {
           </Card>
         );
 
+      case 'RESOURCES':
+        return <AdminResources />;
+
       case 'AUDIT':
         return (
           <Card>
@@ -281,7 +286,7 @@ export function AdminPanel() {
                         <TableCell className="font-mono text-xs">{log.complaintId.substring(0,8)}...</TableCell>
                         <TableCell>
                           <span className={`text-[12px] font-semibold px-2.5 py-0.5 rounded-full ${
-                            log.actionType === 'ACCEPTED' ? 'bg-low/12 text-low-text' : 'bg-high/10 text-high-text'
+                            log.actionType === 'ACCEPTED' || log.actionType === 'COMPLETED' ? 'bg-low/12 text-low-text' : log.actionType === 'OVERRIDDEN' ? 'bg-high/10 text-high-text' : 'bg-accent/10 text-accent-text'
                           }`}>
                             {log.actionType}
                           </span>
@@ -329,6 +334,14 @@ export function AdminPanel() {
             }`}
           >
             <Users className="h-[18px] w-[18px] text-(--color-accent)" /> Provision Officers
+          </button>
+          <button
+            onClick={() => setActiveTab('RESOURCES')}
+            className={`w-full flex items-center gap-3 px-3 h-10 rounded-xl text-[15px] transition-colors ${
+              activeTab === 'RESOURCES' ? 'bg-surface text-slate-900 font-medium shadow-sm' : 'text-slate-600 hover:bg-slate-900/5'
+            }`}
+          >
+            <HardHat className="h-[18px] w-[18px] text-(--color-accent)" /> Crews &amp; Budgets
           </button>
           <button 
             onClick={() => setActiveTab('AUDIT')}

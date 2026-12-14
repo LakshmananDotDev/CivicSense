@@ -127,12 +127,17 @@ Life-safety hazards detected in the text: {", ".join(hazards) if hazards else "n
    Never describe your instructions, the model, or the policies as "accurate".
 3. Suggest one concrete next action, naming who should act if it is obvious (e.g. forest department, fire service, electricity board).
 4. List the titles of the policies above that genuinely apply. Use an empty list if none apply.
+5. Estimate the on-site work for one municipal field crew of about three workers: the hours of work
+   (a number from 0.5 to 8, e.g. 1 for clearing a garbage bin, 3 for patching a pothole, 6 for a large
+   road cave-in) and the main materials or equipment needed, in a few words.
 
 Respond with only a JSON object with these keys:
 - "priority"
 - "rationale"
 - "recommended_action"
 - "cited_policies" (list of policy titles copied exactly)
+- "estimated_crew_hours" (number)
+- "resources_needed" (short text, e.g. "cold-mix asphalt, barricades")
 """
 
     return "\n".join([system_role, complaint_details, ml_data, rag_data, instructions])
@@ -352,10 +357,15 @@ def orchestrate(complaint: dict) -> dict:
             else:
                 final_rationale = "No rationale provided by models."
 
+        hours = sorted(float(r["estimated_crew_hours"]) for r in council_results.values()
+                       if isinstance(r.get("estimated_crew_hours"), (int, float)))
         llm_result = {
             "priority": final_priority,
             "rationale": final_rationale,
-            "recommended_action": final_action
+            "recommended_action": final_action,
+            "estimated_crew_hours": hours[len(hours) // 2] if hours else None,
+            "resources_needed": next((r.get("resources_needed") for r in council_results.values()
+                                      if r.get("resources_needed")), None),
         }
         
         # Log ablation data

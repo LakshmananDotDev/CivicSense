@@ -16,6 +16,7 @@ import { OfficerDashboard } from './pages/OfficerDashboard';
 import { ComplaintDetailView } from './pages/ComplaintDetailView';
 
 import { AdminPanel } from './pages/AdminPanel';
+import { ResourcesPage } from './pages/ResourcesPage';
 
 const UnauthorizedPage = () => (
   <div className="mx-auto max-w-md px-5 py-28 text-center animate-fade-up">
@@ -49,6 +50,7 @@ function App() {
             <Route element={<ProtectedRoute allowedRoles={['OFFICER']} />}>
               <Route path="/dashboard" element={<OfficerDashboard />} />
               <Route path="/dashboard/complaints/:id" element={<ComplaintDetailView />} />
+              <Route path="/resources" element={<ResourcesPage />} />
             </Route>
 
             {/* Admin Routes */}

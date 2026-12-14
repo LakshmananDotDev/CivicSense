@@ -117,7 +117,10 @@ public class AdminService {
 
         // Override rate (% of AI recommendations officers disagreed with)
         List<OfficerAction> allActions = officerActionRepository.findAll();
-        long totalActions = allActions.size();
+        // Only accept/override decisions count; crew scheduling actions are not AI verdicts.
+        long totalActions = allActions.stream()
+                .filter(a -> a.getAction() == ActionType.ACCEPTED || a.getAction() == ActionType.OVERRIDDEN)
+                .count();
         long overrideCount = allActions.stream()
                 .filter(a -> a.getAction() == ActionType.OVERRIDDEN)
                 .count();

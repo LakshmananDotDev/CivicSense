@@ -95,6 +95,13 @@ public class Complaint {
     @Enumerated(EnumType.STRING)
     private PriorityLabel priorityLabel;
 
+    /** AI estimate of on-site crew hours (0.5-8). Null for reports scored before this existed. */
+    private Double aiEstimatedHours;
+
+    /** AI's short list of materials / equipment the job needs. */
+    @Column(length = 255)
+    private String aiResourcesNeeded;
+
     @Column(nullable = false, columnDefinition = "integer default 0")
     @Builder.Default
     private int aiRetryCount = 0;

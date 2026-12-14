@@ -100,6 +100,20 @@ def validate_consistency(ml_priority: str, llm_priority: str, complaint_id: str 
 SCORE_BANDS = {"HIGH": (70, 100), "MEDIUM": (40, 69), "LOW": (0, 39)}
 
 
+def crew_estimate(llm_result):
+    """AI's estimate of field-crew hours (clamped to 0.5-8) and resources, or (None, None)."""
+    hours = llm_result.get("estimated_crew_hours")
+    try:
+        hours = round(min(8.0, max(0.5, float(hours))) * 2) / 2
+    except (TypeError, ValueError):
+        hours = None
+    resources = llm_result.get("resources_needed")
+    if isinstance(resources, list):
+        resources = ", ".join(str(r) for r in resources)
+    resources = str(resources).strip()[:200] if resources else None
+    return hours, resources
+
+
 def banded_score(ml_score, final_priority: str) -> float:
     """
     Keeps the 0-100 score consistent with the final priority, so officers never see
@@ -144,7 +158,9 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
             "llm_rationale": llm_result.get("rationale", "Automated pipeline deferred."),
             "recommended_action": llm_result.get("recommended_action", "Manual review required."),
             "policy_citations": [],
-            "confidence_note": fallback_reason or "The AI pipeline could not confidently score this complaint."
+            "confidence_note": fallback_reason or "The AI pipeline could not confidently score this complaint.",
+            "estimated_crew_hours": crew_estimate(llm_result)[0],
+            "resources_needed": crew_estimate(llm_result)[1],
         }
 
 
@@ -183,5 +199,7 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
         "llm_rationale": llm_result.get("rationale", ""),
         "recommended_action": llm_result.get("recommended_action", ""),
         "policy_citations": policy_citations,
-        "confidence_note": confidence_note
+        "confidence_note": confidence_note,
+        "estimated_crew_hours": crew_estimate(llm_result)[0],
+        "resources_needed": crew_estimate(llm_result)[1],
     }

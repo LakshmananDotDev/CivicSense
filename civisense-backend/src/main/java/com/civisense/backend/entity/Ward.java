@@ -49,6 +49,9 @@ public class Ward {
 
     private Integer hospitalCount;
 
+    /** Monthly budget for field work in rupees (labour + materials). Null means no limit. */
+    private Double monthlyBudget;
+
     @CreationTimestamp
     @Column(updatable = false)
     private Instant createdAt;
