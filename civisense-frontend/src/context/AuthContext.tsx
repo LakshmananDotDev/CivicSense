@@ -33,7 +33,8 @@ const decodeJwt = (token: string): User | null => {
     // Standard claims from Spring Boot JWT
     return {
       id: parsed.sub || '',
-      email: parsed.email || '',
+      // The backend puts the email in the standard "sub" claim.
+      email: parsed.email || (String(parsed.sub || '').includes('@') ? parsed.sub : ''),
       role: parsed.role || 'CITIZEN',
       wardId: parsed.wardId,
     };

@@ -3,18 +3,18 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "../../lib/utils"
 
 const badgeVariants = cva(
-  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
+  "inline-flex items-center gap-1 rounded-full border border-transparent px-2.5 py-0.5 text-[12px] font-semibold tracking-[-0.005em] whitespace-nowrap transition-colors",
   {
     variants: {
       variant: {
-        default: "border-transparent bg-slate-900 text-slate-50 hover:bg-slate-900/80",
-        secondary: "border-transparent bg-slate-100 text-slate-900 hover:bg-slate-100/80",
-        destructive: "border-transparent bg-red-500 text-slate-50 hover:bg-red-500/80",
-        outline: "text-slate-950",
-        priorityHigh: "border-transparent bg-red-100 text-red-800",
-        priorityMedium: "border-transparent bg-amber-100 text-amber-800",
-        priorityLow: "border-transparent bg-green-100 text-green-800",
-        priorityReview: "border-transparent bg-blue-100 text-blue-800",
+        default: "bg-slate-900 text-slate-50",
+        secondary: "bg-slate-100 text-slate-700",
+        destructive: "bg-high text-surface",
+        outline: "border-slate-300 text-slate-700",
+        priorityHigh: "bg-high/10 text-high-text",
+        priorityMedium: "bg-medium/12 text-medium-text",
+        priorityLow: "bg-low/12 text-low-text",
+        priorityReview: "bg-accent/10 text-accent-text",
       },
     },
     defaultVariants: {

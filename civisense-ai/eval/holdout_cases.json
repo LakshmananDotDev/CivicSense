@@ -1,0 +1,20 @@
+{
+  "note": "Held-out cases written after the v3 prompt was finalised; the prompt was not tuned on these. Labels are the assistant's rubric judgement, not official ground truth.",
+  "cases": [
+    {"id": 101, "category": "OTHER", "ward": "Velachery", "repeat": 0, "days": 0, "label": "HIGH", "description": "Crocodile spotted in the lake canal next to the walking track, people still walking there."},
+    {"id": 102, "category": "STREETLIGHT", "ward": "Guindy", "repeat": 1, "days": 0, "label": "HIGH", "description": "Junction box door is open and bare cables are exposed at child height near the bus stop."},
+    {"id": 103, "category": "OTHER", "ward": "T Nagar", "repeat": 0, "days": 0, "label": "HIGH", "description": "Balcony of an old building on Pondy Bazaar is cracking and pieces of concrete are falling on the pavement."},
+    {"id": 104, "category": "POTHOLE", "ward": "Adyar", "repeat": 2, "days": 1, "label": "HIGH", "description": "Road caved in after the metro digging, a big sinkhole has opened in the middle lane."},
+    {"id": 105, "category": "OTHER", "ward": "Anna Nagar", "repeat": 0, "days": 0, "label": "HIGH", "description": "Veetu pakkathula current wire kizha thongudhu, mazhai peiyudhu, pasanga vilayaduranga."},
+    {"id": 106, "category": "WATER_LEAKAGE", "ward": "Velachery", "repeat": 1, "days": 2, "label": "MEDIUM", "description": "Drinking water coming from the tap is yellow and smells bad for two days."},
+    {"id": 107, "category": "GARBAGE", "ward": "Guindy", "repeat": 2, "days": 6, "label": "MEDIUM", "description": "Dead dog lying on the roadside for two days, smell is spreading to houses."},
+    {"id": 108, "category": "STREETLIGHT", "ward": "Anna Nagar", "repeat": 1, "days": 5, "label": "MEDIUM", "description": "Traffic signal at the 2nd Avenue junction is not working, police are not there and traffic is chaotic."},
+    {"id": 109, "category": "OTHER", "ward": "Adyar", "repeat": 3, "days": 8, "label": "MEDIUM", "description": "Rain water stagnant on our street for a week after the rain, mosquitoes breeding."},
+    {"id": 110, "category": "GARBAGE", "ward": "T Nagar", "repeat": 1, "days": 3, "label": "MEDIUM", "description": "Vandi varala, rendu vaaram ah veettu kuppai eduthukala."},
+    {"id": 111, "category": "OTHER", "ward": "Velachery", "repeat": 0, "days": 4, "label": "LOW", "description": "The clock tower at the hospital roundabout shows the wrong time."},
+    {"id": 112, "category": "OTHER", "ward": "Guindy", "repeat": 0, "days": 2, "label": "LOW", "description": "Footpath tiles have a few chipped edges near the shops."},
+    {"id": 113, "category": "OTHER", "ward": "Anna Nagar", "repeat": 0, "days": 6, "label": "LOW", "description": "Flower plants in the school road median have dried up."},
+    {"id": 114, "category": "OTHER", "ward": "Adyar", "repeat": 0, "days": 3, "label": "LOW", "description": "Graffiti on the wall of the bus depot."},
+    {"id": 115, "category": "STREETLIGHT", "ward": "T Nagar", "repeat": 0, "days": 1, "label": "LOW", "description": "Street light is still switched on during the day near the market."}
+  ]
+}

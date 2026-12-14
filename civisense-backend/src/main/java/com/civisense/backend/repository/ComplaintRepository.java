@@ -16,4 +16,10 @@ public interface ComplaintRepository extends JpaRepository<Complaint, UUID> {
     List<Complaint> findByWardId(UUID wardId);
     
     int countByWardIdAndCategoryAndCreatedAtAfter(UUID wardId, com.civisense.backend.entity.enums.ComplaintCategory category, Instant date);
+
+    List<Complaint> findByPriorityLabelAndAiRetryCountLessThan(
+            com.civisense.backend.entity.enums.PriorityLabel priorityLabel, int maxRetries);
+
+    List<Complaint> findByStatusAndUpdatedAtBefore(
+            com.civisense.backend.entity.enums.ComplaintStatus status, Instant cutoff);
 }

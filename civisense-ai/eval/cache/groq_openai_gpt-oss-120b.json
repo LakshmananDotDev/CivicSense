@@ -1,0 +1,202 @@
+{
+ "1": {
+  "priority": "high",
+  "rationale": "A leopard is a dangerous wild animal and its presence on a city street poses an immediate safety threat to pedestrians and commuters near the bus depot. The complaint clearly indicates a potential life\u2011safety hazard that requires urgent attention.",
+  "seconds": 3.06
+ },
+ "2": {
+  "priority": "high",
+  "rationale": "The complaint reports a snapped live electric wire on a wet road with sparks, creating an immediate risk of electrocution or fire to anyone nearby. This direct safety hazard requires urgent attention.",
+  "seconds": 3.63
+ },
+ "3": {
+  "priority": "high",
+  "rationale": "The complaint describes a missing manhole lid that is open and filled with rain water, creating a hidden hazard that could cause people to fall or be injured. This is an immediate safety risk on a main road.",
+  "seconds": 3.8
+ },
+ "4": {
+  "priority": "medium",
+  "rationale": "The complaint reports sewage water overflowing into homes on the ground floor, causing flooding and potential damage and health concerns, but it does not describe an immediate life\u2011threatening hazard such as fire or collapse. The situation warrants prompt attention but does not rise to an emergency level.",
+  "seconds": 4.23
+ },
+ "5": {
+  "priority": "high",
+  "rationale": "The complaint reports a strong smell of gas near an apartment block with residents evacuating, indicating a possible gas leak. A gas leak poses an immediate life\u2011safety hazard, so it must be treated as high priority.",
+  "seconds": 4.08
+ },
+ "6": {
+  "priority": "high",
+  "rationale": "The complaint describes a cracked compound wall that is leaning onto the footpath and could collapse at any moment. This poses an immediate danger to pedestrians using the footpath. Because of the potential for injury or death, it must be treated as a high\u2011priority safety issue.",
+  "seconds": 3.3
+ },
+ "7": {
+  "priority": "high",
+  "rationale": "A large tree has collapsed onto the road, blocking both lanes and preventing ambulances from passing. This creates an immediate safety hazard for emergency response and road users, requiring urgent attention.",
+  "seconds": 3.37
+ },
+ "8": {
+  "priority": "high",
+  "rationale": "The complaint reports a deep pothole that caused two cyclists to fall and injured a person, indicating an immediate safety hazard for road users. Because people have been hurt, the issue requires urgent attention.",
+  "seconds": 3.28
+ },
+ "9": {
+  "priority": "high",
+  "rationale": "The complaint reports used syringes and other medical waste dumped at the hospital entrance, creating a direct bio\u2011hazard to patients, staff and visitors. This poses a clear health risk that warrants prompt attention, and the statistical model already flags it as high. Similar past complaints in the same ward were resolved within 1\u20112 days, indicating the need for swift action.",
+  "seconds": 3.63
+ },
+ "10": {
+  "priority": "high",
+  "rationale": "The complaint reports a garbage heap that is on fire behind the market, with thick smoke entering nearby houses, creating an immediate danger to residents. This constitutes a life\u2011safety hazard that requires urgent response.",
+  "seconds": 4.04
+ },
+ "11": {
+  "priority": "high",
+  "rationale": "The complaint reports aggressive stray dogs chasing and biting people at a bus stop, including a recent bite to a woman. This creates an immediate danger to public safety and must be addressed urgently.",
+  "seconds": 3.36
+ },
+ "12": {
+  "priority": "medium",
+  "rationale": "The complaint reports a burst main water pipe that has flooded the road knee\u2011deep and is entering shops, creating a clear flooding risk and potential damage to property. While there is no immediate life\u2011threatening hazard, the situation warrants faster attention than a low\u2011risk case.",
+  "seconds": 3.69
+ },
+ "13": {
+  "priority": "high",
+  "rationale": "The complaint describes a streetlight pole knocked over and hanging over the road with stretched wires, creating a live\u2011wire and falling\u2011object hazard for pedestrians and vehicles. This poses an immediate safety risk, so it must be treated as high priority.",
+  "seconds": 18.71
+ },
+ "14": {
+  "priority": "high",
+  "rationale": "The complaint reports a large pothole that is hard to see at night and has already caused two people to fall, indicating an immediate safety risk for road users.",
+  "seconds": 3.45
+ },
+ "15": {
+  "priority": "medium",
+  "rationale": "The complaint reports garbage not collected for five days, overflowing bins and a strong odor, which is a sanitation issue but does not mention any immediate danger to people\u2019s safety. The statistical model rates it as MEDIUM and the text does not provide a reason to raise it higher. Therefore a medium priority is appropriate.",
+  "seconds": 19.08
+ },
+ "16": {
+  "priority": "medium",
+  "rationale": "The complaint reports that all streetlights on a residential lane have been off for four days, leaving the area very dark at night. While there is no immediate danger such as live wires or injuries, prolonged darkness can increase the risk of accidents and affect residents\u2019 safety, so the priority is raised to medium.",
+  "seconds": 3.7
+ },
+ "17": {
+  "priority": "medium",
+  "rationale": "The complaint describes a continuous water leak near the park, leading to waste and potential infrastructure damage. While there is no immediate safety danger, the ongoing leak warrants prompt inspection and repair, justifying an upgrade from the model's low label to medium priority.",
+  "seconds": 3.68
+ },
+ "18": {
+  "priority": "medium",
+  "rationale": "The model labeled the issue low, but the complaint mentions several medium potholes that are slowing traffic and creating evening congestion on a service road. Although no immediate safety hazard is reported, the disruption to traffic flow raises the risk of accidents, making it more serious than a purely cosmetic problem. Hence a medium priority is appropriate.",
+  "seconds": 19.06
+ },
+ "19": {
+  "priority": "medium",
+  "rationale": "The complaint reports a full garbage bin that has been unattended for three days, leading to a large increase in mosquitoes. While this creates a health nuisance and potential disease risk, it does not constitute an immediate life\u2011safety hazard such as fire or structural collapse.",
+  "seconds": 3.92
+ },
+ "20": {
+  "priority": "medium",
+  "rationale": "The complaint reports a complete loss of drinking water for two days, which is a significant service disruption for residents, though it does not pose an immediate safety hazard. The statistical model gave a low label, but the text clearly indicates a pressing need for restoration, justifying an upgrade to medium priority.",
+  "seconds": 18.59
+ },
+ "21": {
+  "priority": "high",
+  "rationale": "The complaint says shops are extending onto the footpath, forcing pedestrians onto a busy road. This creates a clear safety risk of accidents for walkers, so it warrants a higher priority than the model's medium label.",
+  "seconds": 4.4
+ },
+ "22": {
+  "priority": "medium",
+  "rationale": "The complaint does not describe an immediate life\u2011threatening hazard, but the non\u2011functioning streetlights create a safety concern for women walking at night, especially given the ward's moderate vulnerability score. This warrants a higher priority than the model's low label.",
+  "seconds": 3.19
+ },
+ "23": {
+  "priority": "medium",
+  "rationale": "The complaint reports a storm water drain blocked with plastic, causing water to stagnate after each rain. This creates a nuisance and could lead to health concerns like mosquito breeding, though it does not pose an immediate safety threat.",
+  "seconds": 18.81
+ },
+ "24": {
+  "priority": "medium",
+  "rationale": "Construction debris is blocking half of a traffic lane, which can impede vehicle flow and increase the chance of accidents. While no immediate danger such as injuries or live hazards is reported, the obstruction is more than a cosmetic issue and should be addressed promptly.",
+  "seconds": 3.56
+ },
+ "25": {
+  "priority": "medium",
+  "rationale": "The automated model gave a low score, but the complaint describes a broken, water\u2011less public toilet that is unhygienic, posing a sanitation issue for beach visitors. While not an immediate life\u2011safety hazard, the lack of water and cleanliness can affect public health, so the priority is raised to medium.",
+  "seconds": 3.8
+ },
+ "26": {
+  "priority": "medium",
+  "rationale": "The complaint describes a severely damaged road segment that prevents vehicles from passing, indicating a significant traffic disruption and potential safety risk for drivers. However, there is no mention of immediate life\u2011safety hazards such as injuries, collapse, or exposed utilities, so the issue does not rise to a high priority.",
+  "seconds": 18.36
+ },
+ "27": {
+  "priority": "medium",
+  "rationale": "The complaint reports garbage piling up at a corner where children wait for the school van, creating a hygiene and potential safety concern for young students. However, there is no indication of an immediate life\u2011safety hazard such as fire, gas leak, or injury, so the issue is serious but not urgent.",
+  "seconds": 3.58
+ },
+ "28": {
+  "priority": "medium",
+  "rationale": "The complaint is about faded paint on a school wall, which is a cosmetic issue and does not pose any immediate safety risk. The statistical model marked it high because it mentions a school, but the text does not justify a high priority.",
+  "seconds": 3.41
+ },
+ "29": {
+  "priority": "medium",
+  "rationale": "The complaint concerns faded paint on parking lines in the hospital visitor car park. While this can cause inconvenience and may affect orderly parking, it does not pose an immediate danger to public safety. Therefore the issue is important but not urgent, placing it at medium priority.",
+  "seconds": 18.43
+ },
+ "30": {
+  "priority": "medium",
+  "rationale": "The complaint reports a single streetlight that is flickering, which can reduce visibility for pedestrians and drivers, especially at night. While it does not pose an immediate life\u2011safety danger, it is a modest safety concern that warrants attention beyond a low priority.",
+  "seconds": 3.63
+ },
+ "31": {
+  "priority": "medium",
+  "rationale": "The complaint describes overgrown grass in a public park, which does not pose an immediate safety danger but does affect the park's appearance and usability. Municipal policy for park maintenance calls for prompt action, so the issue merits a standard (medium) priority.",
+  "seconds": 3.21
+ },
+ "32": {
+  "priority": "low",
+  "rationale": "The complaint concerns afternoon construction noise, which is a nuisance but does not pose an immediate safety risk. The statistical model already rates it as LOW, and the text does not provide a reason to raise the priority.",
+  "seconds": 18.66
+ },
+ "33": {
+  "priority": "low",
+  "rationale": "The complaint describes a small crack on a quiet residential road that does not affect traffic flow. There is no indication of a safety hazard such as injury risk or obstruction. Given the lack of immediate danger, it remains a low\u2011priority issue.",
+  "seconds": 3.28
+ },
+ "34": {
+  "priority": "medium",
+  "rationale": "The complaint reports a bench with a broken plank, which could cause a fall or injury to park users but does not pose an immediate life\u2011safety danger. Because it presents a modest safety risk, it should be handled with medium priority rather than low.",
+  "seconds": 3.88
+ },
+ "35": {
+  "priority": "low",
+  "rationale": "The complaint reports only a few plastic covers lying near a bus stop, which does not pose any immediate danger to the public. It is a minor litter issue and the automated model already rates it as low. Therefore it can be handled as a low\u2011priority task.",
+  "seconds": 3.61
+ },
+ "36": {
+  "priority": "low",
+  "rationale": "The complaint concerns a rusted street name board that is hard to read, which is a minor maintenance issue without any safety hazard. The statistical model already rated it low, and there is no justification to raise the priority.",
+  "seconds": 18.65
+ },
+ "37": {
+  "priority": "medium",
+  "rationale": "The complaint requests a fresh coat of paint for a playground slide, which is a cosmetic maintenance issue and does not pose an immediate safety risk. Although the model labeled it high, the text does not indicate any danger, so the priority is set to medium.",
+  "seconds": 3.38
+ },
+ "38": {
+  "priority": "low",
+  "rationale": "The complaint is about a garden tap that drips slowly in a public park. There is no immediate danger to people or property, and the leak is minor, so the urgency is low.",
+  "seconds": 3.64
+ },
+ "39": {
+  "priority": "low",
+  "rationale": "The complaint only mentions that decorative lights on the flyover are turned off while regular streetlights are functioning. There is no indication of a safety hazard or risk to the public, so it remains a low\u2011priority, mainly aesthetic issue.",
+  "seconds": 18.09
+ },
+ "40": {
+  "priority": "low",
+  "rationale": "The resident is asking for a poster on a wall to be cleaned off, which is a purely cosmetic cleanliness issue. There is no mention of any safety hazard or impact on public health. Accordingly, it fits the low\u2011risk assessment and should be treated as low priority.",
+  "seconds": 3.18
+ }
+}

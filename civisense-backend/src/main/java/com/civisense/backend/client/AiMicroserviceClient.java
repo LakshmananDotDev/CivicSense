@@ -19,20 +19,50 @@ public class AiMicroserviceClient {
         this.aiWebClient = aiWebClient;
     }
 
-    public AiScoreResponse scoreAndExplain(AiScoreRequest request) {
+    /**
+     * Wraps the AI answer with whether it came from the fallback path, so callers can
+     * distinguish a real NEEDS_REVIEW verdict from "the service was unreachable"
+     * and retry the latter later.
+     */
+    public record ScoreResult(AiScoreResponse response, boolean fallback) {
+        static ScoreResult success(AiScoreResponse response) {
+            return new ScoreResult(response, false);
+        }
+
+        static ScoreResult fallback(AiScoreResponse response) {
+            return new ScoreResult(response, true);
+        }
+    }
+
+    public ScoreResult scoreAndExplain(AiScoreRequest request) {
         try {
-            return aiWebClient.post()
+            AiScoreResponse response = aiWebClient.post()
                     .uri("/score-and-explain")
                     .bodyValue(request)
                     .retrieve()
                     .bodyToMono(AiScoreResponse.class)
                     .block(); // Synchronous call relative to this thread. Will be wrapped in @Async elsewhere.
+            return ScoreResult.success(response);
         } catch (WebClientResponseException e) {
             logger.error("AI Service returned an error response: {} {}", e.getStatusCode(), e.getResponseBodyAsString());
-            return getFallbackResponse("AI Service returned HTTP " + e.getStatusCode());
+            return ScoreResult.fallback(getFallbackResponse("AI Service returned HTTP " + e.getStatusCode()));
         } catch (Exception e) {
             logger.error("Failed to connect or time out while calling AI Service", e);
-            return getFallbackResponse("Connection failed or timed out: " + e.getMessage());
+            return ScoreResult.fallback(getFallbackResponse("Connection failed or timed out: " + e.getMessage()));
+        }
+    }
+
+    public boolean isHealthy() {
+        try {
+            String response = aiWebClient.get()
+                    .uri("/health")
+                    .retrieve()
+                    .bodyToMono(String.class)
+                    .block(java.time.Duration.ofSeconds(5));
+            return response != null;
+        } catch (Exception e) {
+            logger.debug("AI health probe failed: {}", e.getMessage());
+            return false;
         }
     }
 

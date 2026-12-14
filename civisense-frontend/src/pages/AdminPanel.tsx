@@ -115,27 +115,27 @@ export function AdminPanel() {
             <div className="grid md:grid-cols-3 gap-6">
               <Card>
                 <CardHeader className="pb-2">
-                  <CardTitle className="text-sm font-medium text-slate-500">Total Reports</CardTitle>
+                  <CardTitle className="text-[13px] font-medium text-slate-500 tracking-normal">Total Reports</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="text-3xl font-bold text-slate-900">{analytics?.totalComplaints || 0}</div>
+                  <div className="text-[34px] font-semibold tracking-[-0.03em] text-slate-900">{analytics?.totalComplaints || 0}</div>
                 </CardContent>
               </Card>
               <Card>
                 <CardHeader className="pb-2">
-                  <CardTitle className="text-sm font-medium text-slate-500">AI Override Rate</CardTitle>
+                  <CardTitle className="text-[13px] font-medium text-slate-500 tracking-normal">AI Override Rate</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="text-3xl font-bold text-red-600">{analytics?.overrideRatePercentage?.toFixed(1) || 0}%</div>
+                  <div className="text-[34px] font-semibold tracking-[-0.03em] text-high">{analytics?.overrideRatePercentage?.toFixed(1) || 0}%</div>
                   <p className="text-xs text-slate-500 mt-1">Percentage of AI recommendations rejected by officers</p>
                 </CardContent>
               </Card>
               <Card>
                 <CardHeader className="pb-2">
-                  <CardTitle className="text-sm font-medium text-slate-500">Avg. Resolution Time</CardTitle>
+                  <CardTitle className="text-[13px] font-medium text-slate-500 tracking-normal">Avg. Resolution Time</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="text-3xl font-bold text-slate-900">{analytics?.averageResolutionTimeDays?.toFixed(1) || 0} days</div>
+                  <div className="text-[34px] font-semibold tracking-[-0.03em] text-slate-900">{analytics?.averageResolutionTimeDays?.toFixed(1) || 0} days</div>
                 </CardContent>
               </Card>
             </div>
@@ -148,10 +148,10 @@ export function AdminPanel() {
                 {wardChartData.length > 0 ? (
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart data={wardChartData}>
-                      <XAxis dataKey="name" tick={{fontSize: 12}} />
-                      <YAxis allowDecimals={false} />
-                      <Tooltip cursor={{fill: '#f1f5f9'}} />
-                      <Bar dataKey="complaints" fill="#0f766e" radius={[4, 4, 0, 0]} />
+                      <XAxis dataKey="name" tick={{fontSize: 12, fill: 'var(--color-slate-600)'}} />
+                      <YAxis allowDecimals={false} tick={{fontSize: 12, fill: 'var(--color-slate-600)'}} />
+                      <Tooltip cursor={{fill: 'var(--color-slate-100)'}} contentStyle={{background: 'var(--color-surface)', color: 'var(--color-slate-900)', borderRadius: 12, border: 'none'}} />
+                      <Bar dataKey="complaints" fill="var(--color-accent)" radius={[6, 6, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 ) : (
@@ -171,7 +171,7 @@ export function AdminPanel() {
                 <CardDescription>Manage administrative wards and their statistical data.</CardDescription>
               </div>
               <Button onClick={() => setIsWardModalOpen(true)} size="sm">
-                <Plus className="h-4 w-4 mr-2" /> Add Ward
+                <Plus className="h-4 w-4" /> Add Ward
               </Button>
             </CardHeader>
             <CardContent>
@@ -187,7 +187,7 @@ export function AdminPanel() {
                 </TableHeader>
                 <TableBody>
                   {wards.length === 0 ? (
-                    <TableRow><TableCell colSpan={5} className="text-center py-4">No wards found</TableCell></TableRow>
+                    <TableRow><TableCell colSpan={5} className="text-center py-10 text-slate-500">No wards found</TableCell></TableRow>
                   ) : (
                     wards.map((w) => (
                       <TableRow key={w.id}>
@@ -218,7 +218,7 @@ export function AdminPanel() {
                 api.get('/admin/wards').then(res => setWards(res.data));
                 setIsOfficerModalOpen(true);
               }} size="sm">
-                <Plus className="h-4 w-4 mr-2" /> Provision Officer
+                <Plus className="h-4 w-4" /> Provision Officer
               </Button>
             </CardHeader>
             <CardContent>
@@ -232,14 +232,14 @@ export function AdminPanel() {
                 </TableHeader>
                 <TableBody>
                   {officers.length === 0 ? (
-                    <TableRow><TableCell colSpan={3} className="text-center py-4">No officers found (or API not implemented)</TableCell></TableRow>
+                    <TableRow><TableCell colSpan={3} className="text-center py-10 text-slate-500">No officers found (or API not implemented)</TableCell></TableRow>
                   ) : (
                     officers.map((o) => (
                       <TableRow key={o.id}>
                         <TableCell className="font-medium">{o.email}</TableCell>
                         <TableCell>{o.wardName}</TableCell>
                         <TableCell>
-                          <span className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">{o.role}</span>
+                          <span className="bg-accent/10 text-accent-text text-[12px] font-semibold px-2.5 py-0.5 rounded-full">{o.role}</span>
                         </TableCell>
                       </TableRow>
                     ))
@@ -270,7 +270,7 @@ export function AdminPanel() {
                 </TableHeader>
                 <TableBody>
                   {auditLogs.length === 0 ? (
-                    <TableRow><TableCell colSpan={5} className="text-center py-4">No audit logs found</TableCell></TableRow>
+                    <TableRow><TableCell colSpan={5} className="text-center py-10 text-slate-500">No audit logs found</TableCell></TableRow>
                   ) : (
                     auditLogs.map((log) => (
                       <TableRow key={log.actionId}>
@@ -280,8 +280,8 @@ export function AdminPanel() {
                         <TableCell className="text-xs">{log.officerEmail}</TableCell>
                         <TableCell className="font-mono text-xs">{log.complaintId.substring(0,8)}...</TableCell>
                         <TableCell>
-                          <span className={`text-xs font-bold px-2 py-1 rounded-full ${
-                            log.actionType === 'ACCEPTED' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
+                          <span className={`text-[12px] font-semibold px-2.5 py-0.5 rounded-full ${
+                            log.actionType === 'ACCEPTED' ? 'bg-low/12 text-low-text' : 'bg-high/10 text-high-text'
                           }`}>
                             {log.actionType}
                           </span>
@@ -301,42 +301,42 @@ export function AdminPanel() {
   };
 
   return (
-    <div className="container mx-auto px-4 py-8 max-w-7xl flex flex-col md:flex-row gap-8">
+    <div className="mx-auto px-5 py-10 max-w-7xl flex flex-col md:flex-row gap-8 animate-fade-up">
       {/* Sidebar Navigation */}
       <div className="w-full md:w-64 shrink-0">
-        <h1 className="text-2xl font-bold text-slate-900 mb-6">Admin Panel</h1>
-        <nav className="space-y-2">
+        <h1 className="text-[28px] font-semibold tracking-[-0.03em] text-slate-900 mb-5 px-3">Admin</h1>
+        <nav className="space-y-0.5">
           <button 
             onClick={() => setActiveTab('ANALYTICS')}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-colors ${
-              activeTab === 'ANALYTICS' ? 'bg-teal-50 text-(--color-civic-teal) font-medium' : 'text-slate-600 hover:bg-slate-100'
+            className={`w-full flex items-center gap-3 px-3 h-10 rounded-xl text-[15px] transition-colors ${
+              activeTab === 'ANALYTICS' ? 'bg-surface text-slate-900 font-medium shadow-sm' : 'text-slate-600 hover:bg-slate-900/5'
             }`}
           >
-            <Activity className="h-5 w-5" /> System Analytics
+            <Activity className="h-[18px] w-[18px] text-(--color-accent)" /> System Analytics
           </button>
           <button 
             onClick={() => setActiveTab('WARDS')}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-colors ${
-              activeTab === 'WARDS' ? 'bg-teal-50 text-(--color-civic-teal) font-medium' : 'text-slate-600 hover:bg-slate-100'
+            className={`w-full flex items-center gap-3 px-3 h-10 rounded-xl text-[15px] transition-colors ${
+              activeTab === 'WARDS' ? 'bg-surface text-slate-900 font-medium shadow-sm' : 'text-slate-600 hover:bg-slate-900/5'
             }`}
           >
-            <Map className="h-5 w-5" /> Manage Wards
+            <Map className="h-[18px] w-[18px] text-(--color-accent)" /> Manage Wards
           </button>
           <button 
             onClick={() => setActiveTab('OFFICERS')}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-colors ${
-              activeTab === 'OFFICERS' ? 'bg-teal-50 text-(--color-civic-teal) font-medium' : 'text-slate-600 hover:bg-slate-100'
+            className={`w-full flex items-center gap-3 px-3 h-10 rounded-xl text-[15px] transition-colors ${
+              activeTab === 'OFFICERS' ? 'bg-surface text-slate-900 font-medium shadow-sm' : 'text-slate-600 hover:bg-slate-900/5'
             }`}
           >
-            <Users className="h-5 w-5" /> Provision Officers
+            <Users className="h-[18px] w-[18px] text-(--color-accent)" /> Provision Officers
           </button>
           <button 
             onClick={() => setActiveTab('AUDIT')}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-colors ${
-              activeTab === 'AUDIT' ? 'bg-teal-50 text-(--color-civic-teal) font-medium' : 'text-slate-600 hover:bg-slate-100'
+            className={`w-full flex items-center gap-3 px-3 h-10 rounded-xl text-[15px] transition-colors ${
+              activeTab === 'AUDIT' ? 'bg-surface text-slate-900 font-medium shadow-sm' : 'text-slate-600 hover:bg-slate-900/5'
             }`}
           >
-            <FileText className="h-5 w-5" /> Action Audit Log
+            <FileText className="h-[18px] w-[18px] text-(--color-accent)" /> Action Audit Log
           </button>
         </nav>
       </div>

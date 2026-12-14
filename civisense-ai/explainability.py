@@ -5,11 +5,13 @@ import datetime
 # --- Step 1: Human-Readable Feature Translation ---
 # Maps raw model features to officer-friendly UI labels.
 FEATURE_LABELS = {
-    "category_POTHOLE": "Pothole reported",
-    "category_WATER_LEAK": "Water leak reported",
-    "category_GARBAGE": "Garbage issue reported",
-    "category_STREETLIGHT": "Streetlight issue reported",
-    "category_OTHER": "Other infrastructure issue reported",
+    "life_safety_hazard": "Life-safety hazard in report",
+    "has_urgent_keyword": "Mentions school/children/hospital/accident",
+    "category_pothole": "Pothole reported",
+    "category_water_leakage": "Water leak reported",
+    "category_garbage": "Garbage issue reported",
+    "category_streetlight": "Streetlight issue reported",
+    "category_other": "Other issue reported",
     "ward_population_density": "High population density",
     "ward_vulnerability_score": "High vulnerability score",
     "ward_school_count": "Near school zone",
@@ -95,6 +97,25 @@ def validate_consistency(ml_priority: str, llm_priority: str, complaint_id: str 
     return None
 
 # --- Step 3: Assembly Function ---
+SCORE_BANDS = {"HIGH": (70, 100), "MEDIUM": (40, 69), "LOW": (0, 39)}
+
+
+def banded_score(ml_score, final_priority: str) -> float:
+    """
+    Keeps the 0-100 score consistent with the final priority, so officers never see
+    "HIGH, 9/100". The ML score still orders complaints within the same band.
+    """
+    band = SCORE_BANDS.get(str(final_priority).upper())
+    try:
+        s = max(0.0, min(100.0, float(ml_score or 0)))
+    except (TypeError, ValueError):
+        s = 0.0
+    if not band:
+        return round(s, 1)
+    lo, hi = band
+    return round(lo + s / 100 * (hi - lo), 1)
+
+
 def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict, fallback_reason: str = None) -> dict:
     """
     Produces the final schema perfectly matching Module 05's ScoreResponse.
@@ -128,22 +149,35 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
 
 
 
-    # 3. Extract Policy Citations from RAG Context
-    policy_citations = []
+    # 2. A detected life-safety hazard is never ranked below HIGH, whatever the LLM said.
+    if ml_result.get("hazards") and llm_priority in ("LOW", "MEDIUM"):
+        llm_priority = "HIGH"
+
+    # 3. Policy citations: only policies that were retrieved AND that the LLM says it used.
+    retrieved_titles = []
     for policy_text in rag_context.get("relevant_policies", []):
         first_line = policy_text.split('\n')[0]
         if first_line.startswith("Title: "):
-            policy_citations.append(first_line.replace("Title: ", "").strip())
-    # Ensure uniqueness
-    policy_citations = list(set(policy_citations))
+            title = first_line.replace("Title: ", "").strip()
+            if title not in retrieved_titles:
+                retrieved_titles.append(title)
+    cited = llm_result.get("cited_policies")
+    if isinstance(cited, list):
+        cited_lower = {str(c).strip().lower() for c in cited}
+        policy_citations = [t for t in retrieved_titles if t.lower() in cited_lower]
+    else:
+        # Council mode and older prompts don't return citations; retrieval is already filtered.
+        policy_citations = retrieved_titles
 
     # 4. Consistency Check
     ml_priority = ml_result.get("priority_label", "UNKNOWN").upper()
     confidence_note = validate_consistency(ml_priority, llm_priority)
+    if ml_result.get("hazards") and not confidence_note:
+        confidence_note = "Life-safety hazard detected (" + ", ".join(ml_result["hazards"]) + "): raised to high priority."
 
     # 5. Assemble final dict
     return {
-        "impact_score": ml_result.get("impact_score", 0),
+        "impact_score": banded_score(ml_result.get("impact_score", 0), llm_priority),
         "priority_label": llm_priority,
         "shap_features": shap_features,
         "llm_rationale": llm_result.get("rationale", ""),

@@ -1,16 +1,256 @@
 @import "tailwindcss";
 
+/*
+  Design language: quiet, Apple-style layout with a civic palette of its own.
+  - Neutrals: warm stone and paper rather than cold grey.
+  - Brand: Prussian navy, the colour of municipal street signage.
+  - Status: crimson (high), ochre (medium), moss (low), marigold highlights.
+  Every colour is a CSS variable, redefined under .dark, so pages switch theme without
+  per-component dark: classes. Pages use the slate scale for greys; it is the stone scale here.
+*/
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --color-civic-teal: #0f766e;
-  --color-civic-teal-light: #14b8a6;
-  --color-civic-teal-dark: #115e59;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Inter",
+    "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+
+  /* Stone neutrals (light) */
+  --color-slate-50: #f5f3ee;
+  --color-slate-100: #ece9e2;
+  --color-slate-200: #e2ded4;
+  --color-slate-300: #d0cbbf;
+  --color-slate-400: #a8a296;
+  --color-slate-500: #827c70;
+  --color-slate-600: #676257;
+  --color-slate-700: #45413a;
+  --color-slate-800: #2c2925;
+  --color-slate-900: #1c1a17;
+  --color-slate-950: #0e0d0b;
+
+  --color-paper: #f5f3ee;     /* page background */
+  --color-surface: #fffefb;   /* cards, sheets, inputs */
+
+  /* Brand: Prussian navy */
+  --color-accent: #1f4a73;
+  --color-accent-hover: #173a5c;
+  --color-accent-fg: #ffffff;     /* text on an accent fill */
+  --color-accent-text: #1f4a73;   /* accent used as text on surfaces */
+
+  /* Status */
+  --color-high: #c0392b;
+  --color-high-text: #9e2b20;
+  --color-medium: #b7700b;
+  --color-medium-text: #8a5300;
+  --color-low: #3e7c52;
+  --color-low-text: #2e5f3e;
+  --color-gold: #d4a017;
+  --color-gold-text: #8a6410;
+
+  /* Old names still used in markup map onto the new palette */
+  --color-civic-teal: var(--color-accent);
+  --color-civic-teal-light: var(--color-accent);
+  --color-civic-teal-dark: var(--color-accent-hover);
+
+  /* Softer, rounder surfaces */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow: 0 1px 3px rgb(0 0 0 / 0.05), 0 1px 2px rgb(0 0 0 / 0.03);
+  --shadow-md: 0 2px 6px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 4px 12px rgb(0 0 0 / 0.05), 0 16px 40px rgb(0 0 0 / 0.08);
+  --shadow-xl: 0 8px 24px rgb(0 0 0 / 0.06), 0 24px 64px rgb(0 0 0 / 0.12);
+  --shadow-2xl: 0 30px 80px rgb(0 0 0 / 0.2);
+
+  /* Apple type is lighter than typical web "bold" */
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 700;
+
+  --animate-fade-up: fade-up 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.25s ease-out both;
+  --animate-pop: pop 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: none; }
+  }
 }
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
-:root {
-  font-family: var(--font-sans);
-  background-color: #f8fafc;
-  color: #0f172a;
+/* Dark theme: same names, night values */
+.dark {
+  color-scheme: dark;
+
+  --color-slate-50: #121110;
+  --color-slate-100: #22201d;
+  --color-slate-200: #2e2b27;
+  --color-slate-300: #3d3934;
+  --color-slate-400: #615c54;
+  --color-slate-500: #8e887d;
+  --color-slate-600: #aaa498;
+  --color-slate-700: #cbc6ba;
+  --color-slate-800: #e2ded3;
+  --color-slate-900: #f3f0e9;
+  --color-slate-950: #ffffff;
+
+  --color-paper: #121110;
+  --color-surface: #1c1a18;
+
+  --color-accent: #8fb4da;
+  --color-accent-hover: #a9c7e6;
+  --color-accent-fg: #0d1b2a;
+  --color-accent-text: #9fc0e3;
+
+  --color-high: #f0705f;
+  --color-high-text: #ff9182;
+  --color-medium: #e9a640;
+  --color-medium-text: #f2bb64;
+  --color-low: #6fbd85;
+  --color-low-text: #8bd09f;
+  --color-gold: #e8b93a;
+  --color-gold-text: #f0c95e;
+
+  /* Shadows read as dark halos; hairlines do the separating instead */
+  --shadow-sm: 0 0 0 1px rgb(255 255 255 / 0.05);
+  --shadow: 0 0 0 1px rgb(255 255 255 / 0.05);
+  --shadow-md: 0 0 0 1px rgb(255 255 255 / 0.06), 0 8px 24px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 0 0 1px rgb(255 255 255 / 0.06), 0 16px 40px rgb(0 0 0 / 0.45);
+  --shadow-xl: 0 0 0 1px rgb(255 255 255 / 0.07), 0 24px 64px rgb(0 0 0 / 0.5);
+  --shadow-2xl: 0 0 0 1px rgb(255 255 255 / 0.08), 0 30px 80px rgb(0 0 0 / 0.6);
+}
+
+/* OpenStreetMap tiles have no dark style; invert them gently */
+.dark .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88) saturate(0.6);
+}
+.dark .leaflet-container { background: #1c1a18; }
+.dark .leaflet-popup-content-wrapper, .dark .leaflet-popup-tip {
+  background: var(--color-surface);
+  color: var(--color-slate-900);
+}
+.dark .leaflet-bar a {
+  background: var(--color-surface);
+  color: var(--color-slate-900);
+  border-color: var(--color-slate-200);
+}
+
+@layer base {
+  /* Tailwind 4 defaults borders to currentColor; use a quiet hairline instead. */
+  *, ::before, ::after, ::backdrop {
+    border-color: var(--color-slate-200);
+  }
+
+  :root {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-slate-900);
+    transition: background-color 0.3s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "kern";
+    letter-spacing: -0.011em;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: 1.47;
+  }
+
+  h1, h2, h3, h4 {
+    letter-spacing: -0.022em;
+    color: var(--color-slate-900);
+  }
+
+  h1 { letter-spacing: -0.028em; }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-gold) 35%, transparent);
+  }
+
+  :focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+    outline-offset: 2px;
+  }
+
+  a { -webkit-tap-highlight-color: transparent; }
+
+  /* Thin, unobtrusive scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-slate-300) transparent;
+  }
+
+  /* Maps sit inside rounded cards */
+  .leaflet-container {
+    font-family: var(--font-sans);
+    border-radius: inherit;
+  }
+  .leaflet-control-zoom a {
+    border-radius: 8px !important;
+  }
+  .leaflet-bar {
+    border: none !important;
+    box-shadow: var(--shadow-md) !important;
+    border-radius: 10px !important;
+    overflow: hidden;
+  }
+  .leaflet-popup-content-wrapper {
+    border-radius: 14px;
+    box-shadow: var(--shadow-lg);
+  }
+}
+
+@layer components {
+  /* Frosted-glass surface used by the navigation bar */
+  .glass {
+    background-color: color-mix(in srgb, var(--color-surface) 75%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+
+  /* Large page headline + subtitle used across pages */
+  .page-title {
+    font-size: 2rem;
+    line-height: 1.125;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--color-slate-900);
+  }
+  @media (min-width: 768px) {
+    .page-title { font-size: 2.5rem; }
+  }
+  .page-subtitle {
+    font-size: 1.0625rem;
+    color: var(--color-slate-500);
+    margin-top: 0.375rem;
+  }
+
+  /* Native select with a quiet chevron */
+  .select-chevron {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23827c70' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-size: 12px;
+    background-position: right 1rem center;
+    background-repeat: no-repeat;
+  }
+
+  /* Small grey caption above a section */
+  .eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--color-slate-500);
+  }
 }

@@ -61,6 +61,13 @@ public class ComplaintService {
                 .description(request.description())
                 .latitude(request.latitude())
                 .longitude(request.longitude())
+                .landmark(blankToNull(request.landmark()))
+                .immediateDanger(request.immediateDanger())
+                .affectedGroups(request.affectedGroups() == null || request.affectedGroups().isEmpty()
+                        ? null : String.join(",", new java.util.LinkedHashSet<>(request.affectedGroups())))
+                .issueSince(blankToNull(request.issueSince()))
+                .contactPhone(blankToNull(request.contactPhone()))
+                .photoData(blankToNull(request.photoData()))
                 .status(ComplaintStatus.PENDING_AI_REVIEW) // Initial status while AI processes
                 .build();
 
@@ -90,9 +97,12 @@ public class ComplaintService {
             ) - 1; // Subtract the current one
             if(repeatCount < 0) repeatCount = 0;
 
+            // The citizen's own estimate of how long the problem has existed counts toward its age.
+            daysSinceReported += issueSinceDays(complaint.getIssueSince());
+
             AiScoreRequest aiRequest = new AiScoreRequest(
                     complaint.getCategory().name(),
-                    complaint.getDescription(),
+                    describeForAi(complaint),
                     complaint.getWard().getName(),
                     complaint.getWard().getPopulationDensity(),
                     complaint.getWard().getVulnerabilityScore(),
@@ -103,7 +113,8 @@ public class ComplaintService {
             );
 
             // Call AI microservice
-            AiScoreResponse response = aiClient.scoreAndExplain(aiRequest);
+            AiMicroserviceClient.ScoreResult result = aiClient.scoreAndExplain(aiRequest);
+            AiScoreResponse response = result.response();
 
             // Update complaint
             complaint.setImpactScore(response.impact_score());
@@ -113,14 +124,19 @@ public class ComplaintService {
                 complaint.setPriorityLabel(PriorityLabel.NEEDS_REVIEW);
             }
             complaint.setStatus(ComplaintStatus.SUBMITTED); // Moves out of PENDING_AI_REVIEW
+            if (result.fallback()) {
+                // AI service was unreachable: count the attempt so the retry sweep re-scores it later
+                complaint.setAiRetryCount(complaint.getAiRetryCount() + 1);
+            } else {
+                complaint.setAiRetryCount(0);
+            }
             complaintRepository.save(complaint);
 
-            // Save explanation
-            ComplaintExplanation explanation = ComplaintExplanation.builder()
-                    .complaint(complaint)
-                    .llmRationale(response.llm_rationale())
-                    .recommendedAction(response.recommended_action())
-                    .build();
+            // Save the explanation, or refresh it when this run is a retry
+            ComplaintExplanation explanation = explanationRepository.findByComplaintId(complaintId)
+                    .orElseGet(() -> ComplaintExplanation.builder().complaint(complaint).build());
+            explanation.setLlmRationale(response.llm_rationale());
+            explanation.setRecommendedAction(response.recommended_action());
             
             // Map SHAP features to string for simplicity in MVP (or use a JSON column)
             if (response.shap_features() != null) {
@@ -134,12 +150,13 @@ public class ComplaintService {
                 explanation.setTopShapFeatures("[]");
             }
 
-            if (response.policy_citations() != null && !response.policy_citations().isEmpty()) {
-                explanation.setPolicyCitations(String.join(" | ", response.policy_citations()));
-            }
+            explanation.setPolicyCitations(
+                    response.policy_citations() != null && !response.policy_citations().isEmpty()
+                            ? String.join(" | ", response.policy_citations())
+                            : null);
 
             explanationRepository.save(explanation);
-            logger.info("AI scoring completed for complaint {}", complaintId);
+            logger.info("AI scoring completed for complaint {} (fallback={})", complaintId, result.fallback());
 
         } catch (Exception e) {
             logger.error("Async AI scoring failed for complaint {}: {}", complaintId, e.getMessage());
@@ -147,6 +164,7 @@ public class ComplaintService {
             complaintRepository.findById(complaintId).ifPresent(c -> {
                 c.setStatus(ComplaintStatus.SUBMITTED);
                 c.setPriorityLabel(PriorityLabel.NEEDS_REVIEW);
+                c.setAiRetryCount(c.getAiRetryCount() + 1);
                 complaintRepository.save(c);
             });
         }
@@ -178,7 +196,63 @@ public class ComplaintService {
                 complaint.getStatus(),
                 complaint.getWard().getName(),
                 complaint.getCreatedAt(),
-                complaint.getUpdatedAt()
+                complaint.getUpdatedAt(),
+                complaint.getLandmark(),
+                complaint.getImmediateDanger(),
+                splitGroups(complaint.getAffectedGroups()),
+                complaint.getIssueSince(),
+                complaint.getPhotoData() != null
         );
+    }
+
+    // ---------------- Citizen context helpers ----------------
+
+    /** Plain-English wording the AI's keyword features and hazard rule can pick up. */
+    public static final java.util.Map<String, String> AFFECTED_LABELS = java.util.Map.of(
+            "CHILDREN_SCHOOL", "children and a school",
+            "ELDERLY_DISABLED", "elderly or disabled people",
+            "HOSPITAL_AMBULANCE", "a hospital or ambulance route",
+            "PEDESTRIANS", "pedestrians",
+            "TRAFFIC", "vehicle traffic",
+            "HOMES", "nearby homes",
+            "BUSINESSES", "shops and businesses"
+    );
+
+    public static List<String> splitGroups(String csv) {
+        if (csv == null || csv.isBlank()) return List.of();
+        return java.util.Arrays.stream(csv.split(",")).map(String::trim).filter(s -> !s.isEmpty()).toList();
+    }
+
+    private static String blankToNull(String s) {
+        return s == null || s.isBlank() ? null : s.trim();
+    }
+
+    private static int issueSinceDays(String issueSince) {
+        if (issueSince == null) return 0;
+        return switch (issueSince) {
+            case "FEW_DAYS" -> 2;
+            case "WEEK" -> 7;
+            case "MONTH" -> 30;
+            case "LONGER" -> 60;
+            default -> 0;
+        };
+    }
+
+    /** Description sent to the AI: the citizen's text plus the structured answers, in words. */
+    static String describeForAi(Complaint c) {
+        StringBuilder sb = new StringBuilder(c.getDescription().trim());
+        if (c.getLandmark() != null) {
+            sb.append("\nLocation: ").append(c.getLandmark()).append('.');
+        }
+        List<String> groups = splitGroups(c.getAffectedGroups());
+        if (!groups.isEmpty()) {
+            sb.append("\nAffects: ")
+              .append(groups.stream().map(g -> AFFECTED_LABELS.getOrDefault(g, g)).collect(Collectors.joining(", ")))
+              .append('.');
+        }
+        if (Boolean.TRUE.equals(c.getImmediateDanger())) {
+            sb.append("\nThe citizen reports immediate danger to people.");
+        }
+        return sb.toString();
     }
 }

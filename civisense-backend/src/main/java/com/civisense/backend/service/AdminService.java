@@ -83,16 +83,18 @@ public class AdminService {
                 .passwordHash(passwordEncoder.encode(request.password()))
                 .role(Role.OFFICER)
                 .ward(ward)
+                .fullName(request.email().split("@")[0])
                 .build();
 
         officer = userRepository.save(officer);
-        return new OfficerResponse(
-                officer.getId(),
-                officer.getEmail(),
-                officer.getRole().name(),
-                ward.getId(),
-                ward.getName()
-        );
+        return mapToOfficerResponse(officer);
+    }
+
+    @Transactional(readOnly = true)
+    public List<OfficerResponse> getAllOfficers() {
+        return userRepository.findByRole(Role.OFFICER).stream()
+                .map(this::mapToOfficerResponse)
+                .collect(Collectors.toList());
     }
 
     @Transactional(readOnly = true)
@@ -154,6 +156,17 @@ public class AdminService {
                 ward.getVulnerabilityScore(),
                 ward.getSchoolCount(),
                 ward.getHospitalCount()
+        );
+    }
+
+    private OfficerResponse mapToOfficerResponse(User officer) {
+        Ward ward = officer.getWard();
+        return new OfficerResponse(
+                officer.getId(),
+                officer.getEmail(),
+                officer.getRole().name(),
+                ward != null ? ward.getId() : null,
+                ward != null ? ward.getName() : null
         );
     }
 }

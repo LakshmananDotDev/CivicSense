@@ -55,6 +55,12 @@ public class AdminController {
         return adminService.createOfficer(request);
     }
 
+    @GetMapping("/officers")
+    @Operation(summary = "List all officer accounts")
+    public List<OfficerResponse> getAllOfficers() {
+        return adminService.getAllOfficers();
+    }
+
     @GetMapping("/analytics")
     @Operation(summary = "Get system analytics including override rate")
     public AdminAnalyticsResponse getAnalytics() {

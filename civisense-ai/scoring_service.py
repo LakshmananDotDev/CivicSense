@@ -1,3 +1,4 @@
+import re
 import joblib
 import shap
 import pandas as pd
@@ -81,6 +82,31 @@ def explain_prediction(processed_df: pd.DataFrame, predicted_class_idx: int) -> 
     
     return {"top_features": top_3}
 
+# --- Life-safety hazard rule ---
+# The Random Forest only sees a 6-word urgency flag, so it scores an escaped tiger
+# as LOW unless the text happens to say "school". Immediate danger to people is
+# caught here by a transparent rule that sits on top of the ML score.
+HAZARD_PATTERNS = {
+    "Dangerous animal": r"\b(tiger|leopard|lion|elephant|bear|crocodile|snake|cobra|python|wild boar|rabid|dog bite|bitten)s?\b",
+    "Fire or explosion": r"\b(fire|on fire|burning|blaze|smoke|explosion|exploded|blast)\b",
+    "Gas or chemical leak": r"\b(gas leak|leaking gas|smell of gas|chemical leak|toxic)\b",
+    "Electrical hazard": r"\b(live wire|exposed wire|hanging wire|electrocut\w*|electric shock|sparking|sparks|short circuit)\b",
+    "Structural collapse": r"\b(collaps\w*|caved in|cave-in|about to fall|falling down|fallen tree|tree fell|uprooted)\b",
+    "Open pit or manhole": r"\b(open manhole|uncovered manhole|manhole (is )?open|open drain pit|sinkhole)\b",
+    "Drowning or flooding risk": r"\b(drown\w*|waist[- ]deep|flash flood|submerged)\b",
+    "People hurt": r"\b(injur\w*|bleeding|unconscious|dead body|died|death|fatal)\b",
+    # Added by the backend when the citizen ticks "someone could be hurt right now".
+    "Citizen reports immediate danger": r"\bimmediate danger to people\b",
+}
+HAZARD_MIN_SCORE = 90
+
+
+def detect_hazards(description: str) -> list[str]:
+    """Return the names of life-safety hazards mentioned in the complaint text."""
+    text = (description or "").lower()
+    return [name for name, pattern in HAZARD_PATTERNS.items() if re.search(pattern, text)]
+
+
 def score_complaint(features: dict) -> dict:
     """
     Main entry point for Module 05 to call.
@@ -109,11 +135,28 @@ def score_complaint(features: dict) -> dict:
         
     # Get SHAP explanation
     shap_explanation = explain_prediction(processed_df, predicted_class_idx)
-    
+
+    ml_priority_label, ml_impact_score = priority_label, impact_score
+    hazards = detect_hazards(features.get("description", ""))
+    if hazards:
+        priority_label = "HIGH"
+        impact_score = max(impact_score, HAZARD_MIN_SCORE)
+        # Shown first in the explanation chart. Its bar is the score the rule added,
+        # on the same 0-1 scale as the HIGH probability, not a SHAP value.
+        shap_explanation["top_features"].insert(0, {
+            "feature": "life_safety_hazard",
+            "value": 1.0,
+            "shap_contribution": round((impact_score - ml_impact_score) / 100, 4),
+        })
+        shap_explanation["top_features"] = shap_explanation["top_features"][:3]
+
     return {
         "impact_score": impact_score,
         "priority_label": priority_label,
-        "shap_features": shap_explanation
+        "shap_features": shap_explanation,
+        "ml_priority_label": ml_priority_label,
+        "ml_impact_score": ml_impact_score,
+        "hazards": hazards,
     }
 
 # Quick test execution

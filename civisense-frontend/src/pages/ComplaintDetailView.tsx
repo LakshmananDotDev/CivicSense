@@ -9,6 +9,34 @@ import { Modal } from '../components/ui/modal';
 import { ArrowLeft, BrainCircuit, BarChart3, AlertTriangle, ShieldAlert, BookOpen } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 
+const AFFECTED_LABELS: Record<string, string> = {
+  CHILDREN_SCHOOL: 'Children / school',
+  ELDERLY_DISABLED: 'Elderly or disabled people',
+  HOSPITAL_AMBULANCE: 'Hospital / ambulance route',
+  PEDESTRIANS: 'Pedestrians',
+  TRAFFIC: 'Vehicles / traffic',
+  HOMES: 'Homes',
+  BUSINESSES: 'Shops / businesses',
+};
+
+const SINCE_LABELS: Record<string, string> = {
+  TODAY: 'Started today',
+  FEW_DAYS: '1-3 days',
+  WEEK: 'About a week',
+  MONTH: 'About a month',
+  LONGER: 'More than a month',
+};
+
+function DetailRow({ label, value }: { label: string; value?: string | null }) {
+  if (!value) return null;
+  return (
+    <div>
+      <dt className="text-[12px] text-slate-500 mb-0.5">{label}</dt>
+      <dd className="font-medium text-slate-900">{value}</dd>
+    </div>
+  );
+}
+
 export function ComplaintDetailView() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
@@ -72,8 +100,8 @@ export function ComplaintDetailView() {
     }
   };
 
-  if (isLoading) return <div className="p-8 text-center">Loading details...</div>;
-  if (!complaint) return <div className="p-8 text-center text-red-500">Complaint not found.</div>;
+  if (isLoading) return <div className="mx-auto max-w-5xl px-5 py-12"><div className="h-10 w-64 rounded-xl bg-slate-200/70 animate-pulse" /><div className="mt-8 grid lg:grid-cols-3 gap-6"><div className="h-96 rounded-2xl bg-surface shadow-sm animate-pulse" /><div className="lg:col-span-2 h-96 rounded-2xl bg-surface shadow-sm animate-pulse" /></div></div>;
+  if (!complaint) return <div className="mx-auto max-w-md px-5 py-24 text-center"><h1 className="text-2xl font-semibold">Report not found</h1><p className="mt-2 text-slate-500">It may have been removed, or it belongs to another ward.</p><Button className="mt-6" asChild><Link to="/dashboard">Back to Dashboard</Link></Button></div>;
 
   // Parse SHAP features for the chart
   let shapData: any[] = [];
@@ -84,13 +112,13 @@ export function ComplaintDetailView() {
         shapData = parsed.map((item: any) => ({
           name: item.feature,
           value: Number(item.shap_contribution),
-          color: Number(item.shap_contribution) > 0 ? '#0f766e' : '#f43f5e'
+          color: Number(item.shap_contribution) > 0 ? 'var(--color-accent)' : 'var(--color-high)'
         })).sort((a: any, b: any) => Math.abs(b.value) - Math.abs(a.value));
       } else {
         shapData = Object.entries(parsed).map(([name, value]) => ({
           name: name.replace(/_/g, ' '),
           value: Number(value),
-          color: Number(value) > 0 ? '#0f766e' : '#f43f5e'
+          color: Number(value) > 0 ? 'var(--color-accent)' : 'var(--color-high)'
         })).sort((a: any, b: any) => Math.abs(b.value) - Math.abs(a.value));
       }
     } catch (e) {
@@ -99,44 +127,87 @@ export function ComplaintDetailView() {
   }
 
   return (
-    <div className="container mx-auto px-4 py-8 max-w-5xl">
-      <div className="mb-6">
-        <Button variant="ghost" className="text-slate-500 -ml-4" asChild>
-          <Link to="/dashboard"><ArrowLeft className="mr-2 h-4 w-4" /> Back to Dashboard</Link>
-        </Button>
+    <div className="mx-auto px-5 py-10 max-w-5xl animate-fade-up">
+      <div className="mb-4">
+        <Link to="/dashboard" className="inline-flex items-center gap-1 text-[15px] text-(--color-accent) hover:underline underline-offset-4">
+          <ArrowLeft className="h-4 w-4" /> Dashboard
+        </Link>
       </div>
 
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900 mb-2 tracking-tight">AI Priority Explanation</h1>
-          <p className="text-slate-500">Report ID: {complaint.id}</p>
+          <h1 className="page-title">Why this priority?</h1>
+          <p className="page-subtitle">Report {String(complaint.id).slice(0, 8).toUpperCase()}</p>
         </div>
-        <div className="flex items-center gap-4">
-          <div className="text-right mr-4">
-            <p className="text-xs uppercase font-semibold text-slate-500 mb-1 tracking-wider">Final Recommendation</p>
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="text-right mr-2">
+            <p className="eyebrow mb-1">AI recommendation</p>
             {getPriorityBadge(complaint.priorityLabel)}
           </div>
-          <Button onClick={() => handleActionClick('ACCEPTED')} className="bg-green-600 hover:bg-green-700">Accept</Button>
-          <Button onClick={() => handleActionClick('OVERRIDDEN')} variant="outline" className="border-red-200 text-red-700 hover:bg-red-50">Override</Button>
+          <Button onClick={() => handleActionClick('ACCEPTED')}>Accept & schedule</Button>
+          <Button onClick={() => handleActionClick('OVERRIDDEN')} variant="secondary">Override</Button>
         </div>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-8">
+      <div className="grid lg:grid-cols-3 gap-6">
         
         {/* Left Column: Complaint Details */}
         <div className="lg:col-span-1 space-y-6">
-          <Card className="shadow-sm">
-            <CardHeader className="bg-slate-50 border-b pb-4">
-              <CardTitle className="text-base flex items-center gap-2">
-                <AlertTriangle className="h-4 w-4 text-slate-500" />
-                Citizen Report
+          <Card>
+            <CardHeader className="pb-3">
+              <CardTitle className="text-[17px] flex items-center gap-2">
+                <AlertTriangle className="h-4 w-4 text-slate-400" />
+                Citizen report
               </CardTitle>
             </CardHeader>
-            <CardContent className="pt-6">
-              <Badge variant="outline" className="mb-4">{complaint.category.replace('_', ' ')}</Badge>
-              <p className="text-slate-800 text-sm leading-relaxed whitespace-pre-wrap">{complaint.description}</p>
-              
-              <div className="mt-6 pt-4 border-t border-slate-100">
+            <CardContent>
+              {complaint.immediateDanger && (
+                <div className="mb-4 rounded-xl bg-high/10 px-3 py-2 text-[13px] font-semibold text-high-text flex items-center gap-2">
+                  <ShieldAlert className="h-4 w-4" />
+                  Citizen reports immediate danger
+                </div>
+              )}
+              <Badge variant="secondary" className="mb-3">{complaint.category.replace(/_/g, ' ')}</Badge>
+              <p className="text-slate-900 text-[15px] leading-relaxed whitespace-pre-wrap">{complaint.description}</p>
+
+              {complaint.photoData && (
+                <a href={complaint.photoData} target="_blank" rel="noreferrer" className="block mt-4">
+                  <img src={complaint.photoData} alt="Photo submitted by the citizen" className="rounded-xl max-h-64 w-full object-cover" />
+                </a>
+              )}
+
+              <dl className="mt-6 pt-4 border-t border-slate-200/70 space-y-3 text-[15px]">
+                <DetailRow label="Ward" value={complaint.wardName} />
+                <DetailRow label="Location" value={complaint.landmark} />
+                {complaint.latitude != null && complaint.longitude != null &&
+                  !(Math.abs(complaint.latitude - 13.0827) < 1e-6 && Math.abs(complaint.longitude - 80.2707) < 1e-6) && (
+                  <div>
+                    <dt className="text-xs text-slate-500 mb-0.5">Map pin</dt>
+                    <dd>
+                      <a
+                        className="text-(--color-accent) font-medium hover:underline"
+                        href={`https://www.openstreetmap.org/?mlat=${complaint.latitude}&mlon=${complaint.longitude}#map=18/${complaint.latitude}/${complaint.longitude}`}
+                        target="_blank" rel="noreferrer"
+                      >
+                        Open in map ({complaint.latitude.toFixed(5)}, {complaint.longitude.toFixed(5)})
+                      </a>
+                    </dd>
+                  </div>
+                )}
+                <DetailRow
+                  label="Affects"
+                  value={complaint.affectedGroups?.length ? complaint.affectedGroups.map((g: string) => AFFECTED_LABELS[g] ?? g).join(', ') : null}
+                />
+                <DetailRow label="Problem exists for" value={complaint.issueSince ? SINCE_LABELS[complaint.issueSince] ?? complaint.issueSince : null} />
+                {complaint.contactPhone && (
+                  <div>
+                    <dt className="text-xs text-slate-500 mb-0.5">Citizen phone</dt>
+                    <dd><a className="font-medium text-(--color-accent) hover:underline" href={`tel:${complaint.contactPhone}`}>{complaint.contactPhone}</a></dd>
+                  </div>
+                )}
+              </dl>
+
+              <div className="mt-6 pt-4 border-t border-slate-200/70">
                 <p className="text-xs text-slate-500 mb-1">Status</p>
                 <p className="text-sm font-medium">{complaint.status.replace('_', ' ')}</p>
               </div>
@@ -153,26 +224,27 @@ export function ComplaintDetailView() {
           {complaint.explanation ? (
             <>
               {/* LLM Rationale */}
-              <Card className="shadow-sm border-blue-100 relative overflow-hidden">
-                <div className="absolute top-0 left-0 w-1 h-full bg-blue-500"></div>
-                <CardHeader className="pb-2">
-                  <CardTitle className="text-lg flex items-center gap-2 text-blue-900">
-                    <BrainCircuit className="h-5 w-5 text-blue-600" />
-                    LLM Rationale
+              <Card>
+                <CardHeader className="pb-3">
+                  <CardTitle className="text-[17px] flex items-center gap-2">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gold/10 text-gold-text">
+                      <BrainCircuit className="h-4 w-4" />
+                    </span>
+                    AI reasoning
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-slate-700 leading-relaxed text-sm bg-blue-50/50 p-4 rounded-md border border-blue-50 italic">
-                    "{complaint.explanation.llmRationale}"
+                  <p className="text-slate-900 leading-relaxed text-[17px] tracking-[-0.015em]">
+                    {complaint.explanation.llmRationale}
                   </p>
                   
                   {complaint.explanation.policyCitations && (
-                    <div className="mt-4 border-t border-slate-100 pt-4">
+                    <div className="mt-5 border-t border-slate-200/70 pt-4">
                       <div className="flex items-start gap-2">
                         <BookOpen className="h-4 w-4 text-slate-400 mt-0.5" />
                         <div>
-                          <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Policy Citations (RAG Context)</p>
-                          <p className="text-sm text-slate-600">{complaint.explanation.policyCitations}</p>
+                          <p className="eyebrow mb-1">Policies cited</p>
+                          <p className="text-[15px] text-slate-700">{complaint.explanation.policyCitations}</p>
                         </div>
                       </div>
                     </div>
@@ -181,26 +253,29 @@ export function ComplaintDetailView() {
               </Card>
 
               {/* SHAP Chart */}
-              <Card className="shadow-sm">
+              <Card>
                 <CardHeader className="pb-2 flex flex-row items-center justify-between">
-                  <CardTitle className="text-lg flex items-center gap-2">
-                    <BarChart3 className="h-5 w-5 text-slate-500" />
-                    ML Feature Importance (SHAP)
+                  <CardTitle className="text-[17px] flex items-center gap-2">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-accent/10 text-accent">
+                      <BarChart3 className="h-4 w-4" />
+                    </span>
+                    What shaped the score
                   </CardTitle>
-                  <div className="bg-slate-100 text-slate-600 px-3 py-1 rounded-md text-sm font-mono font-bold">
-                    Score: {complaint.impactScore?.toFixed(2)}
+                  <div className="text-right">
+                    <p className="eyebrow">Impact score</p>
+                    <p className="text-[28px] font-semibold leading-none tracking-[-0.03em]">{complaint.impactScore != null ? Math.round(complaint.impactScore) : '–'}<span className="text-[15px] text-slate-400 font-medium">/100</span></p>
                   </div>
                 </CardHeader>
                 <CardContent className="pt-4">
-                  <p className="text-sm text-slate-500 mb-6">Shows the localized data points that most pushed the severity score up (teal) or down (red).</p>
+                  <p className="text-[13px] text-slate-500 mb-6">The factors that pushed the score up or down the most.</p>
                   <div className="h-64 w-full">
                     {shapData.length > 0 ? (
                       <ResponsiveContainer width="100%" height="100%">
                         <BarChart data={shapData} layout="vertical" margin={{ top: 5, right: 30, left: 100, bottom: 5 }}>
                           <XAxis type="number" hide />
-                          <YAxis dataKey="name" type="category" axisLine={false} tickLine={false} tick={{fill: '#64748b', fontSize: 12}} width={100} />
-                          <Tooltip cursor={{fill: '#f1f5f9'}} contentStyle={{borderRadius: '8px', border: 'none', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)'}} />
-                          <Bar dataKey="value" radius={[0, 4, 4, 0]} barSize={24}>
+                          <YAxis dataKey="name" type="category" axisLine={false} tickLine={false} tick={{fill: 'var(--color-slate-600)', fontSize: 12}} width={100} />
+                          <Tooltip cursor={{fill: 'var(--color-slate-100)'}} contentStyle={{background: 'var(--color-surface)', color: 'var(--color-slate-900)', borderRadius: '12px', border: 'none', boxShadow: '0 8px 24px rgb(0 0 0 / 0.12)', fontSize: 13}} />
+                          <Bar dataKey="value" radius={[0, 6, 6, 0]} barSize={18}>
                             {shapData.map((entry, index) => (
                               <Cell key={`cell-${index}`} fill={entry.color} />
                             ))}
@@ -215,7 +290,7 @@ export function ComplaintDetailView() {
               </Card>
             </>
           ) : (
-            <Card className="h-full flex flex-col items-center justify-center py-20 text-slate-400 bg-slate-50 border-dashed">
+            <Card className="h-full flex flex-col items-center justify-center py-20 text-slate-500 text-center px-8">
               <ShieldAlert className="h-12 w-12 mb-4 text-slate-300" />
               <p>AI Explanation is currently unavailable or pending for this complaint.</p>
             </Card>
@@ -230,7 +305,7 @@ export function ComplaintDetailView() {
         title={actionType === 'ACCEPTED' ? 'Accept Recommendation' : 'Override Recommendation'}
       >
         <div className="space-y-4">
-          <p className="text-sm text-slate-600">
+          <p className="text-[15px] text-slate-600 leading-relaxed">
             {actionType === 'ACCEPTED' 
               ? "You are about to accept the AI's priority recommendation. This will schedule the report for action."
               : "You are overriding the AI's recommendation. As part of our transparency protocol, you must provide a reason."}
@@ -238,7 +313,7 @@ export function ComplaintDetailView() {
           
           {actionType === 'OVERRIDDEN' && (
             <div className="space-y-2 mt-4">
-              <label className="text-sm font-semibold text-slate-900">Override Reason <span className="text-red-500">*</span></label>
+              <label className="text-[13px] font-medium text-slate-700">Reason for override <span className="text-high">*</span></label>
               <Textarea 
                 placeholder="Explain why the AI priority is incorrect..."
                 value={overrideReason}
@@ -249,12 +324,12 @@ export function ComplaintDetailView() {
             </div>
           )}
           
-          <div className="flex justify-end gap-3 mt-6 pt-4 border-t">
-            <Button variant="outline" onClick={() => setIsModalOpen(false)}>Cancel</Button>
+          <div className="flex justify-end gap-2 mt-6">
+            <Button variant="secondary" onClick={() => setIsModalOpen(false)}>Cancel</Button>
             <Button 
               onClick={submitAction}
               disabled={isSubmitting || (actionType === 'OVERRIDDEN' && !overrideReason.trim())}
-              className={actionType === 'ACCEPTED' ? 'bg-green-600 hover:bg-green-700' : 'bg-red-600 hover:bg-red-700'}
+              variant={actionType === 'ACCEPTED' ? 'default' : 'destructive'}
             >
               {isSubmitting ? 'Confirming...' : 'Confirm Action'}
             </Button>

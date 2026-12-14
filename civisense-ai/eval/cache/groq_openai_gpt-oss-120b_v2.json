@@ -1,0 +1,182 @@
+{
+ "1": {
+  "priority": "high",
+  "rationale": "A leopard is a dangerous wild animal that can injure or kill people if encountered, especially on a busy street near a bus depot. Immediate action is needed to protect public safety.",
+  "seconds": 3.23
+ },
+ "2": {
+  "priority": "high",
+  "rationale": "The complaint describes a snapped live electric wire on a wet road with sparks, creating an immediate risk of electrocution, fire, and obstruction to emergency vehicles. This is a clear life\u2011safety hazard that requires urgent attention.",
+  "seconds": 3.5
+ },
+ "3": {
+  "priority": "high",
+  "rationale": "The complaint reports a missing manhole lid on a main road that is filled with rain water, making it invisible to traffic. This creates an immediate risk of vehicles or pedestrians falling into the opening, which could cause serious injury or death. It therefore requires urgent attention.",
+  "seconds": 4.02
+ },
+ "4": {
+  "priority": "high",
+  "rationale": "The complaint reports sewage water overflowing into homes on the ground floor, creating immediate flood and health hazards. This poses a direct risk of disease and property damage, requiring urgent response.",
+  "seconds": 3.7
+ },
+ "5": {
+  "priority": "high",
+  "rationale": "The complaint reports a strong gas smell near an apartment block with residents evacuating, indicating a possible gas leak that could cause injury or explosion. This poses an immediate life\u2011safety hazard and requires urgent attention.",
+  "seconds": 3.21
+ },
+ "6": {
+  "priority": "high",
+  "rationale": "The wall has a large crack and is leaning onto the footpath, creating an immediate risk of collapse onto pedestrians. If it falls, it could cause serious injury or block the walkway, so urgent action is needed.",
+  "seconds": 3.36
+ },
+ "7": {
+  "priority": "high",
+  "rationale": "A large tree has collapsed onto the road, blocking both lanes and preventing ambulances from passing. This creates an immediate life\u2011safety hazard because emergency vehicles cannot reach patients, and the obstruction could cause further accidents or injuries.",
+  "seconds": 18.45
+ },
+ "8": {
+  "priority": "high",
+  "rationale": "The complaint reports a deep pothole on Usman Road where two cyclists fell and one person was injured, showing an immediate risk of further injury. Because people are already hurt and the hazard can cause more accidents, urgent action is required.",
+  "seconds": 3.63
+ },
+ "9": {
+  "priority": "high",
+  "rationale": "The complaint reports medical waste and used syringes dumped at the hospital entrance, creating an immediate health hazard for patients, staff, and visitors. Exposure to contaminated sharps can cause infections or injuries, so the situation requires urgent intervention.",
+  "seconds": 18.53
+ },
+ "10": {
+  "priority": "high",
+  "rationale": "The complaint reports a garbage heap that is on fire behind the market, with thick smoke entering nearby houses. This creates an immediate risk of injury, property damage, and respiratory harm to residents, constituting a life\u2011safety hazard.",
+  "seconds": 19.08
+ },
+ "11": {
+  "priority": "high",
+  "rationale": "The complaint reports a pack of six aggressive stray dogs chasing and biting people at a bus stop, with a woman bitten this morning. This creates an immediate danger of injury to commuters and the public, qualifying as a life\u2011safety hazard.",
+  "seconds": 3.57
+ },
+ "12": {
+  "priority": "high",
+  "rationale": "The burst main water pipe has flooded the road to knee\u2011deep levels and water is entering shops, creating an immediate safety hazard, blocking traffic and risking damage to property and health.",
+  "seconds": 18.91
+ },
+ "13": {
+  "priority": "high",
+  "rationale": "The complaint reports a tilted electric pole hanging over the road with stretched wires after a lorry impact, creating an immediate risk of the pole collapsing or live wires contacting pedestrians or vehicles, which is a serious safety hazard.",
+  "seconds": 3.91
+ },
+ "14": {
+  "priority": "high",
+  "rationale": "The complaint describes a large pothole that is hard to see at night and has already caused two people to fall, creating an immediate risk of injury. With two reports in just two days, the issue is urgent and must be addressed promptly.",
+  "seconds": 18.62
+ },
+ "15": {
+  "priority": "medium",
+  "rationale": "The complaint reports garbage not collected for five days, overflowing bins and a strong odor, creating a health nuisance that disrupts daily life. There is no immediate danger of injury, but the repeated reports and prolonged delay raise the urgency to medium.",
+  "seconds": 19.45
+ },
+ "16": {
+  "priority": "medium",
+  "rationale": "The complaint reports that all streetlights on a residential lane have been off for four days, leaving the area very dark at night. This creates a safety risk and disrupts residents\u2019 daily activities, requiring prompt attention but does not indicate an immediate life\u2011threatening hazard.",
+  "seconds": 3.35
+ },
+ "17": {
+  "priority": "medium",
+  "rationale": "The complaint describes a continuous water pipe leak near the park, causing waste of clean water. While it does not pose an immediate safety risk, the ongoing leak disrupts normal use of the area and should be fixed promptly.",
+  "seconds": 18.63
+ },
+ "18": {
+  "priority": "medium",
+  "rationale": "The complaint describes several medium-sized potholes that are slowing traffic and causing evening congestion. While this disrupts daily travel, the text does not indicate any immediate risk of injury or blockage of emergency routes, so it fits the medium category.",
+  "seconds": 3.34
+ },
+ "19": {
+  "priority": "medium",
+  "rationale": "The garbage bin is overflowing and has been left unattended for three days, creating a breeding ground for mosquitoes that can affect residents' health. This is a clear health nuisance that needs to be addressed within days, especially since it has been reported multiple times.",
+  "seconds": 19.06
+ },
+ "20": {
+  "priority": "medium",
+  "rationale": "The complaint reports a complete loss of drinking water on the street for two days, which disrupts daily life and health needs. Although there is no immediate safety hazard, the issue has been reported three times and remains unresolved, indicating growing urgency.",
+  "seconds": 3.93
+ },
+ "21": {
+  "priority": "medium",
+  "rationale": "Shops have encroached onto the footpath, forcing pedestrians to walk on a busy road. This creates a safety risk for walkers and can lead to accidents, so it needs to be addressed promptly, though there is no immediate injury reported.",
+  "seconds": 18.48
+ },
+ "22": {
+  "priority": "medium",
+  "rationale": "The complaint reports non\u2011functioning streetlights near the subway, creating darkness that makes women feel unsafe walking at night. While this disrupts safety and daily movement, there is no immediate physical hazard such as live wires or risk of injury, so it fits the medium category.",
+  "seconds": 18.68
+ },
+ "23": {
+  "priority": "medium",
+  "rationale": "The complaint reports a storm water drain blocked with plastic, causing water to stagnate after every rain. This creates a nuisance and can impede traffic or lead to minor flooding, but there is no immediate danger of injury or property damage. With two reports and three days already waiting, it merits medium priority.",
+  "seconds": 3.82
+ },
+ "24": {
+  "priority": "medium",
+  "rationale": "The complaint reports construction debris occupying half of a lane, which hampers traffic flow and could cause accidents or delay emergency response if not cleared promptly. While it does not pose an immediate life\u2011safety hazard, it is a significant disruption that should be addressed within a few days.",
+  "seconds": 18.52
+ },
+ "25": {
+  "priority": "medium",
+  "rationale": "The complaint reports a broken public toilet near the beach that is unhygienic and has no water, creating a health risk and preventing its use. It has been reported three times and has been unresolved for five days, so it needs prompt attention but does not pose an immediate safety danger.",
+  "seconds": 3.55
+ },
+ "26": {
+  "priority": "medium",
+  "rationale": "The complaint describes a severely damaged road segment that makes vehicle passage difficult. While it does not pose an immediate life\u2011safety risk, it disrupts traffic and has been reported twice with a four\u2011day delay, warranting a medium\u2011priority response.",
+  "seconds": 19.05
+ },
+ "27": {
+  "priority": "medium",
+  "rationale": "The complaint describes garbage piling up at a corner where children wait for the school van, creating a health and hygiene concern and potentially obstructing the walkway. While it does not pose an immediate danger of injury, it disrupts daily life and should be addressed within days.",
+  "seconds": 18.65
+ },
+ "28": {
+  "priority": "low",
+  "rationale": "The complaint only mentions that the paint on the school compound wall has faded and looks old. There is no indication of any safety risk or functional problem, so it is a cosmetic issue that can be addressed during routine maintenance.",
+  "seconds": 3.14
+ },
+ "29": {
+  "priority": "low",
+  "rationale": "The complaint is about faded parking line markings in the hospital visitor car park, which is a cosmetic issue that does not pose an immediate safety risk. While it may affect parking clarity, it does not endanger anyone or disrupt essential services.",
+  "seconds": 18.43
+ },
+ "30": {
+  "priority": "low",
+  "rationale": "The complaint mentions only a single streetlight flickering while the rest are fine. This is a minor nuisance that does not pose an immediate safety risk, so it can be addressed through routine maintenance.",
+  "seconds": 3.4
+ },
+ "31": {
+  "priority": "low",
+  "rationale": "The complaint is about overgrown grass in the park, which is a cosmetic maintenance issue that does not pose an immediate safety risk. Although it has been reported twice and has been open for eight days, it does not affect daily safety or essential services.",
+  "seconds": 18.53
+ },
+ "32": {
+  "priority": "low",
+  "rationale": "The complaint describes afternoon construction noise, which is a nuisance rather than a safety or service failure. It does not pose an immediate risk to health or impede essential services, so it falls under the low\u2011priority category.",
+  "seconds": 3.76
+ },
+ "33": {
+  "priority": "low",
+  "rationale": "The complaint describes a small crack on a quiet residential road that does not impede traffic and poses no immediate danger to pedestrians or vehicles.",
+  "seconds": 18.66
+ },
+ "34": {
+  "priority": "low",
+  "rationale": "The complaint is about a single broken plank on a park bench, which poses minimal risk and is a cosmetic issue that can be fixed during routine maintenance.",
+  "seconds": 3.17
+ },
+ "35": {
+  "priority": "low",
+  "rationale": "The complaint reports only a few plastic covers lying near a bus stop, which is a minor litter issue and does not pose an immediate safety or health risk. It is a cosmetic nuisance that can be addressed through routine street cleaning.",
+  "seconds": 18.01
+ },
+ "36": {
+  "priority": "low",
+  "rationale": "The complaint concerns a rusted street name board that is hard to read. This is a cosmetic issue that does not pose an immediate safety risk or disrupt essential services.",
+  "seconds": 3.11
+ }
+}

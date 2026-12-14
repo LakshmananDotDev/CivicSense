@@ -1,0 +1,202 @@
+{
+ "1": {
+  "priority": "high",
+  "rationale": "A leopard is a dangerous wild animal that poses an immediate threat of serious injury or death to pedestrians and bus passengers on a public street. The presence of such a predator in a populated area near a bus depot constitutes a critical life-safety hazard that requires urgent intervention to prevent harm.",
+  "seconds": 2.78
+ },
+ "2": {
+  "priority": "high",
+  "rationale": "The complaint describes a snapped electric wire lying on a wet road with visible sparks, which poses an immediate risk of electrocution to pedestrians and drivers. This is a critical life-safety hazard that requires urgent intervention to prevent serious injury or death.",
+  "seconds": 2.69
+ },
+ "3": {
+  "priority": "high",
+  "rationale": "The complaint describes a missing manhole lid on a main road that is completely open and filled with rainwater, making it invisible to drivers and pedestrians. This creates an immediate risk of serious injury or vehicle damage, which fits the definition of a life-safety hazard requiring urgent attention.",
+  "seconds": 2.7
+ },
+ "4": {
+  "priority": "high",
+  "rationale": "The complaint describes sewage water overflowing into homes and flooding ground floors, which is explicitly categorized as a high-priority issue due to the immediate health hazards and serious disruption to essential living conditions. The fact that this has been reported four times in one day indicates an ongoing and worsening emergency that requires immediate intervention to prevent further contamination and structural damage.",
+  "seconds": 3.0
+ },
+ "5": {
+  "priority": "high",
+  "rationale": "The complaint describes a strong gas smell near an apartment block with residents evacuating, which indicates a potential gas leak. This poses an immediate risk of fire, explosion, or toxic exposure to the residents, constituting a life-safety hazard that requires urgent intervention.",
+  "seconds": 3.23
+ },
+ "6": {
+  "priority": "high",
+  "rationale": "The complaint describes a compound wall with a large crack that is actively leaning onto the footpath, creating an immediate risk of collapse. Since the wall is positioned over a public walkway, it poses a direct threat of serious injury or death to pedestrians if it falls.",
+  "seconds": 2.78
+ },
+ "7": {
+  "priority": "high",
+  "rationale": "The complaint describes a large tree blocking both lanes of a road, which explicitly prevents ambulances from passing. This constitutes a critical obstruction to emergency services and poses an immediate risk to life and safety, fitting the definition of a high-priority issue regardless of the automated model's low score.",
+  "seconds": 2.67
+ },
+ "8": {
+  "priority": "high",
+  "rationale": "The complaint reports that two bikes skidded and one person was injured due to a deep pothole, which constitutes an immediate safety hazard where people are actively being harmed. This aligns with the high-priority criteria for situations involving injuries or crashing, rather than just traffic disruption.",
+  "seconds": 17.84
+ },
+ "9": {
+  "priority": "high",
+  "rationale": "The complaint describes medical waste and used syringes dumped in a public area, which poses an immediate risk of injury and infection to residents and visitors. This falls under the specific criterion for high priority regarding medical waste in public spaces, regardless of the ward's general vulnerability score.",
+  "seconds": 3.03
+ },
+ "10": {
+  "priority": "high",
+  "rationale": "The complaint describes an active fire with thick smoke entering nearby houses, which poses an immediate risk of injury or serious harm to residents. This is a life-safety hazard that requires urgent intervention to prevent the fire from spreading or causing health issues due to smoke inhalation.",
+  "seconds": 17.79
+ },
+ "11": {
+  "priority": "high",
+  "rationale": "The complaint describes a pack of aggressive stray dogs actively chasing and biting people, with a confirmed injury to a woman this morning. This poses an immediate risk of serious harm or fatal disease transmission to the public, particularly at a busy location like a bus stop.",
+  "seconds": 2.71
+ },
+ "12": {
+  "priority": "high",
+  "rationale": "The complaint describes a burst main pipe causing knee-deep flooding and water entering shops, which constitutes a severe disruption to essential services and a risk of infrastructure damage. This aligns with the high-priority criteria for flood water entering properties and serious service failure, rather than a minor leak.",
+  "seconds": 17.86
+ },
+ "13": {
+  "priority": "high",
+  "rationale": "The complaint describes an electric pole that is tilted and hanging over the road with stretched wires, which poses an immediate risk of electrocution or the pole collapsing onto vehicles and pedestrians. This constitutes a life-safety hazard involving live electrical infrastructure in a public thoroughfare, requiring urgent intervention rather than routine maintenance.",
+  "seconds": 2.73
+ },
+ "14": {
+  "priority": "high",
+  "rationale": "The complaint explicitly states that two people fell into the pothole ('rendu per vizhundhutaanga'), indicating that the hazard has already caused injury or near-injury. Since the pothole is described as large ('periya kuzhi') and invisible at night, it poses an immediate risk of serious harm to other pedestrians and drivers, fitting the criteria for a life-safety hazard.",
+  "seconds": 17.85
+ },
+ "15": {
+  "priority": "medium",
+  "rationale": "The complaint describes garbage uncollected for five days with overflowing bins and a strong smell, which is a health nuisance and a failure of an essential service but does not present an immediate life-safety hazard like a fire or structural collapse. Although the issue has been reported four times and persists beyond the standard 24-hour clearance window, it fits the definition of a medium-priority issue that disrupts daily life and requires action within days rather than immediate emergency intervention.",
+  "seconds": 2.86
+ },
+ "16": {
+  "priority": "medium",
+  "rationale": "The complaint describes a complete failure of street lighting on a residential lane for four days, which creates a significant safety and security risk for residents at night. While this does not constitute an immediate life-safety emergency like a fire or gas leak, it is a serious disruption to daily life that requires prompt attention, especially given that the issue has been reported twice and remains unresolved.",
+  "seconds": 17.86
+ },
+ "17": {
+  "priority": "medium",
+  "rationale": "The complaint describes a continuous water leak at a pipe joint, which is a real issue causing resource waste and potential infrastructure damage but does not present an immediate life-safety hazard. Although the ward has a low vulnerability score and the issue has been open for three days, it fits the criteria for a medium priority as it requires action within days to prevent further damage, rather than being an emergency or a minor cosmetic nuisance.",
+  "seconds": 2.76
+ },
+ "18": {
+  "priority": "medium",
+  "rationale": "The complaint describes medium-sized potholes that are causing traffic congestion and forcing vehicles to slow down, which disrupts daily life but does not indicate immediate danger or injury. While the issue has been reported three times over six days, it does not meet the threshold for high priority as there is no mention of accidents, injuries, or a blocked emergency route.",
+  "seconds": 17.81
+ },
+ "19": {
+  "priority": "medium",
+  "rationale": "The complaint describes a full garbage bin causing a significant mosquito infestation, which is a health nuisance that disrupts daily life but does not pose an immediate life-safety threat like a fire or structural collapse. The issue has been unresolved for three days and has been reported twice, indicating a persistent failure in waste collection that requires prompt attention within days.",
+  "seconds": 3.11
+ },
+ "20": {
+  "priority": "medium",
+  "rationale": "The complaint describes a complete failure of the drinking water supply for two days, which is an essential service disruption that significantly impacts daily life and health. While this is not an immediate life-safety hazard like a fire or gas leak, the duration of the outage and the fact that it has been reported three times indicate a serious issue that requires prompt attention to restore basic services.",
+  "seconds": 18.22
+ },
+ "21": {
+  "priority": "medium",
+  "rationale": "The complaint describes shops encroaching on the footpath, forcing pedestrians to walk on a busy road, which creates a significant safety risk and disrupts daily movement. While this is a serious issue requiring prompt attention, it does not currently describe an immediate life-threatening hazard like a fire or structural collapse, fitting the definition of a medium priority problem that needs action within days.",
+  "seconds": 2.74
+ },
+ "22": {
+  "priority": "medium",
+  "rationale": "The complaint describes a complete lack of lighting near a railway subway, which creates a significant safety risk for pedestrians, particularly women, at night. While this is a serious disruption to daily life and safety, it does not involve an immediate physical hazard like a live wire or structural collapse that would classify it as high priority. The issue requires prompt attention to restore visibility and safety within days.",
+  "seconds": 17.89
+ },
+ "23": {
+  "priority": "medium",
+  "rationale": "The complaint describes a blocked storm water drain causing water stagnation after rain, which is a direct disruption to daily life and a potential health hazard due to standing water. While not an immediate life-safety emergency like a fire or gas leak, the fact that this has been reported twice in three days indicates a persistent issue that requires prompt attention to prevent worsening conditions or mosquito breeding.",
+  "seconds": 2.87
+ },
+ "24": {
+  "priority": "medium",
+  "rationale": "The complaint describes construction debris blocking half a lane, which creates a traffic obstruction and a potential hazard for vehicles and pedestrians, but does not indicate an immediate life-safety emergency like a collapse or active accident. It is a significant disruption to daily traffic flow that requires prompt removal to prevent accidents, fitting the medium priority criteria for issues that disrupt daily life without immediate danger.",
+  "seconds": 18.17
+ },
+ "25": {
+  "priority": "medium",
+  "rationale": "The complaint describes a public toilet that is broken, lacks water, and is unhygienic, which disrupts daily hygiene needs and poses a health risk but does not present an immediate life-safety hazard like a fire or structural collapse. The fact that this issue has been reported three times over five days indicates a persistent failure of a basic public service that requires prompt attention to prevent further health issues.",
+  "seconds": 3.25
+ },
+ "26": {
+  "priority": "medium",
+  "rationale": "The complaint describes severe road damage ('fulla damage') that makes driving difficult, which disrupts daily traffic and poses a risk of vehicle damage or minor accidents, but it does not describe an immediate life-safety hazard like a collapse or active injury. The fact that this has been reported twice in four days indicates the issue is unresolved and worsening, warranting action within days rather than routine maintenance.",
+  "seconds": 17.88
+ },
+ "27": {
+  "priority": "medium",
+  "rationale": "The complaint describes accumulated garbage at a location where children wait for a school van, which poses a health and hygiene risk but does not present an immediate life-safety hazard like a fire or structural collapse. While the presence of children is a sensitive factor, the issue is a sanitation failure that disrupts daily life and requires prompt cleanup within days rather than emergency intervention.",
+  "seconds": 2.69
+ },
+ "28": {
+  "priority": "low",
+  "rationale": "The complaint describes faded paint on a school wall, which is a cosmetic issue with no immediate safety hazard or disruption to daily life. Although the location is a school, the nature of the problem is purely aesthetic and does not pose a risk to the health or safety of students or staff.",
+  "seconds": 17.83
+ },
+ "29": {
+  "priority": "low",
+  "rationale": "The complaint describes faded parking line markings, which is a cosmetic issue that does not pose an immediate safety hazard or disrupt essential services. Although the location is a hospital car park, the faded paint itself does not create a risk of injury or block emergency access, so it falls under routine maintenance rather than urgent repair.",
+  "seconds": 3.21
+ },
+ "30": {
+  "priority": "low",
+  "rationale": "The complaint describes a single flickering streetlight while the others on the street are functioning normally, which is a minor nuisance rather than a safety hazard or a total loss of visibility. Since there is no indication of immediate danger, injury, or a complete failure of essential lighting services, this fits the criteria for routine maintenance.",
+  "seconds": 18.24
+ },
+ "31": {
+  "priority": "low",
+  "rationale": "The complaint describes overgrown grass in a park, which is a cosmetic and nuisance issue rather than a safety hazard or essential service failure. Although the issue has been reported twice and has been open for 8 days, this does not elevate a maintenance task to a high or medium priority level.",
+  "seconds": 3.12
+ },
+ "32": {
+  "priority": "low",
+  "rationale": "The complaint describes construction noise during the afternoon, which is a nuisance issue rather than an immediate safety hazard or essential service failure. Although the issue has been open for three days, it does not pose a risk of injury or serious harm, fitting the criteria for a minor or cosmetic issue that can be handled through routine maintenance.",
+  "seconds": 17.86
+ },
+ "33": {
+  "priority": "low",
+  "rationale": "The complaint describes a small crack on a quiet residential road that is not affecting traffic, which fits the definition of a minor cosmetic or nuisance issue. There are no indicators of immediate danger, injury, or disruption to essential services, and the short duration since reporting does not elevate the severity.",
+  "seconds": 2.72
+ },
+ "34": {
+  "priority": "low",
+  "rationale": "The complaint describes a single broken plank on a park bench, which is a minor cosmetic and nuisance issue rather than an immediate safety hazard. There is no indication of structural collapse risk or injury, so it fits the criteria for routine maintenance.",
+  "seconds": 17.82
+ },
+ "35": {
+  "priority": "low",
+  "rationale": "The complaint describes a small amount of litter (plastic covers) near a bus stop, which is a minor nuisance rather than a health hazard or safety risk. There is no indication of accumulated waste, blocked drains, or immediate danger to pedestrians, so it fits the definition of a cosmetic or routine maintenance issue.",
+  "seconds": 2.71
+ },
+ "36": {
+  "priority": "low",
+  "rationale": "The complaint describes a rusted street name board that is hard to read, which is a cosmetic and navigational nuisance rather than a safety hazard or service failure. There is no indication of immediate danger to life or property, and the issue does not disrupt essential services or daily movement significantly.",
+  "seconds": 18.23
+ },
+ "37": {
+  "priority": "low",
+  "rationale": "The complaint describes a need for repainting a playground slide, which is a cosmetic maintenance issue rather than a safety hazard or functional failure. Although the location involves children, the text does not indicate any structural damage, sharp edges, or immediate risk of injury, so it falls under routine upkeep.",
+  "seconds": 3.07
+ },
+ "38": {
+  "priority": "low",
+  "rationale": "The complaint describes a garden tap in a public park that is dripping slowly, which is a minor nuisance rather than a continuous leak or a failure of essential water supply. There are no signs of flooding, structural damage, or immediate health hazards associated with a slow drip from a park tap.",
+  "seconds": 17.91
+ },
+ "39": {
+  "priority": "low",
+  "rationale": "The complaint specifies that only the decorative lights on the flyover are off, while the functional streetlights are working. Since the area remains illuminated for safety and navigation, this is a cosmetic issue rather than a safety hazard or a disruption to essential services.",
+  "seconds": 2.7
+ },
+ "40": {
+  "priority": "low",
+  "rationale": "The complaint describes posters stuck on a wall and requests cleaning, which is a cosmetic nuisance rather than a safety hazard or service failure. There is no indication of immediate danger, health risk, or disruption to essential services, so it falls under routine maintenance.",
+  "seconds": 17.87
+ }
+}

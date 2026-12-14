@@ -1,0 +1,202 @@
+{
+ "1": {
+  "priority": "low",
+  "rationale": "The complaint is a purely cosmetic issue that was labelled high just because it mentions a school.",
+  "seconds": 3.95
+ },
+ "2": {
+  "priority": "low",
+  "rationale": "The complaint is purely cosmetic and is a minor issue that was labelled high just because it mentions a school.",
+  "seconds": 2.39
+ },
+ "3": {
+  "priority": "low",
+  "rationale": "The complaint describes a road blockage after the rains, which is a significant risk to people's safety. The data indicates that the road is completely broken after the rains, which is a clear indication of a potential hazard.",
+  "seconds": 2.54
+ },
+ "4": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe water leak on the main road, which is a high-risk area for flooding and potential harm to people. The data indicates that the leak is causing significant damage to the road and the surrounding area.",
+  "seconds": 2.65
+ },
+ "5": {
+  "priority": "low",
+  "rationale": "The complaint is a minor issue related to noise pollution from nearby construction. It is a simple, non-critical issue that is not directly related to safety.",
+  "seconds": 2.63
+ },
+ "6": {
+  "priority": "low",
+  "rationale": "The complaint describes a broken road, which is a common issue in the area. The data clearly indicates that the road is completely broken after the rains, which is a significant safety hazard.",
+  "seconds": 2.65
+ },
+ "7": {
+  "priority": "high",
+  "rationale": "The complaint is a blatant disregard for safety regulations and a lack of proactive measures to address the issue. The severity of the impact on residents is significant, and the lack of immediate response is unacceptable.",
+  "seconds": 2.7
+ },
+ "8": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe pothole on Usman Road, two bikes skidded and fell yesterday, and one person was injured.",
+  "seconds": 2.64
+ },
+ "9": {
+  "priority": "low",
+  "rationale": "The complaint describes a medical waste and used syringes dumped next to the hospital entrance gate. The hospital's response is not directly related to the complaint. The data is not directly related to the complaint.",
+  "seconds": 2.69
+ },
+ "10": {
+  "priority": "low",
+  "rationale": "The complaint is a minor inconvenience, and the council should prioritize the safety of residents.",
+  "seconds": 2.58
+ },
+ "11": {
+  "priority": "high",
+  "rationale": "The complaint describes a dangerous animal, which is a significant concern for the safety of residents in the area.",
+  "seconds": 2.64
+ },
+ "12": {
+  "priority": "low",
+  "rationale": "The complaint text clearly describes a severe water leak, which is a high-risk issue that needs to be addressed promptly.",
+  "seconds": 2.65
+ },
+ "13": {
+  "priority": "high",
+  "rationale": "The complaint describes a streetlight failure on a major arterial road, which is a significant safety hazard.",
+  "seconds": 2.55
+ },
+ "14": {
+  "priority": "low",
+  "rationale": "The complaint describes a road la periya kuzhi, night la theriyala, rendu per vizhundhutaanga. The issue is a pothole irukku, which is a safety hazard. The data indicates that the complaint is related to a potential accident.",
+  "seconds": 2.73
+ },
+ "15": {
+  "priority": "low",
+  "rationale": "The complaint is a minor issue that is not directly related to the city's safety protocols. The data suggests that the garbage collection is not consistently met, and the smell is unpleasant.",
+  "seconds": 2.68
+ },
+ "16": {
+  "priority": "low",
+  "rationale": "The complaint is a simple street light outage, and the data clearly indicates a low risk of safety.",
+  "seconds": 2.56
+ },
+ "17": {
+  "priority": "low",
+  "rationale": "The complaint describes a water leak in a public park, which is a potential safety hazard. The data indicates that the leak is occurring in a high-vulnerability ward, which is a risk to people's safety.",
+  "seconds": 2.77
+ },
+ "18": {
+  "priority": "low",
+  "rationale": "The complaint describes a significant pothole in the middle of the road, which is a major safety hazard for vehicles and residents. The data indicates that the severity of the pothole is high, and the issue is not easily addressed by existing policies.",
+  "seconds": 2.74
+ },
+ "19": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe stormwater drain blockage in Velachery, which is a major safety hazard for residents. The data indicates that the severity of the blockage is high, and the issue is likely to cause significant damage to property and potentially endanger people. The data also indicates that the complaint is related to a specific school, which is a potential safety concern for students.",
+  "seconds": 2.81
+ },
+ "20": {
+  "priority": "low",
+  "rationale": "The complaint describes a water pipe leak in a residential area, which is a potential hazard to residents and the environment. The data indicates that the leak is not a major issue, and the severity of the risk is low.",
+  "seconds": 2.71
+ },
+ "21": {
+  "priority": "high",
+  "rationale": "The complaint describes a shop's extended onto the footpath, pedestrians are forced to walk on the busy road, and the street is blocked by a large pothole.",
+  "seconds": 2.62
+ },
+ "22": {
+  "priority": "high",
+  "rationale": "The complaint describes a street light near the railway subway, which is not working. The data indicates that the light is not working and that women feel unsafe walking there at night. The data also mentions a school and hospital, which are potential sources of harm.",
+  "seconds": 2.73
+ },
+ "23": {
+  "priority": "low",
+  "rationale": "The complaint describes a severe storm water drain blockage with plastic, water stagnates after every rain. This is a significant safety hazard.",
+  "seconds": 2.59
+ },
+ "24": {
+  "priority": "low",
+  "rationale": "The complaint describes a significant amount of garbage on the side of the road, which is a major safety hazard. The data indicates that the ward population is relatively low, which could be due to factors like limited access to waste bins or a lack of awareness about the issue.",
+  "seconds": 2.82
+ },
+ "25": {
+  "priority": "low",
+  "rationale": "The complaint is a simple, non-critical issue that is not directly related to safety or property damage. It is a minor inconvenience.",
+  "seconds": 2.65
+ },
+ "26": {
+  "priority": "low",
+  "rationale": "The complaint describes a road fulla damage, vandi otta mudiyala, which is a safety hazard. The data indicates that the road is currently experiencing a high vulnerability to seasonal flooding. The data also mentions a school and hospital, which are areas with a high risk of flooding. The data also mentions a recent incident involving a fire and injuries, which is a potential safety concern.",
+  "seconds": 2.91
+ },
+ "27": {
+  "priority": "high",
+  "rationale": "The complaint is a blatant disregard for safety regulations and a lack of awareness about the potential hazards associated with garbage disposal. It is a serious issue that requires immediate attention.",
+  "seconds": 2.68
+ },
+ "28": {
+  "priority": "low",
+  "rationale": "The complaint describes a school compound wall with faded paint and old, potentially hazardous, school materials. The data indicates a high risk of injury or property damage.",
+  "seconds": 2.65
+ },
+ "29": {
+  "priority": "low",
+  "rationale": "The complaint is purely cosmetic and is not related to safety.",
+  "seconds": 2.51
+ },
+ "30": {
+  "priority": "low",
+  "rationale": "The complaint is a simple street light flickering issue, which is a common problem in many areas.",
+  "seconds": 2.65
+ },
+ "31": {
+  "priority": "low",
+  "rationale": "The complaint is a minor issue that is not directly related to the park's upkeep. It is a minor inconvenience, and the park's maintenance is a priority.",
+  "seconds": 2.69
+ },
+ "32": {
+  "priority": "high",
+  "rationale": "The complaint describes a significant noise issue in T Nagar, which is a safety hazard for pedestrians and drivers. The data indicates that the noise is occurring during the afternoon, and the severity of the problem is high. The data also mentions that the noise is caused by a nearby construction site.",
+  "seconds": 2.75
+ },
+ "33": {
+  "priority": "low",
+  "rationale": "The complaint is a minor, cosmetic issue that was labeled high just because it mentions a school.",
+  "seconds": 2.62
+ },
+ "34": {
+  "priority": "high",
+  "rationale": "The complaint describes a bench in the park with a broken plank, which is a potential safety hazard. The data indicates that the complaint is likely related to a park incident, and the park department is responsible for addressing this issue.",
+  "seconds": 2.71
+ },
+ "35": {
+  "priority": "low",
+  "rationale": "The complaint describes a significant amount of garbage on the street, which is a major safety hazard.",
+  "seconds": 2.6
+ },
+ "36": {
+  "priority": "low",
+  "rationale": "The complaint is a minor inconvenience, and the system is designed to handle such situations efficiently.",
+  "seconds": 2.47
+ },
+ "37": {
+  "priority": "high",
+  "rationale": "The complaint describes a broken playground slide, which is a safety hazard for children. The park's high quality of life is directly linked to the maintenance of the slide.",
+  "seconds": 2.76
+ },
+ "38": {
+  "priority": "low",
+  "rationale": "The complaint describes a garden tap in the public park that drips slowly. The data indicates a low risk of water leaks, and the issue is likely a minor inconvenience. The data also mentions a potential hazard, such as a school crossing or a street closure. The data also mentions a potential injury, such as a child or a person in a school.",
+  "seconds": 2.93
+ },
+ "39": {
+  "priority": "high",
+  "rationale": "The complaint describes a street light that is switched off, making it unsafe for people to use. The data indicates that the complaint is likely related to a safety hazard.",
+  "seconds": 2.7
+ },
+ "40": {
+  "priority": "low",
+  "rationale": "The complaint is a simple, non-critical issue that is not directly related to safety or the organization's operations.",
+  "seconds": 2.58
+ }
+}

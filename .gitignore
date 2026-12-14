@@ -22,3 +22,10 @@ target/
 # Misc
 .DS_Store
 chroma_store/
+
+# Local dev credentials
+TEST_ACCOUNTS.local.txt
+
+# Editor and eval scratch
+.vscode/
+civisense-ai/eval/__pycache__/

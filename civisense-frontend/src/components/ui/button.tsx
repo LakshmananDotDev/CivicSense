@@ -4,21 +4,21 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "../../lib/utils"
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-[15px] font-medium tracking-[-0.01em] transition-all duration-200 select-none focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-(--color-accent)/25 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-40 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "bg-(--color-civic-teal) text-white hover:bg-(--color-civic-teal-dark)",
-        destructive: "bg-red-600 text-white hover:bg-red-700",
-        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+        default: "bg-(--color-accent) text-accent-fg hover:bg-(--color-accent-hover) shadow-[0_1px_2px_rgb(0_0_0/0.08)]",
+        destructive: "bg-high text-surface hover:bg-high",
+        outline: "border border-slate-300 bg-surface text-slate-900 hover:bg-slate-50 hover:border-slate-400",
         secondary: "bg-slate-100 text-slate-900 hover:bg-slate-200",
-        ghost: "hover:bg-slate-100 hover:text-slate-900",
-        link: "text-primary underline-offset-4 hover:underline",
+        ghost: "text-slate-700 hover:bg-slate-900/5 hover:text-slate-900",
+        link: "text-(--color-accent) hover:underline underline-offset-4 px-0 h-auto",
       },
       size: {
-        default: "h-10 px-4 py-2",
-        sm: "h-9 rounded-md px-3",
-        lg: "h-11 rounded-md px-8",
+        default: "h-10 px-5",
+        sm: "h-8 px-3.5 text-[13px]",
+        lg: "h-12 px-7 text-[17px]",
         icon: "h-10 w-10",
       },
     },

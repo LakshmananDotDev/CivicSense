@@ -5,6 +5,7 @@ import com.civisense.backend.entity.enums.ComplaintStatus;
 import com.civisense.backend.entity.enums.PriorityLabel;
 
 import java.time.Instant;
+import java.util.List;
 import java.util.UUID;
 
 public record OfficerComplaintDetailResponse(
@@ -18,7 +19,15 @@ public record OfficerComplaintDetailResponse(
     Double impactScore,
     PriorityLabel priorityLabel,
     Instant createdAt,
-    ExplanationData explanation
+    ExplanationData explanation,
+    // Citizen-supplied context
+    String wardName,
+    String landmark,
+    Boolean immediateDanger,
+    List<String> affectedGroups,
+    String issueSince,
+    String contactPhone,
+    String photoData
 ) {
     public record ExplanationData(
         String topShapFeatures,

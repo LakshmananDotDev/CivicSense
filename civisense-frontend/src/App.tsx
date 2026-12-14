@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import { Layout } from './components/layout/Layout';
 import { ProtectedRoute } from './components/layout/ProtectedRoute';
@@ -17,7 +17,15 @@ import { ComplaintDetailView } from './pages/ComplaintDetailView';
 
 import { AdminPanel } from './pages/AdminPanel';
 
-const UnauthorizedPage = () => <div className="p-8 text-center text-red-600 font-bold text-2xl">403 - Unauthorized Access</div>;
+const UnauthorizedPage = () => (
+  <div className="mx-auto max-w-md px-5 py-28 text-center animate-fade-up">
+    <h1 className="text-[32px] font-semibold tracking-[-0.03em]">This page isn't available</h1>
+    <p className="mt-2 text-[17px] text-slate-500">Your account doesn't have access to it.</p>
+    <Link to="/" className="mt-6 inline-flex h-10 items-center rounded-full bg-(--color-accent) px-5 text-[15px] font-medium text-accent-fg">
+      Go to home
+    </Link>
+  </div>
+);
 
 function App() {
   return (

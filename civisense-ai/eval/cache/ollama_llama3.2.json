@@ -1,0 +1,202 @@
+{
+ "1": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard due to a dangerous animal (leopard) being seen walking on 3rd Avenue, posing an immediate risk to people's safety.",
+  "seconds": 12.33
+ },
+ "2": {
+  "priority": "high",
+  "rationale": "The complaint describes an electrical hazard due to a snapped wire on the road, which poses an immediate risk to people's safety. The description does not mention any cosmetic issues or unrelated concerns.",
+  "seconds": 3.91
+ },
+ "3": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard (open manhole filled with rainwater) that poses a risk to people's safety, especially in a ward with high vulnerability to seasonal flooding.",
+  "seconds": 4.02
+ },
+ "4": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe water leakage causing flooding on the ground floor, which poses a risk to people's safety and health. The ward has a high vulnerability score, indicating that the area is prone to flooding, and the complaint text is clear and concise about the issue.",
+  "seconds": 4.96
+ },
+ "5": {
+  "priority": "high",
+  "rationale": "The complaint describes a strong smell of gas near an apartment block, which poses an immediate risk to people's safety. The description mentions people coming out of their houses, indicating a potential health hazard.",
+  "seconds": 4.1
+ },
+ "6": {
+  "priority": "medium",
+  "rationale": "The complaint describes a life-safety hazard, but the statistical model label only sees the category and ward statistics, and does not understand the complaint. The ward has a history of similar complaints, but the current issue is a specific problem with a compound wall.",
+  "seconds": 4.27
+ },
+ "7": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard (structural collapse) that blocks both lanes of the road, making it difficult for ambulances to pass. This poses an immediate risk to people's safety.",
+  "seconds": 4.2
+ },
+ "8": {
+  "priority": "high",
+  "rationale": "The complaint describes a pothole that caused two bikes to skid and resulted in an injury, posing an immediate risk to people's safety.",
+  "seconds": 3.94
+ },
+ "9": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard, specifically medical waste and used syringes dumped near a hospital entrance, which poses a risk to public health and safety.",
+  "seconds": 4.16
+ },
+ "10": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard (fire) that poses an immediate risk to people's safety, which justifies a priority of 'high'.",
+  "seconds": 3.89
+ },
+ "11": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard (aggressive stray dogs) that poses an immediate risk to people's safety, particularly the woman who was bitten. This justifies a priority of 'high' over the statistical model label of 'LOW'.",
+  "seconds": 4.43
+ },
+ "12": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe flooding incident with water entering shops, posing a risk to businesses and potentially causing further damage to the infrastructure. This is an immediate risk to people's safety and requires prompt attention.",
+  "seconds": 4.45
+ },
+ "13": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard with wires stretched after a lorry hit the electric pole, posing a risk to people using the road.",
+  "seconds": 3.84
+ },
+ "14": {
+  "priority": "medium",
+  "rationale": "The complaint is about a pothole, but the description does not mention any immediate life-safety hazards. The statistical model label is LOW, but the repeated complaints about potholes in the same ward suggest a recurring issue that requires attention.",
+  "seconds": 4.61
+ },
+ "15": {
+  "priority": "high",
+  "rationale": "The complaint describes uncollected garbage for 5 days, which poses a risk of disease outbreaks due to the high population density of the ward (0.4 vulnerability score). This is a repeat issue in the same ward, with similar complaints occurring in the past 3 days.",
+  "seconds": 4.59
+ },
+ "16": {
+  "priority": "medium",
+  "rationale": "The complaint describes a prolonged outage of streetlights, which may cause inconvenience and safety concerns, but does not explicitly mention a life-safety hazard. The ward has a history of similar complaints, but the current complaint does not warrant an immediate risk to people's safety.",
+  "seconds": 4.32
+ },
+ "17": {
+  "priority": "high",
+  "rationale": "The complaint describes a continuous water leak near the park, which poses a risk of flooding and health hazards, especially in a high-vulnerability ward. The previous complaints in this ward also involved water leakage issues, indicating a recurring problem that requires prompt attention.",
+  "seconds": 4.96
+ },
+ "18": {
+  "priority": "medium",
+  "rationale": "The complaint describes medium potholes on a service road, which is a safety concern, but not an immediate risk. The statistical model label is LOW, but the description of the potholes and the ward's vulnerability score suggest a need for attention.",
+  "seconds": 4.47
+ },
+ "19": {
+  "priority": "high",
+  "rationale": "The complaint describes a severe garbage accumulation and mosquito infestation, which poses a risk to public health and safety, especially during the monsoon season. The ward's vulnerability score of 0.6 further emphasizes the need for prompt action.",
+  "seconds": 4.49
+ },
+ "20": {
+  "priority": "high",
+  "rationale": "The complaint describes a water leakage that has resulted in no drinking water supply for two days, posing a risk to the health and well-being of residents in the affected ward. This is an immediate risk to people's safety and requires urgent attention.",
+  "seconds": 4.41
+ },
+ "21": {
+  "priority": "high",
+  "rationale": "The complaint describes a situation where pedestrians are forced to walk on the busy road, which poses a risk to their safety. Although the ward has a high population density, the specific issue of shops extending onto the footpath is a recurring problem in T Nagar, as seen in similar past complaints.",
+  "seconds": 4.55
+ },
+ "22": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard (women feeling unsafe walking at night due to non-functional streetlights) in a specific location, which justifies a higher priority than the statistical model label. The repeated nature of similar complaints in the ward also suggests a need for urgent attention.",
+  "seconds": 4.43
+ },
+ "23": {
+  "priority": "medium",
+  "rationale": "The complaint describes a recurring issue with a blocked storm water drain, which could lead to stagnation of water and potential flooding. While it does not pose an immediate risk to people's safety, it is a recurring issue in the ward, and addressing it could help prevent more severe problems.",
+  "seconds": 4.65
+ },
+ "24": {
+  "priority": "medium",
+  "rationale": "The complaint describes a significant obstruction on the road, taking up half a lane, which could potentially cause accidents or inconvenience to drivers. While it does not pose an immediate risk to people's safety, it is a recurring issue in the ward, as indicated by similar past complaints.",
+  "seconds": 4.69
+ },
+ "25": {
+  "priority": "high",
+  "rationale": "The complaint describes a public toilet with no water inside, which poses a significant risk to public health and hygiene. This is an immediate concern that requires attention.",
+  "seconds": 3.82
+ },
+ "26": {
+  "priority": "high",
+  "rationale": "The complaint describes a road full of damage, which is a life-safety hazard, and is similar to previous complaints in the same ward, indicating a pattern of neglect. The ward has a high vulnerability score, which suggests that the municipal officer should prioritize addressing this issue.",
+  "seconds": 4.33
+ },
+ "27": {
+  "priority": "high",
+  "rationale": "The complaint describes a life-safety hazard, as garbage is piling up near a school where children wait for the school van, posing a risk to their safety.",
+  "seconds": 3.86
+ },
+ "28": {
+  "priority": "medium",
+  "rationale": "The complaint is about a cosmetic issue with the school compound wall, which is not an immediate risk to people's safety. The statistical model label is 62/100, which is above the threshold for medium priority. The complaint text does not mention any urgent keywords or life-safety hazards.",
+  "seconds": 4.39
+ },
+ "29": {
+  "priority": "medium",
+  "rationale": "The complaint is about a cosmetic issue (faded parking line markings) that does not pose an immediate risk to people's safety. The statistical model label is 76/100, which is above the threshold for medium priority. The complaint text does not justify a higher priority, as it does not mention any urgent keywords or life-safety hazards.",
+  "seconds": 4.67
+ },
+ "30": {
+  "priority": "medium",
+  "rationale": "The complaint is about a flickering streetlight, which is a cosmetic issue but still affects visibility. The ward has a history of similar complaints, and the statistical model label is 'medium'.",
+  "seconds": 4.09
+ },
+ "31": {
+  "priority": "medium",
+  "rationale": "The complaint is not an immediate life-safety hazard, but maintaining the park's cleanliness is important for the quality of life in the area. The statistical model label suggests a medium priority, and the description of the complaint justifies this level of priority.",
+  "seconds": 4.46
+ },
+ "32": {
+  "priority": "medium",
+  "rationale": "The complaint is about noise pollution from construction, which is a recurring issue in T Nagar. While it doesn't pose an immediate risk to people's safety, it's a persistent problem that affects the quality of life for residents and businesses in the area.",
+  "seconds": 4.38
+ },
+ "33": {
+  "priority": "low",
+  "rationale": "The complaint is about a small crack on a residential road, which is not affecting traffic and does not pose an immediate risk to people's safety.",
+  "seconds": 3.8
+ },
+ "34": {
+  "priority": "medium",
+  "rationale": "The complaint is about a broken bench in the park, which is a cosmetic issue but can be considered a maintenance problem. The statistical model label is LOW, but the description of the issue is not immediately life-threatening, so it's not HIGH. The ward has a vulnerability score of 0.3, which is low, so it's not HIGH either. The model doesn't understand the complaint, so we can't move it up or down based on that. However, the fact that it's a maintenance issue in a park suggests it's worth some attention.",
+  "seconds": 5.33
+ },
+ "35": {
+  "priority": "low",
+  "rationale": "The complaint is about a few plastic covers lying near a bus stop, which is a cosmetic issue and does not pose an immediate risk to people's safety.",
+  "seconds": 3.85
+ },
+ "36": {
+  "priority": "medium",
+  "rationale": "The complaint is about a street name board that is rusted and hard to read, which is not an immediate risk to people's safety. The statistical model label is LOW, but the description of the complaint is clear and justifies a higher priority. The ward has a vulnerability score of 0.6, indicating some level of risk, but the complaint does not mention any specific hazards.",
+  "seconds": 4.71
+ },
+ "37": {
+  "priority": "medium",
+  "rationale": "The complaint is not an immediate life-safety hazard, but it does require attention to maintain the quality of life in the park. The high vulnerability score of the ward suggests that the issue may be part of a larger concern for the community.",
+  "seconds": 4.52
+ },
+ "38": {
+  "priority": "medium",
+  "rationale": "The complaint is about a slow drip from a garden tap in a public park, which is a cosmetic issue but still a nuisance. The statistical model label is LOW, but the description of the issue is clear and justifies a higher priority. The ward has a vulnerability score of 0.4, which is not high enough to warrant an immediate risk assessment.",
+  "seconds": 5.04
+ },
+ "39": {
+  "priority": "medium",
+  "rationale": "The complaint is about a specific issue with streetlights, but it does not pose an immediate risk to people's safety. The ward has a history of similar complaints, but the current issue is about decorative lights being switched off, which is not a life-safety hazard. The statistical model label is LOW, but the complaint text clearly justifies a higher priority.",
+  "seconds": 4.81
+ },
+ "40": {
+  "priority": "low",
+  "rationale": "The complaint does not describe an immediate risk to people's safety and the statistical model label indicates a low priority. The description is about a wall poster being dirty, which is a cosmetic issue.",
+  "seconds": 3.99
+ }
+}

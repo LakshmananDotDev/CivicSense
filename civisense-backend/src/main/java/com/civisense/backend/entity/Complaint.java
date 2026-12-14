@@ -66,6 +66,26 @@ public class Complaint {
     private Double latitude;
     private Double longitude;
 
+    // --- Citizen-supplied context (all optional; older rows have nulls) ---
+    /** Street, area and nearest landmark, e.g. "2nd Avenue, opposite KCS school". */
+    private String landmark;
+
+    /** Citizen says someone could be hurt right now. */
+    private Boolean immediateDanger;
+
+    /** Comma-separated codes, see ComplaintService.AFFECTED_LABELS. */
+    private String affectedGroups;
+
+    /** TODAY, FEW_DAYS, WEEK, MONTH or LONGER. */
+    private String issueSince;
+
+    @Column(length = 20)
+    private String contactPhone;
+
+    /** Resized JPEG as a data: URL (client keeps it under ~400 KB). */
+    @Column(columnDefinition = "TEXT")
+    private String photoData;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private ComplaintStatus status;
@@ -74,6 +94,10 @@ public class Complaint {
 
     @Enumerated(EnumType.STRING)
     private PriorityLabel priorityLabel;
+
+    @Column(nullable = false, columnDefinition = "integer default 0")
+    @Builder.Default
+    private int aiRetryCount = 0;
 
     @CreationTimestamp
     @Column(updatable = false)

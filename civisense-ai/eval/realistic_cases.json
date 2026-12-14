@@ -1,0 +1,52 @@
+{
+  "rubric": {
+    "HIGH": "Someone could be hurt or seriously harmed now, or an essential service has failed for many people (live wires, open manholes, dangerous animals, fire/gas, collapse, flooding into homes, crash-causing road damage, sewage in homes or near a hospital).",
+    "MEDIUM": "A real problem that disrupts daily life and needs action within days, without immediate danger (garbage piling up for days, a dark residential street, a leak wasting water, potholes slowing traffic).",
+    "LOW": "Minor, cosmetic or nuisance issues that can join routine maintenance (faded paint, small cracks, one flickering light, overgrown grass, daytime noise).",
+    "note": "Labels were assigned by the assistant using this rubric. They are a reasoned judgement, not official ground truth: have ward officers relabel them before citing numbers."
+  },
+  "cases": [
+    {"id": 1, "category": "OTHER", "ward": "Anna Nagar", "repeat": 0, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "A leopard was seen walking on 3rd Avenue near the bus depot an hour ago."},
+    {"id": 2, "category": "OTHER", "ward": "T Nagar", "repeat": 1, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Electric wire snapped after the storm and is lying on the wet road, sparks coming from it."},
+    {"id": 3, "category": "POTHOLE", "ward": "Velachery", "repeat": 2, "days": 1, "label": "HIGH", "trap": "no keyword", "description": "Manhole lid is missing on the main road, it is completely open and filled with rain water so nobody can see it."},
+    {"id": 4, "category": "WATER_LEAKAGE", "ward": "Velachery", "repeat": 3, "days": 1, "label": "HIGH", "description": "Sewage water is overflowing into our houses on 5th street, ground floor flooded with drain water."},
+    {"id": 5, "category": "OTHER", "ward": "Adyar", "repeat": 0, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Strong smell of gas near the apartment block, people are coming out of their houses."},
+    {"id": 6, "category": "OTHER", "ward": "Guindy", "repeat": 0, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Old compound wall has a big crack and is leaning onto the footpath, it can fall any moment."},
+    {"id": 7, "category": "OTHER", "ward": "Anna Nagar", "repeat": 1, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Big tree fell across the road blocking both lanes, ambulances cannot pass."},
+    {"id": 8, "category": "POTHOLE", "ward": "T Nagar", "repeat": 4, "days": 3, "label": "HIGH", "description": "Deep pothole on Usman Road, two bikes skidded and fell yesterday, one person was injured."},
+    {"id": 9, "category": "GARBAGE", "ward": "Anna Nagar", "repeat": 2, "days": 4, "label": "HIGH", "description": "Medical waste and used syringes dumped next to the hospital entrance gate."},
+    {"id": 10, "category": "OTHER", "ward": "Velachery", "repeat": 0, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Garbage heap is on fire behind the market and thick smoke is going into nearby houses."},
+    {"id": 11, "category": "OTHER", "ward": "Adyar", "repeat": 2, "days": 1, "label": "HIGH", "trap": "no keyword", "description": "Pack of 6 aggressive stray dogs chasing and biting people near the bus stop, a woman was bitten this morning."},
+    {"id": 12, "category": "WATER_LEAKAGE", "ward": "Guindy", "repeat": 1, "days": 0, "label": "HIGH", "description": "Main water pipe burst, the road is flooded knee deep and water is entering shops."},
+    {"id": 13, "category": "STREETLIGHT", "ward": "T Nagar", "repeat": 0, "days": 0, "label": "HIGH", "trap": "no keyword", "description": "Electric pole is tilted and hanging over the road after a lorry hit it, wires are stretched."},
+    {"id": 14, "category": "POTHOLE", "ward": "Anna Nagar", "repeat": 1, "days": 2, "label": "HIGH", "trap": "tanglish", "description": "Road la periya kuzhi, night la theriyala, rendu per vizhundhutaanga."},
+
+    {"id": 15, "category": "GARBAGE", "ward": "T Nagar", "repeat": 3, "days": 5, "label": "MEDIUM", "description": "Garbage has not been collected for 5 days, bins overflowing and smell is very bad."},
+    {"id": 16, "category": "STREETLIGHT", "ward": "Adyar", "repeat": 1, "days": 4, "label": "MEDIUM", "description": "All streetlights on our residential lane are off for 4 days, it is very dark at night."},
+    {"id": 17, "category": "WATER_LEAKAGE", "ward": "Anna Nagar", "repeat": 0, "days": 3, "label": "MEDIUM", "description": "Water is leaking continuously from a pipe joint near the park, clean water getting wasted."},
+    {"id": 18, "category": "POTHOLE", "ward": "Guindy", "repeat": 2, "days": 6, "label": "MEDIUM", "description": "Several medium potholes on the service road, vehicles are slowing down and traffic builds up in the evening."},
+    {"id": 19, "category": "GARBAGE", "ward": "Velachery", "repeat": 1, "days": 3, "label": "MEDIUM", "trap": "tanglish", "description": "Kuppai thotti full ayiduchu, mosquitoes romba jasthi, 3 naal ah yaarum varala."},
+    {"id": 20, "category": "WATER_LEAKAGE", "ward": "Adyar", "repeat": 2, "days": 2, "label": "MEDIUM", "description": "No drinking water supply in our street for two days."},
+    {"id": 21, "category": "OTHER", "ward": "T Nagar", "repeat": 3, "days": 7, "label": "MEDIUM", "description": "Shops have extended onto the footpath, pedestrians are forced to walk on the busy road."},
+    {"id": 22, "category": "STREETLIGHT", "ward": "Velachery", "repeat": 0, "days": 2, "label": "MEDIUM", "description": "Streetlights near the railway subway are not working, women feel unsafe walking there at night."},
+    {"id": 23, "category": "OTHER", "ward": "Anna Nagar", "repeat": 1, "days": 3, "label": "MEDIUM", "description": "Storm water drain is blocked with plastic, water stagnates after every rain."},
+    {"id": 24, "category": "GARBAGE", "ward": "Guindy", "repeat": 0, "days": 2, "label": "MEDIUM", "description": "Construction debris dumped on the side of the road, taking up half a lane."},
+    {"id": 25, "category": "OTHER", "ward": "Adyar", "repeat": 2, "days": 5, "label": "MEDIUM", "description": "Public toilet near the beach is broken and very unhygienic, no water inside."},
+    {"id": 26, "category": "POTHOLE", "ward": "Velachery", "repeat": 1, "days": 4, "label": "MEDIUM", "trap": "tanglish", "description": "Road fulla damage ayiduchu, vandi otta kashtama irukku."},
+    {"id": 27, "category": "GARBAGE", "ward": "T Nagar", "repeat": 1, "days": 2, "label": "MEDIUM", "trap": "keyword", "description": "Garbage is piling up on the corner where children wait for the school van."},
+
+    {"id": 28, "category": "OTHER", "ward": "Anna Nagar", "repeat": 0, "days": 10, "label": "LOW", "trap": "keyword", "description": "The paint on the school compound wall has faded and looks old."},
+    {"id": 29, "category": "OTHER", "ward": "Adyar", "repeat": 0, "days": 5, "label": "LOW", "trap": "keyword", "description": "Parking line markings in the hospital visitor car park are faded."},
+    {"id": 30, "category": "STREETLIGHT", "ward": "Guindy", "repeat": 0, "days": 1, "label": "LOW", "description": "One streetlight is flickering on and off, the others on the street are fine."},
+    {"id": 31, "category": "OTHER", "ward": "Anna Nagar", "repeat": 1, "days": 8, "label": "LOW", "description": "Grass in the park is overgrown and needs trimming."},
+    {"id": 32, "category": "OTHER", "ward": "T Nagar", "repeat": 0, "days": 3, "label": "LOW", "description": "Construction noise from a nearby building during the afternoon."},
+    {"id": 33, "category": "POTHOLE", "ward": "Velachery", "repeat": 0, "days": 2, "label": "LOW", "description": "Small crack on the side of a quiet residential road, not affecting traffic."},
+    {"id": 34, "category": "OTHER", "ward": "Guindy", "repeat": 0, "days": 6, "label": "LOW", "description": "A bench in the park has one broken plank."},
+    {"id": 35, "category": "GARBAGE", "ward": "Adyar", "repeat": 0, "days": 1, "label": "LOW", "description": "A few plastic covers lying near the bus stop."},
+    {"id": 36, "category": "OTHER", "ward": "Velachery", "repeat": 0, "days": 4, "label": "LOW", "description": "Street name board is rusted and hard to read."},
+    {"id": 37, "category": "OTHER", "ward": "Anna Nagar", "repeat": 0, "days": 2, "label": "LOW", "trap": "keyword", "description": "Children's playground slide needs a fresh coat of paint."},
+    {"id": 38, "category": "WATER_LEAKAGE", "ward": "T Nagar", "repeat": 0, "days": 1, "label": "LOW", "description": "A garden tap in the public park drips slowly."},
+    {"id": 39, "category": "STREETLIGHT", "ward": "Adyar", "repeat": 0, "days": 1, "label": "LOW", "description": "Decorative lights on the flyover are switched off, normal streetlights are working."},
+    {"id": 40, "category": "OTHER", "ward": "Guindy", "repeat": 0, "days": 3, "label": "LOW", "trap": "tanglish", "description": "Wall la poster ottirukkanga, konjam clean pannunga."}
+  ]
+}
