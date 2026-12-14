@@ -3,10 +3,13 @@ server:
 spring:
   profiles:
     active: dev
+  # DB credentials live in db.local.properties (gitignored) or DB_USERNAME / DB_PASSWORD env vars.
+  config:
+    import: optional:file:./db.local.properties
   datasource:
     url: jdbc:postgresql://localhost:5432/civisense
-    username: postgres
-    password: Sachinvj1265$
+    username: ${DB_USERNAME:civisense}
+    password: ${DB_PASSWORD:}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:

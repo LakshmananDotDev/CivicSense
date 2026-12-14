@@ -29,3 +29,6 @@ TEST_ACCOUNTS.local.txt
 # Editor and eval scratch
 .vscode/
 civisense-ai/eval/__pycache__/
+
+# Local database credentials
+civisense-backend/db.local.properties
