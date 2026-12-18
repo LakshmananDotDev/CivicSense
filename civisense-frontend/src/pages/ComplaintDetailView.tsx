@@ -38,6 +38,45 @@ function DetailRow({ label, value }: { label: string; value?: string | null }) {
   );
 }
 
+const VOTE_STYLE: Record<string, string> = {
+  high: 'bg-high/10 text-high-text',
+  medium: 'bg-medium/12 text-medium-text',
+  low: 'bg-low/12 text-low-text',
+  abstained: 'bg-slate-100 text-slate-500',
+};
+
+/** How each model in the multi-LLM council voted, and whether they agreed. */
+function CouncilVotes({ raw }: { raw?: string | null }) {
+  if (!raw) return null;
+  let votes: { model: string; priority: string }[] = [];
+  try { votes = JSON.parse(raw); } catch { return null; }
+  if (!Array.isArray(votes) || votes.length === 0) return null;
+  const valid = votes.filter((v) => v.priority !== 'abstained');
+  const counts: Record<string, number> = {};
+  valid.forEach((v) => { counts[v.priority] = (counts[v.priority] ?? 0) + 1; });
+  const [top, n] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0] ?? ['', 0];
+  const summary = valid.length === 0 ? 'No model answered'
+    : n === valid.length ? `All ${valid.length} models agreed`
+    : n >= 2 ? `${n} of ${valid.length} models agreed on ${top}`
+    : 'No majority: sent to you for review';
+  return (
+    <div className="mt-5 rounded-2xl bg-slate-50 p-4">
+      <div className="flex items-center justify-between gap-3">
+        <span className="eyebrow">Multi-LLM council</span>
+        <span className="text-[12px] font-medium text-slate-600">{summary}</span>
+      </div>
+      <div className="mt-2.5 flex flex-wrap gap-2">
+        {votes.map((v) => (
+          <span key={v.model} className="inline-flex items-center gap-2 rounded-full bg-surface px-3 py-1 text-[12px] shadow-sm">
+            <span className="font-medium text-slate-700">{v.model.split('/').pop()}</span>
+            <span className={`rounded-full px-2 py-0.5 font-semibold capitalize ${VOTE_STYLE[v.priority] ?? VOTE_STYLE.abstained}`}>{v.priority}</span>
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** Field-work card: AI job size, resources and the crew booking, if any. */
 function WorkCard({ work }: { work: WorkInfo }) {
   const a = work.assignment;
@@ -290,6 +329,8 @@ export function ComplaintDetailView() {
                   <p className="text-slate-900 leading-relaxed text-[17px] tracking-[-0.015em]">
                     {complaint.explanation.llmRationale}
                   </p>
+
+                  <CouncilVotes raw={complaint.explanation.councilVotes} />
                   
                   {complaint.explanation.policyCitations && (
                     <div className="mt-5 border-t border-slate-200/70 pt-4">

@@ -225,7 +225,8 @@ public class OfficerService {
                         explanation.getTopShapFeatures(),
                         explanation.getLlmRationale(),
                         explanation.getRecommendedAction(),
-                        explanation.getPolicyCitations()
+                        explanation.getPolicyCitations(),
+                        explanation.getCouncilVotes()
                 ) : null,
                 complaint.getWard() != null ? complaint.getWard().getName() : null,
                 complaint.getLandmark(),

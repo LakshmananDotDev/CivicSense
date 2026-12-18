@@ -34,6 +34,10 @@ class ShapFeature(BaseModel):
     value: float
     shap_contribution: float
 
+class CouncilVote(BaseModel):
+    model: str
+    priority: str
+
 class ScoreResponse(BaseModel):
     impact_score: int
     priority_label: str
@@ -44,6 +48,7 @@ class ScoreResponse(BaseModel):
     confidence_note: Optional[str] = None
     estimated_crew_hours: Optional[float] = None
     resources_needed: Optional[str] = None
+    council_votes: Optional[List[CouncilVote]] = None
 
 
 # --- Endpoints ---

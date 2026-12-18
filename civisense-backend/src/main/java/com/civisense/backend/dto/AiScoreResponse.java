@@ -11,8 +11,11 @@ public record AiScoreResponse(
     List<String> policy_citations,
     String confidence_note,
     Double estimated_crew_hours,
-    String resources_needed
+    String resources_needed,
+    List<CouncilVoteDto> council_votes
 ) {
+    public record CouncilVoteDto(String model, String priority) {}
+
     public record ShapFeatureDto(
         String feature,
         Double value,

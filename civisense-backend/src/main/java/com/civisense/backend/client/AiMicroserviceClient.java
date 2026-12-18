@@ -76,6 +76,7 @@ public class AiMicroserviceClient {
                 java.util.List.of(),
                 reason,
                 null,
+                null,
                 null
         );
     }

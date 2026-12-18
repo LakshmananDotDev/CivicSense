@@ -76,8 +76,20 @@ public class ComplaintService {
 
         complaint = complaintRepository.saveAndFlush(complaint);
         
-        // Trigger Async AI Scoring properly through proxy
-        self.scoreComplaintAsync(complaint.getId());
+        // Start AI scoring only after this transaction commits: started earlier, the async thread
+        // can look the complaint up before it exists and leave it stuck at PENDING_AI_REVIEW.
+        UUID complaintId = complaint.getId();
+        if (org.springframework.transaction.support.TransactionSynchronizationManager.isSynchronizationActive()) {
+            org.springframework.transaction.support.TransactionSynchronizationManager.registerSynchronization(
+                    new org.springframework.transaction.support.TransactionSynchronization() {
+                        @Override
+                        public void afterCommit() {
+                            self.scoreComplaintAsync(complaintId);
+                        }
+                    });
+        } else {
+            self.scoreComplaintAsync(complaintId);
+        }
 
         return mapToSimpleResponse(complaint);
     }
@@ -143,6 +155,12 @@ public class ComplaintService {
                     .orElseGet(() -> ComplaintExplanation.builder().complaint(complaint).build());
             explanation.setLlmRationale(response.llm_rationale());
             explanation.setRecommendedAction(response.recommended_action());
+            try {
+                explanation.setCouncilVotes(response.council_votes() == null || response.council_votes().isEmpty() ? null
+                        : new com.fasterxml.jackson.databind.ObjectMapper().writeValueAsString(response.council_votes()));
+            } catch (Exception ex) {
+                explanation.setCouncilVotes(null);
+            }
             
             // Map SHAP features to string for simplicity in MVP (or use a JSON column)
             if (response.shap_features() != null) {

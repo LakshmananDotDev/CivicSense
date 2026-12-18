@@ -34,6 +34,7 @@ public record OfficerComplaintDetailResponse(
         String topShapFeatures,
         String llmRationale,
         String recommendedAction,
-        String policyCitations
+        String policyCitations,
+        String councilVotes
     ) {}
 }

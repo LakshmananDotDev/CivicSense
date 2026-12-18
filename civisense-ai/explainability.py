@@ -29,7 +29,9 @@ def log_council_results(council_results: dict, final_consensus: dict):
     Logs raw individual model outputs and the final consensus for ablation study.
     Tracks whether the council overrode the baseline (llama3.2).
     """
-    baseline_priority = council_results.get("llama3.2", {}).get("priority", "UNKNOWN").upper()
+    # Baseline = the first council member (the main single-mode model).
+    first = next(iter(council_results.values()), {}) if council_results else {}
+    baseline_priority = str(first.get("priority", "UNKNOWN")).upper()
     consensus_priority = final_consensus.get("priority", "UNKNOWN").upper()
     
     log_entry = {
@@ -127,7 +129,7 @@ def banded_score(ml_score, final_priority: str) -> float:
     if not band:
         return round(s, 1)
     lo, hi = band
-    return round(lo + s / 100 * (hi - lo), 1)
+    return int(round(lo + s / 100 * (hi - lo)))
 
 
 def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict, fallback_reason: str = None) -> dict:
@@ -161,6 +163,7 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
             "confidence_note": fallback_reason or "The AI pipeline could not confidently score this complaint.",
             "estimated_crew_hours": crew_estimate(llm_result)[0],
             "resources_needed": crew_estimate(llm_result)[1],
+            "council_votes": llm_result.get("council_votes"),
         }
 
 
@@ -191,6 +194,10 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
     if ml_result.get("hazards") and not confidence_note:
         confidence_note = "Life-safety hazard detected (" + ", ".join(ml_result["hazards"]) + "): raised to high priority."
 
+    # Council split / abstentions are worth telling the officer about.
+    if llm_result.get("council_note"):
+        confidence_note = (confidence_note + " " if confidence_note else "") + llm_result["council_note"]
+
     # 5. Assemble final dict
     return {
         "impact_score": banded_score(ml_result.get("impact_score", 0), llm_priority),
@@ -202,4 +209,5 @@ def build_explanation_card(ml_result: dict, rag_context: dict, llm_result: dict,
         "confidence_note": confidence_note,
         "estimated_crew_hours": crew_estimate(llm_result)[0],
         "resources_needed": crew_estimate(llm_result)[1],
+        "council_votes": llm_result.get("council_votes"),
     }

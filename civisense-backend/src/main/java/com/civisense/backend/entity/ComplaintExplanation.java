@@ -57,6 +57,10 @@ public class ComplaintExplanation {
     @Column(columnDefinition = "TEXT")
     private String recommendedAction;
 
+    /** JSON list of {model, priority} from the multi-LLM council; null in single-model mode. */
+    @Column(columnDefinition = "TEXT")
+    private String councilVotes;
+
     @CreationTimestamp
     @Column(updatable = false)
     private Instant createdAt;

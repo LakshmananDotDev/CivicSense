@@ -43,7 +43,9 @@ logger.info("LLM provider: %s", (
 ) if USE_GROQ else "local Ollama")
 
 # --- Phase 2 Configuration ---
-COUNCIL_MODE_ENABLED = False
+# Multi-LLM council: several models answer independently and the priority is decided by majority vote.
+# With Groq the council is GROQ_MODEL + GROQ_FALLBACK_MODELS (three different model families), called in parallel.
+COUNCIL_MODE_ENABLED = os.getenv("COUNCIL_MODE", "false").lower() in ("1", "true", "yes")
 # llama3.2 (3B, Q4) fits a 4 GB GPU. gemma3:270m was tried and is too small to
 # reason: it echoed phrases from the prompt back as its "rationale".
 DEFAULT_LLM_MODEL = os.getenv("CIVISENSE_LLM_MODEL", "llama3.2")
@@ -53,6 +55,13 @@ COUNCIL_MODELS = [
     if model.strip()
 ]
 SYNTHESIZER_MODEL = os.getenv("CIVISENSE_SYNTHESIZER_MODEL", DEFAULT_LLM_MODEL)
+if USE_GROQ:
+    COUNCIL_MODELS = [
+        m.strip() for m in os.getenv("CIVISENSE_COUNCIL_MODELS", ",".join([GROQ_MODEL] + GROQ_FALLBACK_MODELS)).split(",")
+        if m.strip()
+    ]
+    SYNTHESIZER_MODEL = os.getenv("CIVISENSE_SYNTHESIZER_MODEL", GROQ_MODEL)
+logger.info("Council mode: %s", f"ON {COUNCIL_MODELS}" if COUNCIL_MODE_ENABLED else "off (single model)")
 
 # Valid categories for safety filter
 VALID_CATEGORIES = {"POTHOLE", "GARBAGE", "WATER_LEAKAGE", "STREETLIGHT", "OTHER"}
@@ -279,6 +288,101 @@ def call_ollama(prompt: str, retry_for_json: bool = False, model_name: str = DEF
             "recommended_action": "Manual review required by officer."
         }
 
+def _council_member(prompt: str, model: str) -> dict | None:
+    if USE_GROQ:
+        return call_groq(prompt, model)
+    res = call_ollama(prompt, model_name=model)
+    return None if str(res.get("priority", "")).lower() == "needs_review" else res
+
+
+def run_council(prompt: str) -> tuple[dict, dict]:
+    """
+    Every council model answers the same prompt independently (in parallel on Groq).
+    - Priority: majority vote. No majority (e.g. high / medium / low) -> needs_review for an officer.
+      A model that fails (rate limit, outage, bad JSON) abstains; if only one answers, its vote is
+      used and flagged.
+    - Rationale: the synthesizer merges the rationales of the models in the majority.
+    - Action, resources and citations come from the majority; crew hours are their median.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    if USE_GROQ:
+        with ThreadPoolExecutor(max_workers=len(COUNCIL_MODELS)) as pool:
+            answers = list(pool.map(lambda m: _council_member(prompt, m), COUNCIL_MODELS))
+    else:
+        answers = [_council_member(prompt, m) for m in COUNCIL_MODELS]  # one GPU: one model at a time
+    council_results = {m: (a or {"priority": "abstained"}) for m, a in zip(COUNCIL_MODELS, answers)}
+
+    votes = []
+    for model, ans in zip(COUNCIL_MODELS, answers):
+        p = str((ans or {}).get("priority", "")).strip().lower()
+        votes.append({"model": model, "priority": p if p in ("low", "medium", "high") else "abstained"})
+    valid = [v for v in votes if v["priority"] != "abstained"]
+    counts = Counter(v["priority"] for v in valid)
+
+    if not valid:
+        return council_results, {
+            "priority": "needs_review",
+            "rationale": "None of the council models could be reached (rate limit or outage).",
+            "recommended_action": "Manual review required by officer.",
+            "council_votes": votes,
+        }
+
+    top, top_count = counts.most_common(1)[0]
+    if len(valid) >= 2 and top_count < 2:
+        return council_results, {
+            "priority": "needs_review",
+            "rationale": "The council models disagreed (" + ", ".join(f"{short_name(v['model'])}: {v['priority']}" for v in valid)
+                         + "), so an officer should decide.",
+            "recommended_action": "Manual review required by officer.",
+            "council_votes": votes,
+            "council_note": "Council split with no majority: needs your judgement.",
+        }
+
+    majority = [ans for ans, v in zip(answers, votes) if v["priority"] == top]
+    rationales = [str(a.get("rationale", "")).strip() for a in majority if a.get("rationale")]
+    final_rationale = rationales[0] if rationales else ""
+    if len(rationales) > 1:
+        synth = call_groq(build_synthesis_prompt(rationales), SYNTHESIZER_MODEL) if USE_GROQ \
+            else call_ollama(build_synthesis_prompt(rationales), model_name=SYNTHESIZER_MODEL)
+        if synth and synth.get("rationale") and str(synth.get("priority", "")).lower() != "needs_review":
+            final_rationale = synth["rationale"]
+
+    cited = []
+    for a in majority:
+        for t in a.get("cited_policies") or []:
+            if isinstance(t, str) and t not in cited:
+                cited.append(t)
+    hours = sorted(float(a["estimated_crew_hours"]) for a in majority
+                   if isinstance(a.get("estimated_crew_hours"), (int, float)))
+
+    dissent = [v for v in valid if v["priority"] != top]
+    if len(valid) == 1:
+        note = f"Only {short_name(valid[0]['model'])} answered; the other council models were unavailable."
+    elif dissent:
+        note = f"Council agreed {top_count} of {len(valid)}: " + ", ".join(
+            f"{short_name(v['model'])} said {v['priority']}" for v in dissent) + "."
+    else:
+        note = None
+
+    llm_result = {
+        "priority": top,
+        "rationale": final_rationale,
+        "recommended_action": next((a.get("recommended_action") for a in majority if a.get("recommended_action")), "Manual review."),
+        "cited_policies": cited,
+        "estimated_crew_hours": hours[len(hours) // 2] if hours else None,
+        "resources_needed": next((a.get("resources_needed") for a in majority if a.get("resources_needed")), None),
+        "council_votes": votes,
+        "council_note": note,
+    }
+    return council_results, llm_result
+
+
+def short_name(model: str) -> str:
+    """'openai/gpt-oss-120b' -> 'gpt-oss-120b'."""
+    return model.split("/")[-1]
+
+
 def orchestrate(complaint: dict) -> dict:
     """
     Main orchestration function.
@@ -315,59 +419,7 @@ def orchestrate(complaint: dict) -> dict:
         llm_result = call_llm(prompt, model_name=DEFAULT_LLM_MODEL)
     else:
         logger.info("Running Multi-LLM Council Mode...")
-        council_results = {}
-        priorities = []
-        actions = []
-        rationales = []
-        
-        for model in COUNCIL_MODELS:
-            res = call_llm(prompt, model_name=model)
-            council_results[model] = res
-            
-            p = res.get("priority", "").lower()
-            if p in ["low", "medium", "high"]:
-                priorities.append(p)
-                
-            a = res.get("recommended_action", "").strip()
-            if a: actions.append(a)
-                
-            r = res.get("rationale", "").strip()
-            if r: rationales.append(r)
-            
-        # Consensus: Priority
-        priority_counter = Counter(priorities)
-        if not priority_counter or priority_counter.most_common(1)[0][1] < 2:
-            # No majority (e.g. 1 low, 1 medium, 1 high, or all invalid)
-            final_priority = "needs_review"
-            final_rationale = "Council models completely disagreed on priority. Manual review required."
-            final_action = "Manual review."
-        else:
-            final_priority = priority_counter.most_common(1)[0][0]
-            
-            # Consensus: Action
-            action_counter = Counter(actions)
-            final_action = action_counter.most_common(1)[0][0] if action_counter else "Manual review."
-            
-            # Synthesis: Rationale (Option B)
-            if rationales:
-                logger.info(f"Synthesizing {len(rationales)} rationales using {SYNTHESIZER_MODEL}...")
-                synth_prompt = build_synthesis_prompt(rationales)
-                synth_res = call_llm(synth_prompt, model_name=SYNTHESIZER_MODEL)
-                final_rationale = synth_res.get("rationale", " ".join(rationales)) # Fallback to concat if synth fails
-            else:
-                final_rationale = "No rationale provided by models."
-
-        hours = sorted(float(r["estimated_crew_hours"]) for r in council_results.values()
-                       if isinstance(r.get("estimated_crew_hours"), (int, float)))
-        llm_result = {
-            "priority": final_priority,
-            "rationale": final_rationale,
-            "recommended_action": final_action,
-            "estimated_crew_hours": hours[len(hours) // 2] if hours else None,
-            "resources_needed": next((r.get("resources_needed") for r in council_results.values()
-                                      if r.get("resources_needed")), None),
-        }
-        
+        council_results, llm_result = run_council(prompt)
         # Log ablation data
         log_council_results(council_results, llm_result)
 
